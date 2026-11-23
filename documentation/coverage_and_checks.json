@@ -1,0 +1,19 @@
+{
+  "countries": 31,
+  "years": [
+    2010,
+    2025
+  ],
+  "corporate_country_years": 496,
+  "broader_complete_country_years": 471,
+  "annual_component_records": 5952,
+  "annual_parameter_records": 8928,
+  "distinct_cited_urls": 941,
+  "sources_with_saved_titles": 803,
+  "sources_with_saved_locators": 883,
+  "sources_with_recorded_access_dates": 893,
+  "sources_with_metadata_gaps": 146,
+  "arithmetic_checks": "All finite corporate and broader component scores reproduced within 1e-12; missing point scores retained.",
+  "source_audit": "Compilation of saved sources and coding interpretations, not fresh independent legal validation.",
+  "index_files_unchanged": true
+}
