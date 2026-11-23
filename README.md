@@ -42,18 +42,39 @@ Both charts use the same zero-to-one scale. Each orders countries by its own 202
 
 ## Reproduce and verify
 
+For a short introduction, start with the [France and Italy worked examples](WORKED_EXAMPLES.md). The [evidence-status tables](EVIDENCE_STATUS.md) distinguish observed or dated source labels, inferred continuity, scoped absence and unresolved component points without turning these into an artificial quality ranking.
+
 Python 3 with NumPy and pandas is sufficient; no CompNet access is required.
 
 ```sh
 python -m pip install -r requirements.txt
 python rebuild.py
+python -m unittest -v test_validation.py
+python validate_release.py
+python build_user_guides.py --check
 ```
 
-This command rebuilds the corporate components from the annual policy parameters and legal-rule mappings, recomputes the broader aggregate from its reviewed component inputs, and checks both against the distributed datasets. It also tests scoring primitives and missing-value handling. Generated files are written to `build/`, leaving the distributed inputs unchanged.
+These commands rebuild the corporate components from the annual policy parameters and legal-rule mappings, recompute the broader aggregate from its reviewed component inputs, and check both against the distributed datasets. They also test scoring primitives, missing-value handling, source crosswalks and the generated user guides. Generated rebuild files are written to `build/`, leaving the distributed inputs unchanged.
+
+The [Verify SBII workflow](.github/workflows/verify.yml) runs the rebuild and validation checks on pushes and pull requests, with read-only repository permissions. `requirements-ci.txt` records the exact tested numerical dependencies. Passing checks establish reproducibility and data-contract consistency, not independent validation of the legal interpretation.
 
 **Reproducibility boundary:** legal interpretation is documented, not automated. Broader component scores and their source annotations are distributed as reviewed inputs; this script reproduces their aggregation, not a fresh legal reconstruction of every additional regime. Corporate reconstruction includes alternative reference scales and selected weighting variants in `build/expanded_index_panel.csv`. This initial package does not reproduce every PCA/robustness exhibit in the working paper.
 
 ## Sources and revisions
+
+### Detailed country documentation
+
+The [source-and-construction handbook](documentation/SBII_Source_and_Construction_Handbook.pdf) documents both index versions, with a chapter for every country. The [searchable HTML companion](documentation/index.html) is easier to navigate for individual policies. Download the documentation folder before opening the HTML files locally; GitHub's file view does not render the interactive page.
+
+The documentation includes:
+
+- All 8,928 annual policy-parameter records, preserving units, legal scope, evidence status, coding notes and source IDs: [parameter audit](documentation/parameter_audit.csv).
+- All 5,952 country-year-component-scope records, with the arithmetic and contribution to the total index: [annual score trace](documentation/annual_score_trace.csv).
+- A [source catalogue](documentation/source_catalogue.csv) covering 941 cited URLs and their saved titles, article/page locators and recorded retrieval dates, plus a [source-use crosswalk](documentation/source_uses.csv).
+- [31 country dossiers](documentation/countries), retained/excluded additional-regime histories, and explanations of common currencies, denominators, audit profiles and aggregation weights.
+- An explicit [metadata-gap list](documentation/metadata_gaps.csv). Missing bibliographic details are not reconstructed from guesses. Compilation of saved records is not a fresh independent legal audit.
+
+To rebuild the reference files, run `python build_documentation.py`. To render the PDF, install `requirements-documentation.txt` and run `python render_documentation_pdf.py`. The scripts check arithmetic without changing the distributed index inputs or scores. See [documentation/README.md](documentation/README.md) for a record-level audit workflow.
 
 `inputs_policy.csv` records annual values, units, source URLs, legal scope, evidence labels and notes. `inputs_audit_rules.csv` records joint audit tests; `inputs_micro_rules.csv` records uncapped continuation exceptions. `inputs_broader.csv` records the reviewed broader components and additional-regime evidence. Source documents remain at their cited publishers; their PDFs are not redistributed here. Some notes refer to supplementary research memos not included in this initial package; the public legal-source URLs are retained.
 

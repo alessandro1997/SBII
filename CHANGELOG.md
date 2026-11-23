@@ -1,5 +1,15 @@
 # Changelog
 
+## Documentation companion - 2026-11-23
+
+- Added two worked examples, overlapping evidence-status flags for both scopes, and annual/country-component evidence tables. Metadata gaps remain separate from unresolved policy values.
+- Added ten validation safeguard tests, release-contract checks and a read-only GitHub Actions workflow using pinned numerical dependencies.
+
+- Added country dossiers, raw-to-score calculations, source catalogue and record-level source crosswalks for both legal-form versions.
+- Compiled saved bibliographic metadata and highlighted incomplete source records without inferring missing titles, locators or retrieval dates.
+- Added reproducible HTML, Markdown, JSON, CSV and PDF reference outputs. All finite released component scores reproduce within 1e-12.
+- No index values, paper text or presentation slides changed. This is not a fresh legal verification exercise.
+
 ## 0.1.0 - 2026-11-23
 
 Initial private repository candidate, based on the reconciled policy dataset.
