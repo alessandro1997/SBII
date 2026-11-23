@@ -1,0 +1,17 @@
+currency,year,lcu_per_eur,basis
+CHF,2015,1.0679,Eurostat_2015_annual_average
+CZK,2015,27.279,Eurostat_2015_annual_average
+DKK,2015,7.4587,Eurostat_2015_annual_average
+GBP,2015,0.72584,Eurostat_2015_annual_average
+HUF,2015,310.0,Eurostat_2015_annual_average
+ISK,2015,146.3,Eurostat_2015_annual_average
+NOK,2015,8.9496,Eurostat_2015_annual_average
+PLN,2015,4.1841,Eurostat_2015_annual_average
+RON,2015,4.4454,Eurostat_2015_annual_average
+SEK,2015,9.3535,Eurostat_2015_annual_average
+EUR,2015,1.0,unit
+EEK,2015,15.6466,fixed_euro_conversion_parity
+LVL,2015,0.702804,fixed_euro_conversion_parity
+LTL,2015,3.4528,fixed_euro_conversion_parity
+HRK,2015,7.5345,fixed_euro_conversion_parity
+BGN,2015,1.95583,fixed_euro_conversion_parity

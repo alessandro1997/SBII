@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the dataset version used in your analysis."
+type: dataset
+title: "Small Business Incentive Index (SBII)"
+authors:
+  - family-names: "Chiari"
+    given-names: "Alessandro"
+    affiliation: "Czech National Bank"
+version: "0.1.0"
+date-released: "2026-11-23"
+repository-code: "https://github.com/alessandro1997/SBII"
+abstract: "Private release candidate of a source-linked index of statutory small-business tax preferences in 31 European countries, 2010-2025; corporate-compatible baseline and broader legal-form companion."

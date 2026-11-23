@@ -1,0 +1,14 @@
+build/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
+.env.*
+*.dta
+*.sav
+*.sas7bdat
+*.RData
+*.log
+*.pem
+*.key

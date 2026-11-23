@@ -1,0 +1,35 @@
+{
+  "version": "0.1.0",
+  "date": "2026-11-23",
+  "status": "Private release candidate; not a public release",
+  "corporate": {
+    "countries": 31,
+    "years": [
+      2010,
+      2025
+    ],
+    "complete_rows": 496
+  },
+  "broader": {
+    "countries_in_grid": 31,
+    "complete_rows": 471,
+    "unresolved_rows": 25,
+    "balanced_countries": 26
+  },
+  "correction": "Employer-charge availability: Denmark 2010-2025; Netherlands 2011-2013. Other component rules and weights unchanged.",
+  "scope": "Policy-only; no CompNet, Orbis, individual-firm data, regressions, manuscript or private correspondence.",
+  "license": "No licence selected by the author.",
+  "source_sha256": "9b3fc3d6acdad6d9fe090b20054f2edf0eb8080426ea39629f367d84e36fe889",
+  "files": {
+    "data_corporate.csv": "9b3fc3d6acdad6d9fe090b20054f2edf0eb8080426ea39629f367d84e36fe889",
+    "inputs_policy.csv": "e62faf644d9079af19233e2ac682073e580fe6ddee14594ed422e6bbda3657fb",
+    "inputs_audit_rules.csv": "1ab45b398ce837f12f0bf1b4144fa713980af53f7264c52b919e1fa13da06b8a",
+    "inputs_micro_rules.csv": "52c83cd6bbddde6770724c23b2c7c1b002dc1f2cad9d5a234d9179cb00b9f40c",
+    "inputs_grid.csv": "c74fa3b185041b806fb254a273c4296d6100529d0b74f2a3013a7c34c56690b2",
+    "inputs_exchange_rates.csv": "1b2be9be5733bb9d26d95c1b2df99d10d51e83b9f1149e16cea33a28c1a39532",
+    "corporate_heatmap.png": "afc2338706a278efd20bab68633adcb94250a5974cbbed002c4bb5a18035447c",
+    "broader_heatmap.png": "d6c3e60412e2a675fd1d32d5d4dfd3e2094ae9b896d9123eacf28d444e1e27a7",
+    "data_broader.csv": "197cd45aa34ea4a8de68854205c1158b13804dbcc8254a7778ab8557e2348191",
+    "inputs_broader.csv": "9f637531d73e5b39ec6b32f2db6f6752f2d4f5a9e1cbe6ec1be51f69c32b7025"
+  }
+}
