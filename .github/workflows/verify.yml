@@ -1,0 +1,34 @@
+name: Verify SBII
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+      - name: Install tested numerical dependencies
+        run: python -m pip install -r requirements-ci.txt
+      - name: Test validation safeguards
+        run: python -m unittest -v test_validation.py
+      - name: Rebuild both released indices
+        run: python rebuild.py
+      - name: Validate distributed records and sources
+        run: python validate_release.py
+      - name: Rebuild source documentation
+        run: python build_documentation.py
+      - name: Verify generated examples and evidence summaries
+        run: python build_user_guides.py --check
+      - name: Check deterministic source audit outputs
+        run: git diff --exit-code -- documentation/annual_score_trace.csv documentation/parameter_audit.csv documentation/source_catalogue.csv documentation/countries
