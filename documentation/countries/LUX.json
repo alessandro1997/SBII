@@ -1,0 +1,1598 @@
+{
+  "iso3": "LUX",
+  "country": "Luxembourg",
+  "title": "Luxembourg: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Luxembourg (LUX). Corporate-compatible: 16 complete annual scores. Broader scope: 16 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.0500",
+              "0.0000",
+              "0.0000",
+              "0.9901",
+              "1.0000",
+              "0.4329",
+              "0.4122",
+              "0.4122"
+            ],
+            [
+              2011,
+              "0.0500",
+              "0.0000",
+              "0.0000",
+              "0.9901",
+              "1.0000",
+              "0.4329",
+              "0.4122",
+              "0.4122"
+            ],
+            [
+              2012,
+              "0.0500",
+              "0.0000",
+              "0.0000",
+              "0.9901",
+              "1.0000",
+              "0.4329",
+              "0.4122",
+              "0.4122"
+            ],
+            [
+              2013,
+              "0.0500",
+              "0.0000",
+              "0.0000",
+              "0.9756",
+              "1.0000",
+              "0.4329",
+              "0.4097",
+              "0.4097"
+            ],
+            [
+              2014,
+              "0.0500",
+              "0.0000",
+              "0.0000",
+              "0.9756",
+              "1.0000",
+              "0.4329",
+              "0.4097",
+              "0.4097"
+            ],
+            [
+              2015,
+              "0.0500",
+              "0.0000",
+              "0.0000",
+              "0.9756",
+              "1.0000",
+              "0.4329",
+              "0.4097",
+              "0.4097"
+            ],
+            [
+              2016,
+              "0.0500",
+              "0.0000",
+              "0.0000",
+              "0.9756",
+              "1.0000",
+              "0.4329",
+              "0.4097",
+              "0.4097"
+            ],
+            [
+              2017,
+              "0.2000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.4329",
+              "0.4340",
+              "0.4340"
+            ],
+            [
+              2018,
+              "0.1500",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.4329",
+              "0.4256",
+              "0.4256"
+            ],
+            [
+              2019,
+              "0.1000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.4329",
+              "0.4173",
+              "0.4173"
+            ],
+            [
+              2020,
+              "0.1000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.4329",
+              "0.4173",
+              "0.4173"
+            ],
+            [
+              2021,
+              "0.1000",
+              "0.0000",
+              "0.0000",
+              "0.9662",
+              "1.0000",
+              "0.4329",
+              "0.4165",
+              "0.4165"
+            ],
+            [
+              2022,
+              "0.1000",
+              "0.0000",
+              "0.0000",
+              "0.9662",
+              "1.0000",
+              "0.4329",
+              "0.4165",
+              "0.4165"
+            ],
+            [
+              2023,
+              "0.1000",
+              "0.0000",
+              "0.0000",
+              "0.9662",
+              "1.0000",
+              "0.4329",
+              "0.4165",
+              "0.4165"
+            ],
+            [
+              2024,
+              "0.1000",
+              "0.0000",
+              "0.0000",
+              "0.9662",
+              "1.0000",
+              "0.4079",
+              "0.4123",
+              "0.4123"
+            ],
+            [
+              2025,
+              "0.1000",
+              "0.0000",
+              "0.0000",
+              "0.9524",
+              "1.0000",
+              "0.4079",
+              "0.4100",
+              "0.4100"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2016",
+              "clip(1 / 20, 0, 1) = 0.0500",
+              "0.0500",
+              "0.0083"
+            ],
+            [
+              "2017",
+              "clip(4 / 20, 0, 1) = 0.2000",
+              "0.2000",
+              "0.0333"
+            ],
+            [
+              "2018",
+              "clip(3 / 20, 0, 1) = 0.1500",
+              "0.1500",
+              "0.0250"
+            ],
+            [
+              "2019-2025",
+              "clip(2 / 20, 0, 1) = 0.1000",
+              "0.1000",
+              "0.0167"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010-2016",
+          "paragraphs": [
+            "Recorded value: 1; unit: percentage_points. Evidence status: derived_from_verified.",
+            "Legal scope: corporate IRC taxpayers",
+            "Coding interpretation: Arithmetic difference between published high and low rates. Central statutory rate gap; not combined headline tax gap. LEGACY INPUT: general taxable-profit bracket, NO firm-size eligibility. Central IRC only.",
+            "Original source IDs: expansion:LUX_CIT_2009_16"
+          ],
+          "sources": [
+            "S525cd14f5d0a"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2017",
+          "paragraphs": [
+            "Recorded value: 4; unit: percentage_points. Evidence status: derived_from_verified.",
+            "Legal scope: corporate IRC taxpayers",
+            "Coding interpretation: Arithmetic difference between published high and low rates. Central statutory rate gap; not combined headline tax gap. LEGACY INPUT: general taxable-profit bracket, NO firm-size eligibility. Central IRC only.",
+            "Original source IDs: expansion:LUX_CIT_2017_25"
+          ],
+          "sources": [
+            "S304c3df5cc4f"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2018",
+          "paragraphs": [
+            "Recorded value: 3; unit: percentage_points. Evidence status: derived_from_verified.",
+            "Legal scope: corporate IRC taxpayers",
+            "Coding interpretation: Arithmetic difference between published high and low rates. Central statutory rate gap; not combined headline tax gap. LEGACY INPUT: general taxable-profit bracket, NO firm-size eligibility. Central IRC only.",
+            "Original source IDs: expansion:LUX_CIT_2017_25"
+          ],
+          "sources": [
+            "S304c3df5cc4f"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2019-2025",
+          "paragraphs": [
+            "Recorded value: 2; unit: percentage_points. Evidence status: derived_from_verified.",
+            "Legal scope: corporate IRC taxpayers",
+            "Coding interpretation: Arithmetic difference between published high and low rates. Central statutory rate gap; not combined headline tax gap. LEGACY INPUT: general taxable-profit bracket, NO firm-size eligibility. Central IRC only.",
+            "Original source IDs: expansion:LUX_CIT_2017_25"
+          ],
+          "sources": [
+            "S304c3df5cc4f"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_absence_inferred_tax_base_continuity.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Accounts-linked corporate income base and central-bank explicit no-general-forfait discussion support scoped absence. 2011-15 minimum IRC is not an ordinary small-company replacement election. General low-profit rate bracket is CIT input only.2010-25 continuity inferred from statutory and2017-18 descriptive anchors.",
+            "Original source IDs: LUX_TAX_BASE|LUX_NO_FORFAIT|LUX_TAX_STATUTE"
+          ],
+          "sources": [
+            "S52e12d189441",
+            "S821247b000fa",
+            "Sa55e4129ecfd"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: local_currency. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Accounts-linked corporate income base and central-bank explicit no-general-forfait discussion support scoped absence. 2011-15 minimum IRC is not an ordinary small-company replacement election. General low-profit rate bracket is CIT input only.2010-25 continuity inferred from statutory and2017-18 descriptive anchors.",
+            "Original source IDs: LUX_TAX_BASE|LUX_NO_FORFAIT|LUX_TAX_STATUTE"
+          ],
+          "sources": [
+            "S52e12d189441",
+            "S821247b000fa",
+            "Sa55e4129ecfd"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO4217. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Accounts-linked corporate income base and central-bank explicit no-general-forfait discussion support scoped absence. 2011-15 minimum IRC is not an ordinary small-company replacement election. General low-profit rate bracket is CIT input only.2010-25 continuity inferred from statutory and2017-18 descriptive anchors.",
+            "Original source IDs: LUX_TAX_BASE|LUX_NO_FORFAIT|LUX_TAX_STATUTE"
+          ],
+          "sources": [
+            "S52e12d189441",
+            "S821247b000fa",
+            "Sa55e4129ecfd"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 0",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2012",
+              "10000 EUR / 1 = EUR 10000; 1 / (1 + 10000 / 1000000) = 0.9901",
+              "0.9901",
+              "0.1650"
+            ],
+            [
+              "2013-2016",
+              "25000 EUR / 1 = EUR 25000; 1 / (1 + 25000 / 1000000) = 0.9756",
+              "0.9756",
+              "0.1626"
+            ],
+            [
+              "2017-2020",
+              "30000 EUR / 1 = EUR 30000; 1 / (1 + 30000 / 1000000) = 0.9709",
+              "0.9709",
+              "0.1618"
+            ],
+            [
+              "2021-2024",
+              "35000 EUR / 1 = EUR 35000; 1 / (1 + 35000 / 1000000) = 0.9662",
+              "0.9662",
+              "0.1610"
+            ],
+            [
+              "2025",
+              "50000 EUR / 1 = EUR 50000; 1 / (1 + 50000 / 1000000) = 0.9524",
+              "0.9524",
+              "0.1587"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010-2012",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2013"
+          ],
+          "sources": [
+            "S0631fa7ffbcf"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2013-2016",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2013|parent:LUX_2017"
+          ],
+          "sources": [
+            "S0631fa7ffbcf",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2017-2020",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers.",
+            "Original source IDs: parent:LUX_2017|parent:LUX_2021|LUX_VAT_IMPLEMENTED"
+          ],
+          "sources": [
+            "S9e8766264a14",
+            "Sb10ac647b2a2",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2021-2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2021|parent:LUX_2025"
+          ],
+          "sources": [
+            "S74bbb12798c3",
+            "S9e8766264a14"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2025"
+          ],
+          "sources": [
+            "S74bbb12798c3"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010-2012",
+          "paragraphs": [
+            "Recorded value: 10000; unit: EUR. Evidence status: inferred_continuity.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2013"
+          ],
+          "sources": [
+            "S0631fa7ffbcf"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2013-2016",
+          "paragraphs": [
+            "Recorded value: 25000; unit: EUR. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2013|parent:LUX_2017"
+          ],
+          "sources": [
+            "S0631fa7ffbcf",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2017-2020",
+          "paragraphs": [
+            "Recorded value: 30000; unit: EUR. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers.",
+            "Original source IDs: parent:LUX_2017|parent:LUX_2021|LUX_VAT_IMPLEMENTED"
+          ],
+          "sources": [
+            "S9e8766264a14",
+            "Sb10ac647b2a2",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2021-2024",
+          "paragraphs": [
+            "Recorded value: 35000; unit: EUR. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2021|parent:LUX_2025"
+          ],
+          "sources": [
+            "S74bbb12798c3",
+            "S9e8766264a14"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2025",
+          "paragraphs": [
+            "Recorded value: 50000; unit: EUR. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2025"
+          ],
+          "sources": [
+            "S74bbb12798c3"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010-2012",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO4217. Evidence status: inferred_continuity.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2013"
+          ],
+          "sources": [
+            "S0631fa7ffbcf"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2013-2016",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO4217. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2013|parent:LUX_2017"
+          ],
+          "sources": [
+            "S0631fa7ffbcf",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2017-2020",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO4217. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers.",
+            "Original source IDs: parent:LUX_2017|parent:LUX_2021|LUX_VAT_IMPLEMENTED"
+          ],
+          "sources": [
+            "S9e8766264a14",
+            "Sb10ac647b2a2",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2021-2024",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO4217. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2021|parent:LUX_2025"
+          ],
+          "sources": [
+            "S74bbb12798c3",
+            "S9e8766264a14"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO4217. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:LUX_2025"
+          ],
+          "sources": [
+            "S74bbb12798c3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Qualifying employer-charge provision available = 1; no amount weighting.",
+              "1.0000",
+              "0.1667"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary national private incorporated employers: size-conditioned employer-contribution relief OR exemption from disability/quota/rehabilitation compensation levies. Excludes worker-only, sector-only and region-only relief, public-employer-only quotas, nonmonetary hiring duties and individually adjudicated administrative enforcement fines. The last exclusion is a separately exported harmonization boundary, not unknown law.",
+            "Coding interpretation: Mutuality risk classes determined by absenteeism, not firm size; accident risk and wage ceilings likewise not employer-size eligibility. Scoped zero inferred from comprehensive ordinary schedule with historical/current anchors; continuity is not annual verification or a claim that no conceivable employment subsidy exists. BROAD LEVY REVIEW: Monthly compensation tax50%SSM per unfilled disabled-worker position during refusal. Liability depends on suitable applicants and assignment, not an automatic tax on every larger employer. Existing2003law/2018guidance/2023code support2010-25 continuity; not independently annual verification. Prior0 concerned ordinary SSC only and is superseded under broader labour-levy scope.",
+            "Original source IDs: LUX_PAYROLL_HISTORY|LUX_PAYROLL_CURRENT|LUX_MUTUALITY_RULE|LUX_QUOTA_2003_REPRODUCTION|LUX_QUOTA_CODE2023|LUX_QUOTA_GUICHet"
+          ],
+          "sources": [
+            "S0bfd8df0ffcd",
+            "S2ecc2c898b05",
+            "S3bf3a8679518",
+            "Sb061eea1ef09",
+            "Sd77408826b14",
+            "Sdce10b2a247c"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2023",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 8800000 / 4400000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.1020. (0.60*0.10204082 + 0.20*1 + 0.10*1 + 0.05*1) / 0.95 = 0.4329",
+              "0.4329",
+              "0.0721"
+            ],
+            [
+              "2024-2025",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 15000000 / 7500000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.0625. (0.60*0.0625 + 0.20*1 + 0.10*1 + 0.05*1) / 0.95 = 0.4079",
+              "0.4079",
+              "0.0680"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary unlisted nonfinancial small companies including SARL; full approved statutory auditor, not every internal commissaire duty.",
+            "Coding interpretation: Strict law-in-force31December convention:2024 enactment uplift recorded2024, not backdated to2023. RGD permits application toFY2023; actual entity classification lags and can change in2025. Internal commissaire obligation may remain for SARL with>60 shareholders.",
+            "Original source IDs: LUX_ACCOUNTS_2010|LUX_SMALL_OLD|LUX_AUDIT_2024"
+          ],
+          "sources": [
+            "S43f53081ee66",
+            "Scf307effbe89",
+            "Se375b9da8a08"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010-2023",
+          "paragraphs": [
+            "Recorded value: 8800000; unit: EUR. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary unlisted nonfinancial small companies including SARL; full approved statutory auditor, not every internal commissaire duty.",
+            "Coding interpretation: Strict law-in-force31December convention:2024 enactment uplift recorded2024, not backdated to2023. RGD permits application toFY2023; actual entity classification lags and can change in2025. Internal commissaire obligation may remain for SARL with>60 shareholders.",
+            "Original source IDs: LUX_ACCOUNTS_2010|LUX_SMALL_OLD|LUX_AUDIT_2024"
+          ],
+          "sources": [
+            "S43f53081ee66",
+            "Scf307effbe89",
+            "Se375b9da8a08"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 15000000; unit: EUR. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary unlisted nonfinancial small companies including SARL; full approved statutory auditor, not every internal commissaire duty.",
+            "Coding interpretation: Strict law-in-force31December convention:2024 enactment uplift recorded2024, not backdated to2023. RGD permits application toFY2023; actual entity classification lags and can change in2025. Internal commissaire obligation may remain for SARL with>60 shareholders.",
+            "Original source IDs: LUX_ACCOUNTS_2010|LUX_SMALL_OLD|LUX_AUDIT_2024"
+          ],
+          "sources": [
+            "S43f53081ee66",
+            "Scf307effbe89",
+            "Se375b9da8a08"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010-2023",
+          "paragraphs": [
+            "Recorded value: 4400000; unit: EUR. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary unlisted nonfinancial small companies including SARL; full approved statutory auditor, not every internal commissaire duty.",
+            "Coding interpretation: Strict law-in-force31December convention:2024 enactment uplift recorded2024, not backdated to2023. RGD permits application toFY2023; actual entity classification lags and can change in2025. Internal commissaire obligation may remain for SARL with>60 shareholders.",
+            "Original source IDs: LUX_ACCOUNTS_2010|LUX_SMALL_OLD|LUX_AUDIT_2024"
+          ],
+          "sources": [
+            "S43f53081ee66",
+            "Scf307effbe89",
+            "Se375b9da8a08"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 7500000; unit: EUR. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary unlisted nonfinancial small companies including SARL; full approved statutory auditor, not every internal commissaire duty.",
+            "Coding interpretation: Strict law-in-force31December convention:2024 enactment uplift recorded2024, not backdated to2023. RGD permits application toFY2023; actual entity classification lags and can change in2025. Internal commissaire obligation may remain for SARL with>60 shareholders.",
+            "Original source IDs: LUX_ACCOUNTS_2010|LUX_SMALL_OLD|LUX_AUDIT_2024"
+          ],
+          "sources": [
+            "S43f53081ee66",
+            "Scf307effbe89",
+            "Se375b9da8a08"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons_or_FTE. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary unlisted nonfinancial small companies including SARL; full approved statutory auditor, not every internal commissaire duty.",
+            "Coding interpretation: Strict law-in-force31December convention:2024 enactment uplift recorded2024, not backdated to2023. RGD permits application toFY2023; actual entity classification lags and can change in2025. Internal commissaire obligation may remain for SARL with>60 shareholders.",
+            "Original source IDs: LUX_ACCOUNTS_2010|LUX_SMALL_OLD|LUX_AUDIT_2024"
+          ],
+          "sources": [
+            "S43f53081ee66",
+            "Scf307effbe89",
+            "Se375b9da8a08"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO4217. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary unlisted nonfinancial small companies including SARL; full approved statutory auditor, not every internal commissaire duty.",
+            "Coding interpretation: Strict law-in-force31December convention:2024 enactment uplift recorded2024, not backdated to2023. RGD permits application toFY2023; actual entity classification lags and can change in2025. Internal commissaire obligation may remain for SARL with>60 shareholders.",
+            "Original source IDs: LUX_ACCOUNTS_2010|LUX_SMALL_OLD|LUX_AUDIT_2024"
+          ],
+          "sources": [
+            "S43f53081ee66",
+            "Scf307effbe89",
+            "Se375b9da8a08"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010-2025",
+          "paragraphs": [
+            "Recorded value: At least TWO of THREE limits not exceeded; two-consecutive-year category test, change in following year; PIE/special-law exceptions.; unit: legal_rule. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary unlisted nonfinancial small companies including SARL; full approved statutory auditor, not every internal commissaire duty.",
+            "Coding interpretation: Strict law-in-force31December convention:2024 enactment uplift recorded2024, not backdated to2023. RGD permits application toFY2023; actual entity classification lags and can change in2025. Internal commissaire obligation may remain for SARL with>60 shareholders.",
+            "Original source IDs: LUX_ACCOUNTS_2010|LUX_SMALL_OLD|LUX_AUDIT_2024"
+          ],
+          "sources": [
+            "S43f53081ee66",
+            "Scf307effbe89",
+            "Se375b9da8a08"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; regime-specific legal-form exclusions apply.",
+            "Coding interpretation: Small-company abridged balance sheet/profit-and-loss statement; legal category and two-year transition apply.",
+            "Original source IDs: LUX_ACCOUNTS_2010|LUX_SMALL_OLD|LUX_AUDIT_2024"
+          ],
+          "sources": [
+            "S43f53081ee66",
+            "Scf307effbe89",
+            "Se375b9da8a08"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; regime-specific legal-form exclusions apply.",
+            "Coding interpretation: Registered businesses: annual VAT returns belowEUR112000, quarterly up to620000; not duplicated VAT-exempt-business relief.",
+            "Original source IDs: LUX_FILING_2009|LUX_FILING_CURRENT"
+          ],
+          "sources": [
+            "S15a7e2582aa9",
+            "S31fdfeffcfbb"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2014",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; regime-specific legal-form exclusions apply.",
+            "Coding interpretation: Pre-existing RGD22Dec1979 cash VAT, EUR300000 at2011 anchor, expanded to500000 from2013. Presence2010-14 inferred across explicit predecessor and amendment; not a claim that the500000 ceiling existed in2010.",
+            "Original source IDs: LUX_CASH_2011|LUX_CASH_2013"
+          ],
+          "sources": [
+            "S0b1e98b4acf2",
+            "S3f6713cb923a"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2015-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; regime-specific legal-form exclusions apply.",
+            "Coding interpretation: Cash VAT option atEUR500000 documented2015 and2025; intervening continuity inferred.",
+            "Original source IDs: OECD_SME_2015|LUX_CASH_2025"
+          ],
+          "sources": [
+            "S0e72a873e0eb",
+            "S34c5086d250b"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010-2023",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Two qualifying criteria suffice; turnover is not independently a maximum. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. At least TWO of THREE limits not exceeded; two-consecutive-year category test, change in following year; PIE/special-law exceptions."
+          ],
+          "sources": [
+            "Scf307effbe89",
+            "S43f53081ee66",
+            "Se375b9da8a08"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2024-2025",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Two qualifying criteria suffice; turnover is not independently a maximum. Enactment2024, retrospectiveFY2023 use allowed; actual two-year classification may lag to2025. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. At least TWO of THREE limits not exceeded; two-consecutive-year category test, change in following year; PIE/special-law exceptions."
+          ],
+          "sources": [
+            "Scf307effbe89",
+            "S43f53081ee66",
+            "Se375b9da8a08"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate targeting 0, additional targeting 0) = 0.0000; additional ceiling EUR unresolved / inapplicable, rule absent.",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate availability 0, additional-regime availability 0) = 0.0000",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2012",
+              "max(corporate targeting 0.99009901, additional targeting 0.99009901) = 0.9901; additional ceiling EUR 10000, rule capped.",
+              "0.9901"
+            ],
+            [
+              "2013-2016",
+              "max(corporate targeting 0.97560976, additional targeting 0.97560976) = 0.9756; additional ceiling EUR 25000, rule capped.",
+              "0.9756"
+            ],
+            [
+              "2017-2020",
+              "max(corporate targeting 0.97087379, additional targeting 0.97087379) = 0.9709; additional ceiling EUR 30000, rule capped.",
+              "0.9709"
+            ],
+            [
+              "2021-2024",
+              "max(corporate targeting 0.96618357, additional targeting 0.96618357) = 0.9662; additional ceiling EUR 35000, rule capped.",
+              "0.9662"
+            ],
+            [
+              "2025",
+              "max(corporate targeting 0.95238095, additional targeting 0.95238095) = 0.9524; additional ceiling EUR 50000, rule capped.",
+              "0.9524"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010-2025",
+          "paragraphs": [
+            "Regime IDs: LUX_ORDINARY_MICRO_ABSENCE",
+            "Review / evidence: reviewed / scoped_absence_inferred_from_legal_framework_and_anchors",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_ORDINARY_MICRO_ABSENCE. Menu includes all retained operative regimes; not one simultaneously claimable package. Scoped no general ordinary multi-activity presumptive-business regime: actual-net-profit/receipts-expenses rules apply. Agriculture, licensed home childminding and accessory volunteering forfaits are explicitly excluded narrow routes; no claim all forfaits are absent.",
+            "Corporate-menu conditions: Accounts-linked corporate income base and central-bank explicit no-general-forfait discussion support scoped absence. 2011-15 minimum IRC is not an ordinary small-company replacement election. General low-profit rate bracket is CIT input only.2010-25 continuity inferred from statutory and2017-18 descriptive anchors."
+          ],
+          "sources": [
+            "S2e76154e23ec",
+            "S4cf94daaafb4",
+            "S52e12d189441",
+            "S6866f9f88224",
+            "S821247b000fa",
+            "Sa018084619a0",
+            "Sa55e4129ecfd",
+            "Sed6fe8b698ce"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010-2025",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 0 / [blank] / [blank] / absent",
+            "Status: reviewed / scoped_absence_inferred_from_legal_framework_and_anchors"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2010",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 10000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2010. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0631fa7ffbcf",
+            "S74bbb12798c3"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2011",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2011",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 10000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2011. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0631fa7ffbcf",
+            "S74bbb12798c3"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2012",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2012",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 10000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2012. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0631fa7ffbcf",
+            "S74bbb12798c3"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2013",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2013",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 25000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2013. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0631fa7ffbcf",
+            "S74bbb12798c3",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2014",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2014",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 25000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2014. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0631fa7ffbcf",
+            "S74bbb12798c3",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2015",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2015",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 25000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2015. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0631fa7ffbcf",
+            "S74bbb12798c3",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2016",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2016",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 25000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2016. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0631fa7ffbcf",
+            "S74bbb12798c3",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2017",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2017",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 30000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2017. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers."
+          ],
+          "sources": [
+            "S74bbb12798c3",
+            "S9e8766264a14",
+            "Sb10ac647b2a2",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2018",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2018",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 30000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2018. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers."
+          ],
+          "sources": [
+            "S74bbb12798c3",
+            "S9e8766264a14",
+            "Sb10ac647b2a2",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2019",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2019",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 30000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2019. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers."
+          ],
+          "sources": [
+            "S74bbb12798c3",
+            "S9e8766264a14",
+            "Sb10ac647b2a2",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2020",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2020",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 30000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2020. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers."
+          ],
+          "sources": [
+            "S74bbb12798c3",
+            "S9e8766264a14",
+            "Sb10ac647b2a2",
+            "Sd044b1a184f1"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2021",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2021",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 35000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2021. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S74bbb12798c3",
+            "S9e8766264a14"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2022",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2022",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 35000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2022. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S74bbb12798c3",
+            "S9e8766264a14"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2023",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2023",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 35000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2023. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S74bbb12798c3",
+            "S9e8766264a14"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2024",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2024",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 35000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2024. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S74bbb12798c3",
+            "S9e8766264a14"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: LUX_VAT_GENERAL_2025",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 50000; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: LUX_VAT_GENERAL_2025. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S74bbb12798c3"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 10000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2011",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 10000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2012",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 10000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2013",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 25000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2014",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 25000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2015",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 25000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2016",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 25000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2017",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 30000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2018",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 30000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2019",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 30000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2020",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 30000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2021",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 35000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2022",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 35000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2023",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 35000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2024",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 35000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2025",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2025",
+          "paragraphs": [
+            "Value: 1; status: verified_anchors_inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "Oldcompany-law313, later1711-4, small-group preparation exemption. Replaces earlier individual-account-only zero under common expanded scope;2010 amended-law and later anchors support continuity. Size-eligible parent companies with subsidiaries only; ordinary nonfinancial operating parents can qualify, not only financial holding companies. Group/public-interest exceptions held eligible. This is exemption from PREPARING a separate consolidation, not abridging the parent own accounts and not exemption from statutory audit. Binary legal availability, not all-firm coverage or take-up; between-anchor continuity inferred."
+          ],
+          "sources": [
+            "S8ea87e887900",
+            "S01ab51354b39"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "LUX_CHILDCARE_EXCLUDED",
+              "micro",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "Narrow licensed-home-childminding route, not broad ordinary multi-activity business scheme; not scored."
+            ],
+            [
+              "LUX_ORDINARY_MICRO_ABSENCE",
+              "micro",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "Scoped no general ordinary multi-activity presumptive-business regime: actual-net-profit/receipts-expenses rules apply. Agriculture, licensed home childminding and accessory volunteering forfaits are explicitly excluded narrow routes; no claim all forfaits are absent."
+            ],
+            [
+              "LUX_VOLUNTEERS_EXCLUDED",
+              "micro",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "Accessory volunteering cultural/sports/social remuneration; not ordinary business menu. Flat nominal allowances are excluded by common adjudication; EUR5000is a deduction maximum, not eligibility threshold."
+            ],
+            [
+              "LUX_VAT_GENERAL_2010",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "LUX_VAT_GENERAL_2011",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "LUX_VAT_GENERAL_2012",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "LUX_VAT_GENERAL_2013",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "LUX_VAT_GENERAL_2014",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "LUX_VAT_GENERAL_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "LUX_VAT_GENERAL_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "LUX_VAT_GENERAL_2017",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers."
+            ],
+            [
+              "LUX_VAT_GENERAL_2018",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers."
+            ],
+            [
+              "LUX_VAT_GENERAL_2019",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers."
+            ],
+            [
+              "LUX_VAT_GENERAL_2020",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling. Implementation corroborated by Commission2019 report of actual2017 exempt taxpayers."
+            ],
+            [
+              "LUX_VAT_GENERAL_2021",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "LUX_VAT_GENERAL_2022",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "LUX_VAT_GENERAL_2023",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "LUX_VAT_GENERAL_2024",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "LUX_VAT_GENERAL_2025",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. 2020 EU authorization is not national implementation of 35k; 35k starts 2021. Earlier interval continuity remains identified separately. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S01ab51354b39",
+    "S0631fa7ffbcf",
+    "S0b1e98b4acf2",
+    "S0bfd8df0ffcd",
+    "S0e72a873e0eb",
+    "S15a7e2582aa9",
+    "S2e76154e23ec",
+    "S2ecc2c898b05",
+    "S304c3df5cc4f",
+    "S31fdfeffcfbb",
+    "S34c5086d250b",
+    "S3bf3a8679518",
+    "S3f6713cb923a",
+    "S43f53081ee66",
+    "S4cf94daaafb4",
+    "S525cd14f5d0a",
+    "S52e12d189441",
+    "S6866f9f88224",
+    "S74bbb12798c3",
+    "S821247b000fa",
+    "S8ea87e887900",
+    "S9e8766264a14",
+    "Sa018084619a0",
+    "Sa55e4129ecfd",
+    "Sb061eea1ef09",
+    "Sb10ac647b2a2",
+    "Scf307effbe89",
+    "Sd044b1a184f1",
+    "Sd77408826b14",
+    "Sdce10b2a247c",
+    "Se375b9da8a08",
+    "Sed6fe8b698ce"
+  ]
+}

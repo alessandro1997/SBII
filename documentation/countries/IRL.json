@@ -1,0 +1,1393 @@
+{
+  "iso3": "IRL",
+  "country": "Ireland",
+  "title": "Ireland: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Ireland (IRL). Corporate-compatible: 16 complete annual scores. Broader scope: 16 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4737",
+              "0.2396",
+              "0.2396"
+            ],
+            [
+              2011,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4737",
+              "0.2396",
+              "0.2396"
+            ],
+            [
+              2012,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4737",
+              "0.2396",
+              "0.2396"
+            ],
+            [
+              2013,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4737",
+              "0.2396",
+              "0.2396"
+            ],
+            [
+              2014,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4737",
+              "0.2396",
+              "0.2396"
+            ],
+            [
+              2015,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4329",
+              "0.2328",
+              "0.2328"
+            ],
+            [
+              2016,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4329",
+              "0.2328",
+              "0.2328"
+            ],
+            [
+              2017,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4170",
+              "0.2301",
+              "0.2301"
+            ],
+            [
+              2018,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4170",
+              "0.2301",
+              "0.2301"
+            ],
+            [
+              2019,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4170",
+              "0.2301",
+              "0.2301"
+            ],
+            [
+              2020,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4170",
+              "0.2301",
+              "0.2301"
+            ],
+            [
+              2021,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4170",
+              "0.2301",
+              "0.2301"
+            ],
+            [
+              2022,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4170",
+              "0.2301",
+              "0.2301"
+            ],
+            [
+              2023,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9639",
+              "0.0000",
+              "0.4170",
+              "0.2301",
+              "0.2301"
+            ],
+            [
+              2024,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9615",
+              "0.0000",
+              "0.4079",
+              "0.2282",
+              "0.2282"
+            ],
+            [
+              2025,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9592",
+              "0.0000",
+              "0.4079",
+              "0.2279",
+              "0.2279"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "clip(0 / 20, 0, 1) = 0.0000",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: inferred_continuity_between_official_anchors.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Ordinary resident taxable trading companies only; statutory percentage schedule before credits, minimum tax, owner taxes, sector rules and group top-up taxes. Not an all-reliefs absence claim. Startup credit recorded separately; 25% income-type rate is not the large-firm comparator. Former section 22A had no rate advantage once standard rate reached 12.5%. Scoped zero: no SIZE-BASED reduced ordinary CIT schedule; excludes credits, allowances, sector taxes and owner tax. Date basis: financial_year_profits_apportioned_if_accounting_period_straddles. Original evidence status: inferred_continuity_between_official_anchors.",
+            "Original source IDs: NW_IRLRATE99;NW_IRLRATE15;NW_IRLSCOPE25"
+          ],
+          "sources": [
+            "S855e788a3c90",
+            "Se1cc650e9585",
+            "Se7e263ff696a"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: inferred_scoped_absence_source_backed_continuity.",
+            "Legal scope: optional_national_nonsector_turnover_lump_sum_or_deemed_income_replacement_for_corporate_profit_tax;ordinary_resident_incorporated_operating_firms;not_VAT_tonnage_nonprofits_owner_tax_or_accounts_relief",
+            "Coding interpretation: Scoped inference, NOT universal absence of SME support. TCA corporate accounting-period income/profits computation, Revenue comprehensive basis-of-charge overview and comparative inventory. Start-up credits, Knowledge Development Box and tonnage provisions do not meet ordinary non-sector turnover-replacement scope. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified.",
+            "Original source IDs: FP_OECD15;NW_IRLBASE97;NW_IRLSCOPE25;FP_IRL_BASE76;FP_IRL_BASEGUIDE"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S4dbe0bcb6895",
+            "Sa5ebc54c4bd2",
+            "Sdbeccedd7bd8",
+            "Se7e263ff696a"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: nominal_local_currency. Evidence status: not_applicable_documented_absence.",
+            "Legal scope: optional_national_nonsector_turnover_lump_sum_or_deemed_income_replacement_for_corporate_profit_tax;ordinary_resident_incorporated_operating_firms;not_VAT_tonnage_nonprofits_owner_tax_or_accounts_relief",
+            "Coding interpretation: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. TCA corporate accounting-period income/profits computation, Revenue comprehensive basis-of-charge overview and comparative inventory. Start-up credits, Knowledge Development Box and tonnage provisions do not meet ordinary non-sector turnover-replacement scope. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified.",
+            "Original source IDs: FP_OECD15;NW_IRLBASE97;NW_IRLSCOPE25;FP_IRL_BASE76;FP_IRL_BASEGUIDE"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S4dbe0bcb6895",
+            "Sa5ebc54c4bd2",
+            "Sdbeccedd7bd8",
+            "Se7e263ff696a"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO_4217. Evidence status: not_applicable_documented_absence.",
+            "Legal scope: optional_national_nonsector_turnover_lump_sum_or_deemed_income_replacement_for_corporate_profit_tax;ordinary_resident_incorporated_operating_firms;not_VAT_tonnage_nonprofits_owner_tax_or_accounts_relief",
+            "Coding interpretation: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. TCA corporate accounting-period income/profits computation, Revenue comprehensive basis-of-charge overview and comparative inventory. Start-up credits, Knowledge Development Box and tonnage provisions do not meet ordinary non-sector turnover-replacement scope. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified.",
+            "Original source IDs: FP_OECD15;NW_IRLBASE97;NW_IRLSCOPE25;FP_IRL_BASE76;FP_IRL_BASEGUIDE"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S4dbe0bcb6895",
+            "Sa5ebc54c4bd2",
+            "Sdbeccedd7bd8",
+            "Se7e263ff696a"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 0",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2023",
+              "37500 EUR / 1 = EUR 37500; 1 / (1 + 37500 / 1000000) = 0.9639",
+              "0.9639",
+              "0.1606"
+            ],
+            [
+              "2024",
+              "40000 EUR / 1 = EUR 40000; 1 / (1 + 40000 / 1000000) = 0.9615",
+              "0.9615",
+              "0.1603"
+            ],
+            [
+              "2025",
+              "42500 EUR / 1 = EUR 42500; 1 / (1 + 42500 / 1000000) = 0.9592",
+              "0.9592",
+              "0.1599"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010-2023",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: IRL_2008;IRL_2023"
+          ],
+          "sources": [
+            "S33a3944379e0",
+            "S6a7fe48a57f7"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: IRL_2024;IRL_2023"
+          ],
+          "sources": [
+            "S33a3944379e0",
+            "S855e066cf184"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: IRL_2025;IRL_2025_CONFIRM"
+          ],
+          "sources": [
+            "S6f8544a5002e",
+            "S75a304d0bcd3"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010-2023",
+          "paragraphs": [
+            "Recorded value: 37500; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: IRL_2008;IRL_2023"
+          ],
+          "sources": [
+            "S33a3944379e0",
+            "S6a7fe48a57f7"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2024",
+          "paragraphs": [
+            "Recorded value: 40000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: IRL_2024;IRL_2023"
+          ],
+          "sources": [
+            "S33a3944379e0",
+            "S855e066cf184"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2025",
+          "paragraphs": [
+            "Recorded value: 42500; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: IRL_2025;IRL_2025_CONFIRM"
+          ],
+          "sources": [
+            "S6f8544a5002e",
+            "S75a304d0bcd3"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010-2023",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: IRL_2008;IRL_2023"
+          ],
+          "sources": [
+            "S33a3944379e0",
+            "S6a7fe48a57f7"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2024",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: IRL_2024;IRL_2023"
+          ],
+          "sources": [
+            "S33a3944379e0",
+            "S855e066cf184"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: IRL_2025;IRL_2025_CONFIRM"
+          ],
+          "sources": [
+            "S6f8544a5002e",
+            "S75a304d0bcd3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Qualifying employer-charge provision available = 0; no amount weighting.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: inferred_scoped_absence_source_backed_continuity.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Scoped national employer PRSI size-eligibility classification. Ordinary lower PRSI band is individual-worker weekly pay, not firm payroll. Employer Job PRSI incentive claim-number cap (5% workforce or5 jobs) did not restrict eligible firm size; JobsPlus worker-targeted without size gate. Start-up CIT credits, general wage subsidies and worker-only reductions excluded. Comparative inventory and official comprehensive PRSI history jointly support zero; not annually reverified.",
+            "Original source IDs: FP_IRL_PRSI;FP_IRL_PRSIBASE;FP_IRL_JOB10;FP_IRL_JOBS;FP_OECD15"
+          ],
+          "sources": [
+            "S26483270373e",
+            "S34c5086d250b",
+            "Sa6fa3d7e8960",
+            "Sb1dc8b5f6618",
+            "Sc806ef1137d2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2011",
+              "Audit rule all_three; EUR turnover / EUR assets / employees = 7300000 / 3650000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.1667. (0.60*0.16666667 + 0.20*1 + 0.10*1 + 0.05*1) / 0.95 = 0.4737",
+              "0.4737",
+              "0.0789"
+            ],
+            [
+              "2012-2014",
+              "Audit rule all_three; EUR turnover / EUR assets / employees = 8800000 / 4400000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.1667. (0.60*0.16666667 + 0.20*1 + 0.10*1 + 0.05*1) / 0.95 = 0.4737",
+              "0.4737",
+              "0.0789"
+            ],
+            [
+              "2015-2016",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 8800000 / 4400000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.1020. (0.60*0.10204082 + 0.20*1 + 0.10*1 + 0.05*1) / 0.95 = 0.4329",
+              "0.4329",
+              "0.0721"
+            ],
+            [
+              "2017-2023",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 12000000 / 6000000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.0769. (0.60*0.076923077 + 0.20*1 + 0.10*1 + 0.05*1) / 0.95 = 0.4170",
+              "0.4170",
+              "0.0695"
+            ],
+            [
+              "2024-2025",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 15000000 / 7500000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.0625. (0.60*0.0625 + 0.20*1 + 0.10*1 + 0.05*1) / 0.95 = 0.4079",
+              "0.4079",
+              "0.0680"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010-2011",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD06;FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577",
+            "Scd09e5232ea8"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2012-2014",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2015-2016",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_ACT14"
+          ],
+          "sources": [
+            "S6f809375c58d"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2017-2023",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC17;NW_IRLDATES17;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S982da6fc61c1",
+            "Secbb66246fbc"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC24;NW_IRLDATES;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S6eeb590de670",
+            "Sabe07a8fa74e"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010-2011",
+          "paragraphs": [
+            "Recorded value: 7300000; unit: EUR. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD06;FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577",
+            "Scd09e5232ea8"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2012-2014",
+          "paragraphs": [
+            "Recorded value: 8800000; unit: EUR. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2015-2016",
+          "paragraphs": [
+            "Recorded value: 8800000; unit: EUR. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_ACT14"
+          ],
+          "sources": [
+            "S6f809375c58d"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2017-2023",
+          "paragraphs": [
+            "Recorded value: 12000000; unit: EUR. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC17;NW_IRLDATES17;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S982da6fc61c1",
+            "Secbb66246fbc"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 15000000; unit: EUR. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC24;NW_IRLDATES;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S6eeb590de670",
+            "Sabe07a8fa74e"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010-2011",
+          "paragraphs": [
+            "Recorded value: 3650000; unit: EUR. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD06;FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577",
+            "Scd09e5232ea8"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2012-2014",
+          "paragraphs": [
+            "Recorded value: 4400000; unit: EUR. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2015-2016",
+          "paragraphs": [
+            "Recorded value: 4400000; unit: EUR. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_ACT14"
+          ],
+          "sources": [
+            "S6f809375c58d"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2017-2023",
+          "paragraphs": [
+            "Recorded value: 6000000; unit: EUR. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC17;NW_IRLDATES17;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S982da6fc61c1",
+            "Secbb66246fbc"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 7500000; unit: EUR. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC24;NW_IRLDATES;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S6eeb590de670",
+            "Sabe07a8fa74e"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010-2011",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD06;FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577",
+            "Scd09e5232ea8"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2012-2014",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2015-2016",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_ACT14"
+          ],
+          "sources": [
+            "S6f809375c58d"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2017-2023",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC17;NW_IRLDATES17;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S982da6fc61c1",
+            "Secbb66246fbc"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC24;NW_IRLDATES;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S6eeb590de670",
+            "Sabe07a8fa74e"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010-2011",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD06;FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577",
+            "Scd09e5232ea8"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2012-2014",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2015-2016",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_ACT14"
+          ],
+          "sources": [
+            "S6f809375c58d"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2017-2023",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC17;NW_IRLDATES17;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S982da6fc61c1",
+            "Secbb66246fbc"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2024-2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC24;NW_IRLDATES;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S6eeb590de670",
+            "Sabe07a8fa74e"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010-2011",
+          "paragraphs": [
+            "Recorded value: ALL_3_limits_met_current_AND_preceding_year;first_year_exception; unit: legal_rule. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD06;FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577",
+            "Scd09e5232ea8"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2012-2014",
+          "paragraphs": [
+            "Recorded value: ALL_3_limits_met_current_AND_preceding_year;first_year_exception; unit: legal_rule. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_AUD12"
+          ],
+          "sources": [
+            "S68d4a972a577"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2015-2016",
+          "paragraphs": [
+            "Recorded value: at_least_2_of_3;section350_two_year_persistence;first_year_exception; unit: legal_rule. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: FP_IRL_ACT14"
+          ],
+          "sources": [
+            "S6f809375c58d"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2017-2023",
+          "paragraphs": [
+            "Recorded value: at_least_2_of_3;two_year_persistence;small_group_test;first_year_exception; unit: legal_rule. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC17;NW_IRLDATES17;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S982da6fc61c1",
+            "Secbb66246fbc"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2024-2025",
+          "paragraphs": [
+            "Recorded value: at_least_2_of_3;two_year_persistence;small_group_test;first_year_exception; unit: legal_rule. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_qualifying_private_company;nonfinancial;shareholder_and_filing_conditions",
+            "Coding interpretation: Shareholders with10% voting rights may require audit; excluded entities and group conditions apply. Timely annual-return requirements are separate eligibility gates; from16 July2025 repeated lateness (more than once in5 years) loses following2 years. 2015 Companies Act commencement; 2017 and2024 retrospective elections not known at earlier year ends.",
+            "Original source IDs: NW_IRLAC24;NW_IRLDATES;FP_IRL_CRO"
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S6eeb590de670",
+            "Sabe07a8fa74e"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2014",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: 1986 Act10 small-private-company abridged balance-sheet/publication relief continuing until replacement Companies Act2014 commenced2015.",
+            "Original source IDs: FP_IRL_ABRIDGE86;FP_IRL_ACT14"
+          ],
+          "sources": [
+            "S3663f2fa9778",
+            "S6f809375c58d"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2015-2016",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Sections352-353 abridged financial statements, separately from audit exemption.",
+            "Original source IDs: FP_IRL_ACT14"
+          ],
+          "sources": [
+            "S6f809375c58d"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2017-2023",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Administrative company category, NOT turnover taxation. Micro additionally requires small-company eligibility and excludes specified investment/holding/consolidated subsidiary entities. Optional early elections separately coded. Reduced financial statements/disclosures; not a micro profit-tax regime. Later-enacted retrospective elections excluded. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_IRLAC17;NW_IRLDATES17;NW_IRLAC24"
+          ],
+          "sources": [
+            "S6eeb590de670",
+            "S982da6fc61c1",
+            "Secbb66246fbc"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Administrative company category, NOT turnover taxation. Micro additionally requires small-company eligibility and excludes specified investment/holding/consolidated subsidiary entities. Optional early elections separately coded. Reduced financial statements/disclosures; not a micro profit-tax regime. Later-enacted retrospective elections excluded. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_IRLAC24;NW_IRLDATES;NW_IRLAC17"
+          ],
+          "sources": [
+            "S6eeb590de670",
+            "Sabe07a8fa74e",
+            "Secbb66246fbc"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Reduced VAT filing frequency keyed to annual VAT liability, not a turnover ceiling.",
+            "Original source IDs: FP_IRL_FILING10;FP_IRL_FILING"
+          ],
+          "sources": [
+            "S92b8d3d408a6",
+            "Sc5083296ab35"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Small-turnover route, not solely retail/customer-composition route. Binary continuity; historical nominal thresholds differ.",
+            "Original source IDs: FP_IRL_CASH13;FP_IRL_CASH"
+          ],
+          "sources": [
+            "S4873c29bffe2",
+            "Sb1d82cc4a03f"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010-2011",
+          "paragraphs": [
+            "Rule: all_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Static eligibility frontier for an ordinary qualifying private company; non-size conditions held eligible. Assume same scaled firm profile throughout statutory lookback, not an observed beneficiary share. Companies Amendment(No2) Act1999 section32 as amended: all three limits required.2015 Act changes to two-of-three."
+          ],
+          "sources": [
+            "S68d4a972a577",
+            "Scd09e5232ea8"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2012-2014",
+          "paragraphs": [
+            "Rule: all_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Static eligibility frontier for an ordinary qualifying private company; non-size conditions held eligible. Assume same scaled firm profile throughout statutory lookback, not an observed beneficiary share. Companies Amendment(No2) Act1999 section32 as amended: all three limits required.2015 Act changes to two-of-three."
+          ],
+          "sources": [
+            "S68d4a972a577"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2015-2016",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Static eligibility frontier for an ordinary qualifying private company; non-size conditions held eligible. Assume same scaled firm profile throughout statutory lookback, not an observed beneficiary share. Companies Act2014 sections350/358: two-of-three. Timely filing/shareholder veto/group exceptions held satisfied."
+          ],
+          "sources": [
+            "S6f809375c58d"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2017-2023",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Static eligibility frontier for an ordinary qualifying private company; non-size conditions held eligible. Assume same scaled firm profile throughout statutory lookback, not an observed beneficiary share. Companies Act2014 sections350/358: two-of-three. Timely filing/shareholder veto/group exceptions held satisfied."
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "S982da6fc61c1",
+            "Secbb66246fbc"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2024-2025",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Static eligibility frontier for an ordinary qualifying private company; non-size conditions held eligible. Assume same scaled firm profile throughout statutory lookback, not an observed beneficiary share. Companies Act2014 sections350/358: two-of-three. Timely filing/shareholder veto/group exceptions held satisfied."
+          ],
+          "sources": [
+            "S3b1caee48af7",
+            "Sabe07a8fa74e",
+            "S6eeb590de670"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate targeting 0, additional targeting 0) = 0.0000; additional ceiling EUR unresolved / inapplicable, rule absent.",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate availability 0, additional-regime availability 0) = 0.0000",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2023",
+              "max(corporate targeting 0.96385542, additional targeting 0.96385542) = 0.9639; additional ceiling EUR 37500, rule capped.",
+              "0.9639"
+            ],
+            [
+              "2024",
+              "max(corporate targeting 0.96153846, additional targeting 0.96153846) = 0.9615; additional ceiling EUR 40000, rule capped.",
+              "0.9615"
+            ],
+            [
+              "2025",
+              "max(corporate targeting 0.95923261, additional targeting 0.95923261) = 0.9592; additional ceiling EUR 42500, rule capped.",
+              "0.9592"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010-2025",
+          "paragraphs": [
+            "Regime IDs: IRL_ordinary_profit_scope",
+            "Review / evidence: reviewed / scoped_absence_inference_continuity",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: IRL_ordinary_profit_scope. Scoped absence inference, not annual statutory census. Schedule D Cases I/II ordinary actual-profit computation, TCA1997 section81 and Revenue guidance. Employee flat-rate expenses, personal credits, capital allowances and sector relief are outside scope.",
+            "Corporate-menu conditions: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. TCA corporate accounting-period income/profits computation, Revenue comprehensive basis-of-charge overview and comparative inventory. Start-up credits, Knowledge Development Box and tonnage provisions do not meet ordinary non-sector turnover-replacement scope. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified."
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S4dbe0bcb6895",
+            "S6cb5b7417077",
+            "S715ff12a2ecf",
+            "Sa5ebc54c4bd2",
+            "Sb208003c503a",
+            "Sdbeccedd7bd8",
+            "Se7e263ff696a"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010-2025",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 0 / [blank] / [blank] / absent",
+            "Status: reviewed / scoped_absence_inference_continuity"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010-2023",
+          "paragraphs": [
+            "Regime IDs: IRL_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 37500; selector: equal_scores",
+            "Coding interpretation: Selected: IRL_domestic_VAT. Ordinary services ceiling selected as smaller general category; higher goods ceiling is not selected. Property-specific nil thresholds and intra-EU acquisition thresholds excluded.",
+            "Corporate-menu conditions: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule."
+          ],
+          "sources": [
+            "S33a3944379e0",
+            "S6a7fe48a57f7",
+            "S75a304d0bcd3"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2024",
+          "paragraphs": [
+            "Regime IDs: IRL_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 40000; selector: equal_scores",
+            "Coding interpretation: Selected: IRL_domestic_VAT. Ordinary services ceiling selected as smaller general category; higher goods ceiling is not selected. Property-specific nil thresholds and intra-EU acquisition thresholds excluded.",
+            "Corporate-menu conditions: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule."
+          ],
+          "sources": [
+            "S33a3944379e0",
+            "S75a304d0bcd3",
+            "S855e066cf184"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: IRL_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 42500; selector: equal_scores",
+            "Coding interpretation: Selected: IRL_domestic_VAT. Ordinary services ceiling selected as smaller general category; higher goods ceiling is not selected. Property-specific nil thresholds and intra-EU acquisition thresholds excluded.",
+            "Corporate-menu conditions: Separate goods/services ceilings; goods mix and manufactured zero-rated-input exceptions matter. Do not average ceilings or assign goods ceiling to every business. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule."
+          ],
+          "sources": [
+            "S6f8544a5002e",
+            "S75a304d0bcd3"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010-2023",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 37500 / EUR / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2024",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 40000 / EUR / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2025",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 42500 / EUR / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2013",
+          "paragraphs": [
+            "Value: 1; status: source_backed_continuity_not_annual_verification",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "NAMED nonduplicated instrument: size-conditioned exemption from preparing CONSOLIDATED GROUP accounts. Separate task from abridging own-company statements, auditing, tax-return frequency or cash timing. Availability for qualifying nonfinancial parent companies, not all standalone firms; group-size/listing conditions apply. Residual scoring concern is subgroup eligibility, not duplicate accounting provision; see structural_scoring_issues.csv."
+          ],
+          "sources": [
+            "S8a5726ab5939"
+          ]
+        },
+        {
+          "title": "Unscored other administrative relief | 2014-2025",
+          "paragraphs": [
+            "Value: 1; status: source_backed_continuity_not_annual_verification",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "NAMED simplification: exemption from machine-tagged iXBRL financial-statement submission to Revenue. All three size limits met; tax filing still due. Separate from statutory abridged accounts and VAT return frequency; residual overlap in reporting burden explicitly retained, not a second abridgement score.2014 rollout not backdated to2013 accounts."
+          ],
+          "sources": [
+            "Scce66c22c0b7",
+            "Scbfc9cd04776"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "IRL_ordinary_profit_scope",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Scoped absence inference, not annual statutory census. Schedule D Cases I/II ordinary actual-profit computation, TCA1997 section81 and Revenue guidance. Employee flat-rate expenses, personal credits, capital allowances and sector relief are outside scope."
+            ],
+            [
+              "IRL_domestic_VAT",
+              "vat",
+              "2010-01-01 to 2023-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Ordinary services ceiling selected as smaller general category; higher goods ceiling is not selected. Property-specific nil thresholds and intra-EU acquisition thresholds excluded."
+            ],
+            [
+              "IRL_domestic_VAT",
+              "vat",
+              "2024-01-01 to 2024-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Ordinary services ceiling selected as smaller general category; higher goods ceiling is not selected. Property-specific nil thresholds and intra-EU acquisition thresholds excluded."
+            ],
+            [
+              "IRL_domestic_VAT",
+              "vat",
+              "2025-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Ordinary services ceiling selected as smaller general category; higher goods ceiling is not selected. Property-specific nil thresholds and intra-EU acquisition thresholds excluded."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S26483270373e",
+    "S33a3944379e0",
+    "S34c5086d250b",
+    "S3663f2fa9778",
+    "S3b1caee48af7",
+    "S4873c29bffe2",
+    "S4dbe0bcb6895",
+    "S68d4a972a577",
+    "S6a7fe48a57f7",
+    "S6cb5b7417077",
+    "S6eeb590de670",
+    "S6f809375c58d",
+    "S6f8544a5002e",
+    "S715ff12a2ecf",
+    "S75a304d0bcd3",
+    "S855e066cf184",
+    "S855e788a3c90",
+    "S8a5726ab5939",
+    "S92b8d3d408a6",
+    "S982da6fc61c1",
+    "Sa5ebc54c4bd2",
+    "Sa6fa3d7e8960",
+    "Sabe07a8fa74e",
+    "Sb1d82cc4a03f",
+    "Sb1dc8b5f6618",
+    "Sb208003c503a",
+    "Sc5083296ab35",
+    "Sc806ef1137d2",
+    "Scbfc9cd04776",
+    "Scce66c22c0b7",
+    "Scd09e5232ea8",
+    "Sdbeccedd7bd8",
+    "Se1cc650e9585",
+    "Se7e263ff696a",
+    "Secbb66246fbc"
+  ]
+}

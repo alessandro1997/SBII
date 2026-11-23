@@ -1,0 +1,1753 @@
+{
+  "iso3": "ITA",
+  "country": "Italy",
+  "title": "Italy: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Italy (ITA). Corporate-compatible: 16 complete annual scores. Broader scope: 16 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.3276",
+              "0.2213",
+              "0.3831"
+            ],
+            [
+              2011,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.3276",
+              "0.2213",
+              "0.3831"
+            ],
+            [
+              2012,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.3276",
+              "0.2213",
+              "0.3831"
+            ],
+            [
+              2013,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.3276",
+              "0.2213",
+              "0.3831"
+            ],
+            [
+              2014,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.3276",
+              "0.2213",
+              "0.3831"
+            ],
+            [
+              2015,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.3276",
+              "0.2213",
+              "0.7163"
+            ],
+            [
+              2016,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.3276",
+              "0.2213",
+              "0.7131"
+            ],
+            [
+              2017,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.3276",
+              "0.2213",
+              "0.7131"
+            ],
+            [
+              2018,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.3276",
+              "0.2213",
+              "0.7131"
+            ],
+            [
+              2019,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.4737",
+              "0.2456",
+              "0.7306"
+            ],
+            [
+              2020,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.4737",
+              "0.2456",
+              "0.7306"
+            ],
+            [
+              2021,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.4737",
+              "0.2456",
+              "0.7306"
+            ],
+            [
+              2022,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.4737",
+              "0.2456",
+              "0.7306"
+            ],
+            [
+              2023,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.4737",
+              "0.2456",
+              "0.7277"
+            ],
+            [
+              2024,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.4737",
+              "0.2456",
+              "0.7277"
+            ],
+            [
+              2025,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.4737",
+              "0.2456",
+              "0.7277"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "clip(0 / 20, 0, 1) = 0.0000",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010-2016",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: verified_scope_inferred_continuity.",
+            "Legal scope: Ordinary resident capital-company central profit-tax schedule only; not universal absence of incentives.",
+            "Coding interpretation: TUIR article 77 single ordinary IRES rate; Law 208/2015 article 1(61) replaces 27.5% with 24% only from fiscal years after 31 December 2016. No size band in this schedule for ordinary resident capital companies. Earlier continuity inferred; sector, cooperative, optional transparency and investment rules excluded.",
+            "Original source IDs: scope:020:0|scope:020:1"
+          ],
+          "sources": [
+            "Sd59254d16d4c",
+            "Se6a6937a007b"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2017-2024",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: verified_scope_inferred_continuity.",
+            "Legal scope: Ordinary resident capital-company central profit-tax schedule only; not universal absence of incentives.",
+            "Coding interpretation: TUIR article 77 and Law 208/2015 article 1(61) establish an unbanded ordinary 24% IRES schedule from 2017. Continuity to 2024 inferred from later statutory text, not an inventory of conditional reductions, credits or exemptions.",
+            "Original source IDs: scope:021:0|scope:021:1"
+          ],
+          "sources": [
+            "Sd59254d16d4c",
+            "Se6a6937a007b"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: verified_primary_scope.",
+            "Legal scope: Ordinary resident capital-company central profit-tax schedule only; not universal absence of incentives.",
+            "Coding interpretation: Ordinary article 77 schedule has no small-profit/turnover band. This zero DOES NOT mean no reduced corporate rate: 2025 IRES premiale reduces it by four percentage points under investment, retained-profit and employment conditions. Calendar-year convention; non-calendar fiscal years require separate mapping.",
+            "Original source IDs: scope:022:0|scope:022:1"
+          ],
+          "sources": [
+            "S35ce7cf4a943",
+            "Sd59254d16d4c"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_absence_inferred_tax_base_continuity.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Comprehensive tax-accounting regime inventory makes ordinary accounting mandatory for capital companies regardless of turnover. DPR600/1973 articles13-18 and ordinary IRES base distinguish personal/partnership forfait and cash schemes. Transparency allocates actual profit rather than replacing its base; sectoral agriculture/shipping excluded. Historical2010-25 continuity of this structural rule inferred, not annual verification.",
+            "Original source IDs: ITA_ORDINARY_BOOKS|ITA_BOOKS_CURRENT|OECD_SME_2015"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S73d30bf132f3",
+            "Sd93934dd8362"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: local_currency. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Comprehensive tax-accounting regime inventory makes ordinary accounting mandatory for capital companies regardless of turnover. DPR600/1973 articles13-18 and ordinary IRES base distinguish personal/partnership forfait and cash schemes. Transparency allocates actual profit rather than replacing its base; sectoral agriculture/shipping excluded. Historical2010-25 continuity of this structural rule inferred, not annual verification.",
+            "Original source IDs: ITA_ORDINARY_BOOKS|ITA_BOOKS_CURRENT|OECD_SME_2015"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S73d30bf132f3",
+            "Sd93934dd8362"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO4217. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Comprehensive tax-accounting regime inventory makes ordinary accounting mandatory for capital companies regardless of turnover. DPR600/1973 articles13-18 and ordinary IRES base distinguish personal/partnership forfait and cash schemes. Transparency allocates actual profit rather than replacing its base; sectoral agriculture/shipping excluded. Historical2010-25 continuity of this structural rule inferred, not annual verification.",
+            "Original source IDs: ITA_ORDINARY_BOOKS|ITA_BOOKS_CURRENT|OECD_SME_2015"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S73d30bf132f3",
+            "Sd93934dd8362"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 0",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010-2014",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_absence_inferred_continuity.",
+            "Legal scope: General domestic small-business VAT exemption for ordinary resident capital companies; sector exemptions excluded.",
+            "Coding interpretation: General domestic regimes minimi and successor vantaggio restrict entry to natural persons; current Commission complete domestic SME description corroborates boundary. Continuity inferred.",
+            "Original source IDs: ITA_VAT_2025|ITA_VAT_PREDECESSOR:28:0|ITA_VAT_PREDECESSOR:28:1|ITA_VAT_PREDECESSOR:29:0|ITA_VAT_PREDECESSOR:29:1|ITA_VAT_PREDECESSOR:30:0|ITA_VAT_PREDECESSOR:30:1|ITA_VAT_PREDECESSOR:30:2"
+          ],
+          "sources": [
+            "S655dfca7c819",
+            "S72b2d8690e9c",
+            "S867b6f697e87",
+            "Sb6087183c2a9",
+            "Sf632d18dad69"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2015-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: verified_scoped_absence.",
+            "Legal scope: General domestic small-business VAT exemption for ordinary resident capital companies; sector exemptions excluded.",
+            "Coding interpretation: 2015 OECD natural-person scheme and2025 Commission domestic-rule endpoint establish corporate exclusion; intervening continuity inferred. This does not resolve all micro income-tax alternatives.",
+            "Original source IDs: ITA_VAT_2025|OECD_SME_2015"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S72b2d8690e9c"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010-2014",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: local_currency. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: General domestic small-business VAT exemption for ordinary resident capital companies; sector exemptions excluded.",
+            "Coding interpretation: General domestic regimes minimi and successor vantaggio restrict entry to natural persons; current Commission complete domestic SME description corroborates boundary. Continuity inferred.",
+            "Original source IDs: ITA_VAT_2025|ITA_VAT_PREDECESSOR:28:0|ITA_VAT_PREDECESSOR:28:1|ITA_VAT_PREDECESSOR:29:0|ITA_VAT_PREDECESSOR:29:1|ITA_VAT_PREDECESSOR:30:0|ITA_VAT_PREDECESSOR:30:1|ITA_VAT_PREDECESSOR:30:2"
+          ],
+          "sources": [
+            "S655dfca7c819",
+            "S72b2d8690e9c",
+            "S867b6f697e87",
+            "Sb6087183c2a9",
+            "Sf632d18dad69"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2015-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: local_currency. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: General domestic small-business VAT exemption for ordinary resident capital companies; sector exemptions excluded.",
+            "Coding interpretation: 2015 OECD natural-person scheme and2025 Commission domestic-rule endpoint establish corporate exclusion; intervening continuity inferred. This does not resolve all micro income-tax alternatives.",
+            "Original source IDs: ITA_VAT_2025|OECD_SME_2015"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S72b2d8690e9c"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010-2014",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO4217. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: General domestic small-business VAT exemption for ordinary resident capital companies; sector exemptions excluded.",
+            "Coding interpretation: General domestic regimes minimi and successor vantaggio restrict entry to natural persons; current Commission complete domestic SME description corroborates boundary. Continuity inferred.",
+            "Original source IDs: ITA_VAT_2025|ITA_VAT_PREDECESSOR:28:0|ITA_VAT_PREDECESSOR:28:1|ITA_VAT_PREDECESSOR:29:0|ITA_VAT_PREDECESSOR:29:1|ITA_VAT_PREDECESSOR:30:0|ITA_VAT_PREDECESSOR:30:1|ITA_VAT_PREDECESSOR:30:2"
+          ],
+          "sources": [
+            "S655dfca7c819",
+            "S72b2d8690e9c",
+            "S867b6f697e87",
+            "Sb6087183c2a9",
+            "Sf632d18dad69"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2015-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO4217. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: General domestic small-business VAT exemption for ordinary resident capital companies; sector exemptions excluded.",
+            "Coding interpretation: 2015 OECD natural-person scheme and2025 Commission domestic-rule endpoint establish corporate exclusion; intervening continuity inferred. This does not resolve all micro income-tax alternatives.",
+            "Original source IDs: ITA_VAT_2025|OECD_SME_2015"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S72b2d8690e9c"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Qualifying employer-charge provision available = 1; no amount weighting.",
+              "1.0000",
+              "0.1667"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary national private incorporated employers: size-conditioned employer-contribution relief OR exemption from disability/quota/rehabilitation compensation levies. Excludes worker-only, sector-only and region-only relief, public-employer-only quotas, nonmonetary hiring duties and individually adjudicated administrative enforcement fines. The last exclusion is a separately exported harmonization boundary, not unknown law.",
+            "Coding interpretation: Duration linked to leave and child first birthday (or1year after placement), not unconditional12months from hiring.2010 is panel truncation; continuity between official2001/2014/2025 descriptions inferred.2026 proposal excluded. Employer contribution reduction for replacement worker only; not average firm payroll rate. BROAD LEVY REVIEW: Law68/1999article5(3) authorized partial exemption requires fund contribution per uncovered worker/day. Not a general unconditional payment-in-lieu election. Later high-risk route is not backcast. Existing under20employer parental-replacement contribution relief already gives1 throughout2010-25.",
+            "Original source IDs: expansion:ITA_REPLACE_2001|expansion:ITA_REPLACE_2014|expansion:ITA_REPLACE_2025|ITA_QUOTA_L681999|ITA_QUOTA_GUIDANCE2024"
+          ],
+          "sources": [
+            "S1487bd63eddf",
+            "S152f71e0891c",
+            "S18bcc720e69f",
+            "Sb0ee455b3a1a",
+            "Sfc46df7c7834"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2018",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 8800000 / 4400000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.1020. (0.60*0.10204082 + 0.20*1 + 0.10*0 + 0.05*1) / 0.95 = 0.3276",
+              "0.3276",
+              "0.0546"
+            ],
+            [
+              "2019-2025",
+              "Audit rule all_three; EUR turnover / EUR assets / employees = 4000000 / 4000000 / 20; normalized by 1000000 / 500000 / 10; audit subscore = 0.3333. (0.60*0.33333333 + 0.20*1 + 0.10*0 + 0.05*1) / 0.95 = 0.4737",
+              "0.4737",
+              "0.0789"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010-2013",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not SpA.",
+            "Coding interpretation: 2010 article2477 amendment and2014 repeal anchor. Share-capital gate is additional, not an asset limit; retained in audit_logic because schema has no capital field.",
+            "Original source IDs: ITA_AUDIT_2010|ITA_ABRIDGED_2008|ITA_AUDIT_2014"
+          ],
+          "sources": [
+            "S335b2ac24565",
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2014-2018",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not a general exemption for SpA.",
+            "Coding interpretation: Year-end statutory rule following2014 repeal of share-capital trigger. Abridged-account thresholds are used only because2477 expressly cross-refers to2435-bis.",
+            "Original source IDs: ITA_AUDIT_2014|ITA_ABRIDGED_2008"
+          ],
+          "sources": [
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2019-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl; not SpA.",
+            "Coding interpretation: Law-in-force year-end size criteria. Appointment deadlines for newly captured firms were postponed, ultimately to2022-accounts approval in2023; not a claim that all affected firms were audited in2019-22.",
+            "Original source IDs: ITA_AUDIT_2019"
+          ],
+          "sources": [
+            "S062e7d185c84"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010-2013",
+          "paragraphs": [
+            "Recorded value: 8800000; unit: EUR. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not SpA.",
+            "Coding interpretation: 2010 article2477 amendment and2014 repeal anchor. Share-capital gate is additional, not an asset limit; retained in audit_logic because schema has no capital field.",
+            "Original source IDs: ITA_AUDIT_2010|ITA_ABRIDGED_2008|ITA_AUDIT_2014"
+          ],
+          "sources": [
+            "S335b2ac24565",
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2014-2018",
+          "paragraphs": [
+            "Recorded value: 8800000; unit: EUR. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not a general exemption for SpA.",
+            "Coding interpretation: Year-end statutory rule following2014 repeal of share-capital trigger. Abridged-account thresholds are used only because2477 expressly cross-refers to2435-bis.",
+            "Original source IDs: ITA_AUDIT_2014|ITA_ABRIDGED_2008"
+          ],
+          "sources": [
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2019-2025",
+          "paragraphs": [
+            "Recorded value: 4000000; unit: EUR. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl; not SpA.",
+            "Coding interpretation: Law-in-force year-end size criteria. Appointment deadlines for newly captured firms were postponed, ultimately to2022-accounts approval in2023; not a claim that all affected firms were audited in2019-22.",
+            "Original source IDs: ITA_AUDIT_2019"
+          ],
+          "sources": [
+            "S062e7d185c84"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010-2013",
+          "paragraphs": [
+            "Recorded value: 4400000; unit: EUR. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not SpA.",
+            "Coding interpretation: 2010 article2477 amendment and2014 repeal anchor. Share-capital gate is additional, not an asset limit; retained in audit_logic because schema has no capital field.",
+            "Original source IDs: ITA_AUDIT_2010|ITA_ABRIDGED_2008|ITA_AUDIT_2014"
+          ],
+          "sources": [
+            "S335b2ac24565",
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2014-2018",
+          "paragraphs": [
+            "Recorded value: 4400000; unit: EUR. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not a general exemption for SpA.",
+            "Coding interpretation: Year-end statutory rule following2014 repeal of share-capital trigger. Abridged-account thresholds are used only because2477 expressly cross-refers to2435-bis.",
+            "Original source IDs: ITA_AUDIT_2014|ITA_ABRIDGED_2008"
+          ],
+          "sources": [
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2019-2025",
+          "paragraphs": [
+            "Recorded value: 4000000; unit: EUR. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl; not SpA.",
+            "Coding interpretation: Law-in-force year-end size criteria. Appointment deadlines for newly captured firms were postponed, ultimately to2022-accounts approval in2023; not a claim that all affected firms were audited in2019-22.",
+            "Original source IDs: ITA_AUDIT_2019"
+          ],
+          "sources": [
+            "S062e7d185c84"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010-2013",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons_or_FTE. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not SpA.",
+            "Coding interpretation: 2010 article2477 amendment and2014 repeal anchor. Share-capital gate is additional, not an asset limit; retained in audit_logic because schema has no capital field.",
+            "Original source IDs: ITA_AUDIT_2010|ITA_ABRIDGED_2008|ITA_AUDIT_2014"
+          ],
+          "sources": [
+            "S335b2ac24565",
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2014-2018",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons_or_FTE. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not a general exemption for SpA.",
+            "Coding interpretation: Year-end statutory rule following2014 repeal of share-capital trigger. Abridged-account thresholds are used only because2477 expressly cross-refers to2435-bis.",
+            "Original source IDs: ITA_AUDIT_2014|ITA_ABRIDGED_2008"
+          ],
+          "sources": [
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2019-2025",
+          "paragraphs": [
+            "Recorded value: 20; unit: persons_or_FTE. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl; not SpA.",
+            "Coding interpretation: Law-in-force year-end size criteria. Appointment deadlines for newly captured firms were postponed, ultimately to2022-accounts approval in2023; not a claim that all affected firms were audited in2019-22.",
+            "Original source IDs: ITA_AUDIT_2019"
+          ],
+          "sources": [
+            "S062e7d185c84"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010-2013",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO4217. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not SpA.",
+            "Coding interpretation: 2010 article2477 amendment and2014 repeal anchor. Share-capital gate is additional, not an asset limit; retained in audit_logic because schema has no capital field.",
+            "Original source IDs: ITA_AUDIT_2010|ITA_ABRIDGED_2008|ITA_AUDIT_2014"
+          ],
+          "sources": [
+            "S335b2ac24565",
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2014-2018",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO4217. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not a general exemption for SpA.",
+            "Coding interpretation: Year-end statutory rule following2014 repeal of share-capital trigger. Abridged-account thresholds are used only because2477 expressly cross-refers to2435-bis.",
+            "Original source IDs: ITA_AUDIT_2014|ITA_ABRIDGED_2008"
+          ],
+          "sources": [
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2019-2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO4217. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl; not SpA.",
+            "Coding interpretation: Law-in-force year-end size criteria. Appointment deadlines for newly captured firms were postponed, ultimately to2022-accounts approval in2023; not a claim that all affected firms were audited in2019-22.",
+            "Original source IDs: ITA_AUDIT_2019"
+          ],
+          "sources": [
+            "S062e7d185c84"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010-2013",
+          "paragraphs": [
+            "Recorded value: At least TWO of THREE limits not exceeded; two consecutive years. ADDITIONALLY share capital must be below SpA statutory minimum (EUR120000); consolidation/control overrides.; unit: legal_rule. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not SpA.",
+            "Coding interpretation: 2010 article2477 amendment and2014 repeal anchor. Share-capital gate is additional, not an asset limit; retained in audit_logic because schema has no capital field.",
+            "Original source IDs: ITA_AUDIT_2010|ITA_ABRIDGED_2008|ITA_AUDIT_2014"
+          ],
+          "sources": [
+            "S335b2ac24565",
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2014-2018",
+          "paragraphs": [
+            "Recorded value: At least TWO of THREE limits not exceeded; mandatory appointment after exceeding two for two consecutive years. Consolidation/control overrides.; unit: legal_rule. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl only; not a general exemption for SpA.",
+            "Coding interpretation: Year-end statutory rule following2014 repeal of share-capital trigger. Abridged-account thresholds are used only because2477 expressly cross-refers to2435-bis.",
+            "Original source IDs: ITA_AUDIT_2014|ITA_ABRIDGED_2008"
+          ],
+          "sources": [
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2019-2025",
+          "paragraphs": [
+            "Recorded value: ALL THREE limits must not be exceeded; ANY ONE exceeded for two consecutive years triggers appointment. Exit after three consecutive years with none exceeded; consolidation/control overrides.; unit: legal_rule. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary Srl; not SpA.",
+            "Coding interpretation: Law-in-force year-end size criteria. Appointment deadlines for newly captured firms were postponed, ultimately to2022-accounts approval in2023; not a claim that all affected firms were audited in2019-22.",
+            "Original source IDs: ITA_AUDIT_2019"
+          ],
+          "sources": [
+            "S062e7d185c84"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; regime-specific legal-form exclusions apply.",
+            "Coding interpretation: Abridged2435-bis accounts; unlisted qualifying capital companies. No turnover-tax regime inferred.",
+            "Original source IDs: ITA_ABRIDGED_2008"
+          ],
+          "sources": [
+            "Sa495dc35507b"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2016-2023",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: ordinary nonfinancial operating companies qualifying under Civil Code2435-bis; investment/financial-holding scope not covered",
+            "Coding interpretation: 2024 date is legal-text entry, NOT a claim that 2024 annual accounts use prorated thresholds. Whole-financial-year application of uplift not independently resolved. Continuity inferred. Balance-sheet assets; sales and services revenue; mean employees. Accounting threshold, NOT micro turnover-tax eligibility.",
+            "Original source IDs: expansion:ITA_MICRO_2016|expansion:ITA_MICRO_START|expansion:ITA_MICRO_2024"
+          ],
+          "sources": [
+            "S84b354f85600",
+            "S9b521e9ef43e",
+            "Sc472a069d095"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: ordinary nonfinancial operating companies qualifying under Civil Code2435-bis; investment/financial-holding scope not covered",
+            "Coding interpretation: 2024 date is legal-text entry, NOT a claim that 2024 annual accounts use prorated thresholds. Whole-financial-year application of uplift not independently resolved. Continuity inferred. Balance-sheet assets; sales and services revenue; mean employees. Accounting threshold, NOT micro turnover-tax eligibility.",
+            "Original source IDs: expansion:ITA_MICRO_2024"
+          ],
+          "sources": [
+            "S9b521e9ef43e"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_absence_inferred_uniform_filing_schedule.",
+            "Legal scope: Reduced ordinary corporate tax/VAT RETURN frequency; payment settlements and simplified form content excluded.",
+            "Coding interpretation: Annual VAT return applies generally;2017-on quarterly LIPE submission is also general, including monthly payers. Small-company quarterly PAYMENT option does not reduce submission frequency. Between-anchor continuity inferred.",
+            "Original source IDs: ITA_FILING_2010|ITA_FILING_2025|ITA_PAYMENTS_NOT_FILING"
+          ],
+          "sources": [
+            "S7ffa32f00944",
+            "Secd7cdd7d83c",
+            "Sfdf5d4b52be3"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; regime-specific legal-form exclusions apply.",
+            "Coding interpretation: 2009 transaction-level cash VAT predecessor available2010-12; replaced1Dec2012 by taxpayer-level scheme up toEUR2m. Availability continuity inferred through2025.",
+            "Original source IDs: ITA_CASH_2012"
+          ],
+          "sources": [
+            "S732dc79b0875"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010-2013",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Two qualifying criteria suffice; turnover is not independently a maximum. Srl only; ADDITIONAL share-capital<EUR120000 condition, held eligible in profile, not captured by T/A/N ratios. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. At least TWO of THREE limits not exceeded; two consecutive years. ADDITIONALLY share capital must be below SpA statutory minimum (EUR120000); consolidation/control overrides."
+          ],
+          "sources": [
+            "Sa495dc35507b",
+            "S335b2ac24565",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2014-2018",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Two qualifying criteria suffice; turnover is not independently a maximum. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. At least TWO of THREE limits not exceeded; mandatory appointment after exceeding two for two consecutive years. Consolidation/control overrides."
+          ],
+          "sources": [
+            "Sa495dc35507b",
+            "Sb028a737a184"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2019-2025",
+          "paragraphs": [
+            "Rule: all_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: All three size conditions required; any one mandatory trigger removes exemption. Two-year entry/three-year exit;2019-22 newly captured firms appointment delayed ultimately to2023. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. ALL THREE limits must not be exceeded; ANY ONE exceeded for two consecutive years triggers appointment. Exit after three consecutive years with none exceeded; consolidation/control overrides."
+          ],
+          "sources": [
+            "S062e7d185c84"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2014",
+              "max(corporate targeting 0, additional targeting 0) = 0.0000; additional ceiling EUR unresolved / inapplicable, rule absent.",
+              "0.0000"
+            ],
+            [
+              "2015",
+              "max(corporate targeting 0, additional targeting 0.98522167) = 0.9852; additional ceiling EUR 15000, rule capped.",
+              "0.9852"
+            ],
+            [
+              "2016-2018",
+              "max(corporate targeting 0, additional targeting 0.97560976) = 0.9756; additional ceiling EUR 25000, rule capped.",
+              "0.9756"
+            ],
+            [
+              "2019-2022",
+              "max(corporate targeting 0, additional targeting 0.93896714) = 0.9390; additional ceiling EUR 65000, rule capped.",
+              "0.9390"
+            ],
+            [
+              "2023-2025",
+              "max(corporate targeting 0, additional targeting 0.92165899) = 0.9217; additional ceiling EUR 85000, rule capped.",
+              "0.9217"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2014",
+              "max(corporate availability 0, additional-regime availability 0) = 0.0000",
+              "0.0000"
+            ],
+            [
+              "2015-2025",
+              "max(corporate availability 0, additional-regime availability 1) = 1.0000",
+              "1.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2014, 2019-2025",
+              "max(corporate targeting 0, additional targeting 0.97087379) = 0.9709; additional ceiling EUR 30000, rule capped.",
+              "0.9709"
+            ],
+            [
+              "2015",
+              "max(corporate targeting 0, additional targeting 0.98522167) = 0.9852; additional ceiling EUR 15000, rule capped.",
+              "0.9852"
+            ],
+            [
+              "2016-2018",
+              "max(corporate targeting 0, additional targeting 0.97560976) = 0.9756; additional ceiling EUR 25000, rule capped.",
+              "0.9756"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010-2014",
+          "paragraphs": [
+            "Regime IDs: ITA_PRE2015_MICRO_ABSENCE",
+            "Review / evidence: reviewed / scoped_absence_official_historical_regime_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected minimum ordinary ceiling: ITA_PRE2015_MICRO_ABSENCE. Menu includes all retained operative regimes; not one simultaneously claimable package. Minimi/vantaggio and new-initiative substitute PIT rates retain actual-cost profit calculation; cash recognition alone is excluded by protocol. Former1996forfait replaced before2010. Scoped absence of ordinary replacement-base regime, NOT absence of personal small-business tax support.",
+            "Corporate-menu conditions: Comprehensive tax-accounting regime inventory makes ordinary accounting mandatory for capital companies regardless of turnover. DPR600/1973 articles13-18 and ordinary IRES base distinguish personal/partnership forfait and cash schemes. Transparency allocates actual profit rather than replacing its base; sectoral agriculture/shipping excluded. Historical2010-25 continuity of this structural rule inferred, not annual verification."
+          ],
+          "sources": [
+            "S05f95d43d14e",
+            "S34c5086d250b",
+            "S73d30bf132f3",
+            "Sb7a61be670cd",
+            "Scba9b960e417",
+            "Sd93934dd8362"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2015",
+          "paragraphs": [
+            "Regime IDs: ITA_FORFETTARIO_food_beverage_manufacturing_2015|ITA_FORFETTARIO_wholesale_retail_2015|ITA_FORFETTARIO_itinerant_food_beverage_2015|ITA_FORFETTARIO_itinerant_other_2015|ITA_FORFETTARIO_construction_real_estate_2015|ITA_FORFETTARIO_commercial_intermediaries_2015|ITA_FORFETTARIO_accommodation_food_services_2015|ITA_FORFETTARIO_professional_scientific_technical_health_education_2015|ITA_FORFETTARIO_other_economic_activities_2015",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 15000; selector: additional_forms",
+            "Coding interpretation: Selected minimum ordinary ceiling: ITA_FORFETTARIO_commercial_intermediaries_2015. Menu includes all retained operative regimes; not one simultaneously claimable package. Minimum across ordinary eligible activity categories is selected, not maximum across sectors. VATnoncollection accompanies forfait income; no corporate CIT-gap coding.",
+            "Corporate-menu conditions: Comprehensive tax-accounting regime inventory makes ordinary accounting mandatory for capital companies regardless of turnover. DPR600/1973 articles13-18 and ordinary IRES base distinguish personal/partnership forfait and cash schemes. Transparency allocates actual profit rather than replacing its base; sectoral agriculture/shipping excluded. Historical2010-25 continuity of this structural rule inferred, not annual verification."
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S73d30bf132f3",
+            "Scb7641880fb6",
+            "Sd93934dd8362",
+            "Se4478167e644"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2016-2018",
+          "paragraphs": [
+            "Regime IDs: ITA_FORFETTARIO_food_beverage_manufacturing_2016|ITA_FORFETTARIO_wholesale_retail_2016|ITA_FORFETTARIO_itinerant_food_beverage_2016|ITA_FORFETTARIO_itinerant_other_2016|ITA_FORFETTARIO_construction_real_estate_2016|ITA_FORFETTARIO_commercial_intermediaries_2016|ITA_FORFETTARIO_accommodation_food_services_2016|ITA_FORFETTARIO_professional_scientific_technical_health_education_2016|ITA_FORFETTARIO_other_economic_activities_2016",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 25000; selector: additional_forms",
+            "Coding interpretation: Selected minimum ordinary ceiling: ITA_FORFETTARIO_commercial_intermediaries_2016. Menu includes all retained operative regimes; not one simultaneously claimable package. Minimum across ordinary eligible activity categories is selected, not maximum across sectors. VATnoncollection accompanies forfait income; no corporate CIT-gap coding.",
+            "Corporate-menu conditions: Comprehensive tax-accounting regime inventory makes ordinary accounting mandatory for capital companies regardless of turnover. DPR600/1973 articles13-18 and ordinary IRES base distinguish personal/partnership forfait and cash schemes. Transparency allocates actual profit rather than replacing its base; sectoral agriculture/shipping excluded. Historical2010-25 continuity of this structural rule inferred, not annual verification."
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S73d30bf132f3",
+            "Scb7641880fb6",
+            "Sd93934dd8362",
+            "Se4478167e644"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2019-2022",
+          "paragraphs": [
+            "Regime IDs: ITA_FORFETTARIO_UNIFIED_2019",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 65000; selector: additional_forms",
+            "Coding interpretation: Selected minimum ordinary ceiling: ITA_FORFETTARIO_UNIFIED_2019. Menu includes all retained operative regimes; not one simultaneously claimable package. Unified ordinary entry ceiling. Coefficients remain activity-specific; statutory receipt cap is not a profit bracket. From2023EUR100000immediateexit is NOT entry ceiling. VATminimum may instead be surviving vantaggioEUR30000.",
+            "Corporate-menu conditions: Comprehensive tax-accounting regime inventory makes ordinary accounting mandatory for capital companies regardless of turnover. DPR600/1973 articles13-18 and ordinary IRES base distinguish personal/partnership forfait and cash schemes. Transparency allocates actual profit rather than replacing its base; sectoral agriculture/shipping excluded. Historical2010-25 continuity of this structural rule inferred, not annual verification."
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S73d30bf132f3",
+            "Sd93934dd8362",
+            "Se4478167e644"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2023-2025",
+          "paragraphs": [
+            "Regime IDs: ITA_FORFETTARIO_UNIFIED_2023",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 85000; selector: additional_forms",
+            "Coding interpretation: Selected minimum ordinary ceiling: ITA_FORFETTARIO_UNIFIED_2023. Menu includes all retained operative regimes; not one simultaneously claimable package. Unified ordinary entry ceiling. Coefficients remain activity-specific; statutory receipt cap is not a profit bracket. From2023EUR100000immediateexit is NOT entry ceiling. VATminimum may instead be surviving vantaggioEUR30000.",
+            "Corporate-menu conditions: Comprehensive tax-accounting regime inventory makes ordinary accounting mandatory for capital companies regardless of turnover. DPR600/1973 articles13-18 and ordinary IRES base distinguish personal/partnership forfait and cash schemes. Transparency allocates actual profit rather than replacing its base; sectoral agriculture/shipping excluded. Historical2010-25 continuity of this structural rule inferred, not annual verification."
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S72b2d8690e9c",
+            "S73d30bf132f3",
+            "S9b7d5abcca7d",
+            "Sd93934dd8362"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010-2014",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 0 / [blank] / [blank] / absent",
+            "Status: reviewed / scoped_absence_official_historical_regime_inventory"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2015",
+          "paragraphs": [
+            "Eligible forms: Resident individual businesses/professionals; no partnerships.",
+            "Availability / ceiling / currency / ceiling type: 1 / 15000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2016-2018",
+          "paragraphs": [
+            "Eligible forms: Resident individual businesses/professionals; no partnerships.",
+            "Availability / ceiling / currency / ceiling type: 1 / 25000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2019-2022",
+          "paragraphs": [
+            "Eligible forms: Resident individual businesses/professionals; no partnerships.",
+            "Availability / ceiling / currency / ceiling type: 1 / 65000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2023-2025",
+          "paragraphs": [
+            "Eligible forms: Resident individual businesses/professionals; no partnerships.",
+            "Availability / ceiling / currency / ceiling type: 1 / 85000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010-2011",
+          "paragraphs": [
+            "Regime IDs: ITA_MINIMI",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 30000; selector: additional_forms",
+            "Coding interpretation: Selected minimum ordinary ceiling: ITA_MINIMI. Menu includes all retained operative regimes; not one simultaneously claimable package. EUR30000entry/permanence threshold, not45000immediate-exit tolerance. VATnoncollection is qualifying; actual-cost cash profit means NOT qualifying micro replacement. No employees; capital purchases<=EUR15000overthree years; resident individuals, not partnerships.",
+            "Corporate-menu conditions: General domestic regimes minimi and successor vantaggio restrict entry to natural persons; current Commission complete domestic SME description corroborates boundary. Continuity inferred."
+          ],
+          "sources": [
+            "S05f95d43d14e",
+            "S17169a1d6c7d",
+            "S655dfca7c819",
+            "S72b2d8690e9c",
+            "S867b6f697e87",
+            "Sb6087183c2a9",
+            "Sb7a61be670cd",
+            "Scba9b960e417",
+            "Sf632d18dad69",
+            "Sfea8a2c97a0d"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2012-2014",
+          "paragraphs": [
+            "Regime IDs: ITA_VANTAGGIO_OPEN",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 30000; selector: additional_forms",
+            "Coding interpretation: Selected minimum ordinary ceiling: ITA_VANTAGGIO_OPEN. Menu includes all retained operative regimes; not one simultaneously claimable package. EUR30000entry/permanence threshold, not45000immediate-exit tolerance. VATnoncollection is qualifying; actual-cost cash profit means NOT qualifying micro replacement. New-activity/previous-three-year restrictions; five-year or longer age35duration.2015last entry year.",
+            "Corporate-menu conditions: General domestic regimes minimi and successor vantaggio restrict entry to natural persons; current Commission complete domestic SME description corroborates boundary. Continuity inferred."
+          ],
+          "sources": [
+            "S05f95d43d14e",
+            "S17169a1d6c7d",
+            "S655dfca7c819",
+            "S72b2d8690e9c",
+            "S867b6f697e87",
+            "Sb6087183c2a9",
+            "Sb7a61be670cd",
+            "Scba9b960e417",
+            "Sf632d18dad69",
+            "Sfea8a2c97a0d"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2015",
+          "paragraphs": [
+            "Regime IDs: ITA_VANTAGGIO_OPEN|ITA_FORFETTARIO_food_beverage_manufacturing_2015|ITA_FORFETTARIO_wholesale_retail_2015|ITA_FORFETTARIO_itinerant_food_beverage_2015|ITA_FORFETTARIO_itinerant_other_2015|ITA_FORFETTARIO_construction_real_estate_2015|ITA_FORFETTARIO_commercial_intermediaries_2015|ITA_FORFETTARIO_accommodation_food_services_2015|ITA_FORFETTARIO_professional_scientific_technical_health_education_2015|ITA_FORFETTARIO_other_economic_activities_2015",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 15000; selector: additional_forms",
+            "Coding interpretation: Selected minimum ordinary ceiling: ITA_FORFETTARIO_commercial_intermediaries_2015. Menu includes all retained operative regimes; not one simultaneously claimable package. EUR30000entry/permanence threshold, not45000immediate-exit tolerance. VATnoncollection is qualifying; actual-cost cash profit means NOT qualifying micro replacement. New-activity/previous-three-year restrictions; five-year or longer age35duration.2015last entry year. Minimum across ordinary eligible activity categories is selected, not maximum across sectors. VATnoncollection accompanies forfait income; no corporate CIT-gap coding.",
+            "Corporate-menu conditions: 2015 OECD natural-person scheme and2025 Commission domestic-rule endpoint establish corporate exclusion; intervening continuity inferred. This does not resolve all micro income-tax alternatives."
+          ],
+          "sources": [
+            "S05f95d43d14e",
+            "S17169a1d6c7d",
+            "S34c5086d250b",
+            "S72b2d8690e9c",
+            "Sb7a61be670cd",
+            "Scb7641880fb6",
+            "Scba9b960e417",
+            "Se4478167e644",
+            "Sfea8a2c97a0d"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2016-2018",
+          "paragraphs": [
+            "Regime IDs: ITA_VANTAGGIO_INCUMBENTS|ITA_FORFETTARIO_food_beverage_manufacturing_2016|ITA_FORFETTARIO_wholesale_retail_2016|ITA_FORFETTARIO_itinerant_food_beverage_2016|ITA_FORFETTARIO_itinerant_other_2016|ITA_FORFETTARIO_construction_real_estate_2016|ITA_FORFETTARIO_commercial_intermediaries_2016|ITA_FORFETTARIO_accommodation_food_services_2016|ITA_FORFETTARIO_professional_scientific_technical_health_education_2016|ITA_FORFETTARIO_other_economic_activities_2016",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 25000; selector: additional_forms",
+            "Coding interpretation: Selected minimum ordinary ceiling: ITA_FORFETTARIO_commercial_intermediaries_2016. Menu includes all retained operative regimes; not one simultaneously claimable package. EUR30000entry/permanence threshold, not45000immediate-exit tolerance. VATnoncollection is qualifying; actual-cost cash profit means NOT qualifying micro replacement. Closed to new entrants after2015; eligible incumbents continue five years or untilage35 where longer. Existing eligible younger cohort can survive throughout2025; this is not availability for a fresh2025entrant. Minimum across ordinary eligible activity categories is selected, not maximum across sectors. VATnoncollection accompanies forfait income; no corporate CIT-gap coding.",
+            "Corporate-menu conditions: 2015 OECD natural-person scheme and2025 Commission domestic-rule endpoint establish corporate exclusion; intervening continuity inferred. This does not resolve all micro income-tax alternatives."
+          ],
+          "sources": [
+            "S05f95d43d14e",
+            "S17169a1d6c7d",
+            "S34c5086d250b",
+            "S72b2d8690e9c",
+            "Sb7a61be670cd",
+            "Scb7641880fb6",
+            "Scba9b960e417",
+            "Se4478167e644",
+            "Sfea8a2c97a0d"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2019-2022",
+          "paragraphs": [
+            "Regime IDs: ITA_VANTAGGIO_INCUMBENTS|ITA_FORFETTARIO_UNIFIED_2019",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 30000; selector: additional_forms",
+            "Coding interpretation: Selected minimum ordinary ceiling: ITA_VANTAGGIO_INCUMBENTS. Menu includes all retained operative regimes; not one simultaneously claimable package. EUR30000entry/permanence threshold, not45000immediate-exit tolerance. VATnoncollection is qualifying; actual-cost cash profit means NOT qualifying micro replacement. Closed to new entrants after2015; eligible incumbents continue five years or untilage35 where longer. Existing eligible younger cohort can survive throughout2025; this is not availability for a fresh2025entrant. Unified ordinary entry ceiling. Coefficients remain activity-specific; statutory receipt cap is not a profit bracket. From2023EUR100000immediateexit is NOT entry ceiling. VATminimum may instead be surviving vantaggioEUR30000.",
+            "Corporate-menu conditions: 2015 OECD natural-person scheme and2025 Commission domestic-rule endpoint establish corporate exclusion; intervening continuity inferred. This does not resolve all micro income-tax alternatives."
+          ],
+          "sources": [
+            "S05f95d43d14e",
+            "S17169a1d6c7d",
+            "S34c5086d250b",
+            "S72b2d8690e9c",
+            "Sb7a61be670cd",
+            "Scba9b960e417",
+            "Se4478167e644",
+            "Sfea8a2c97a0d"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2023-2025",
+          "paragraphs": [
+            "Regime IDs: ITA_VANTAGGIO_INCUMBENTS|ITA_FORFETTARIO_UNIFIED_2023",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 30000; selector: additional_forms",
+            "Coding interpretation: Selected minimum ordinary ceiling: ITA_VANTAGGIO_INCUMBENTS. Menu includes all retained operative regimes; not one simultaneously claimable package. EUR30000entry/permanence threshold, not45000immediate-exit tolerance. VATnoncollection is qualifying; actual-cost cash profit means NOT qualifying micro replacement. Closed to new entrants after2015; eligible incumbents continue five years or untilage35 where longer. Existing eligible younger cohort can survive throughout2025; this is not availability for a fresh2025entrant. Unified ordinary entry ceiling. Coefficients remain activity-specific; statutory receipt cap is not a profit bracket. From2023EUR100000immediateexit is NOT entry ceiling. VATminimum may instead be surviving vantaggioEUR30000.",
+            "Corporate-menu conditions: 2015 OECD natural-person scheme and2025 Commission domestic-rule endpoint establish corporate exclusion; intervening continuity inferred. This does not resolve all micro income-tax alternatives."
+          ],
+          "sources": [
+            "S05f95d43d14e",
+            "S17169a1d6c7d",
+            "S34c5086d250b",
+            "S72b2d8690e9c",
+            "S9b7d5abcca7d",
+            "Sb7a61be670cd",
+            "Scba9b960e417",
+            "Sfea8a2c97a0d"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010-2011",
+          "paragraphs": [
+            "Eligible forms: Eligible resident business/professional individuals, not partnerships.",
+            "Availability / ceiling / currency / ceiling type: 1 / 30000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2012-2014",
+          "paragraphs": [
+            "Eligible forms: Eligible resident business/professional individuals, not partnerships.",
+            "Availability / ceiling / currency / ceiling type: 1 / 30000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2015",
+          "paragraphs": [
+            "Eligible forms: Eligible resident business/professional individuals, not partnerships. | Resident individual businesses/professionals; no partnerships.",
+            "Availability / ceiling / currency / ceiling type: 1 / 15000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2016-2018",
+          "paragraphs": [
+            "Eligible forms: Eligible resident business/professional individuals, not partnerships. | Resident individual businesses/professionals; no partnerships.",
+            "Availability / ceiling / currency / ceiling type: 1 / 25000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2019-2022",
+          "paragraphs": [
+            "Eligible forms: Eligible resident business/professional individuals, not partnerships. | Resident individual businesses/professionals; no partnerships.",
+            "Availability / ceiling / currency / ceiling type: 1 / 30000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2023-2025",
+          "paragraphs": [
+            "Eligible forms: Eligible resident business/professional individuals, not partnerships. | Resident individual businesses/professionals; no partnerships.",
+            "Availability / ceiling / currency / ceiling type: 1 / 30000 / EUR / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2013",
+          "paragraphs": [
+            "Value: 1; status: verified_anchors_inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "D.Lgs127/1991 article27(1), small-group exemption;2008 and2011 statutory anchors. Not dependent on later2014 impairment simplification. Size-eligible parent companies with subsidiaries only; ordinary nonfinancial operating parents can qualify, not only financial holding companies. Group/public-interest exceptions held eligible. This is exemption from PREPARING a separate consolidation, not abridging the parent own accounts and not exemption from statutory audit. Binary legal availability, not all-firm coverage or take-up; between-anchor continuity inferred."
+          ],
+          "sources": [
+            "Sfbd9ec43c1df",
+            "Sa495dc35507b"
+          ]
+        },
+        {
+          "title": "Unscored other administrative relief | 2014-2015",
+          "paragraphs": [
+            "Value: 1; status: verified_anchors_inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "OIC9 August2014 introduces size-conditioned simplified value-in-use impairment test based on undiscounted amortization capacity. Independent of abridged statements.2014 adoption expressly documented by standard setter;2015 continuity inferred. From2016 panel already records amortized-cost relief."
+          ],
+          "sources": [
+            "S14d29daf36d9"
+          ]
+        },
+        {
+          "title": "Unscored other administrative relief | 2016-2025",
+          "paragraphs": [
+            "Value: 1; status: verified_anchors_inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "Exemption from amortised-cost measurement: securities at acquisition cost, receivables at expected realisation and debts at nominal value. Distinct from presentation abridgement. EffectiveFY2016; continuity inferred."
+          ],
+          "sources": [
+            "S84b354f85600",
+            "S00f5dc6852d2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "ITA_MINIMI",
+              "micro",
+              " to ",
+              "",
+              "Eligible resident business/professional individuals, not partnerships.",
+              "Incumbency, age/duration, capital-purchase, workforce, export and participation restrictions apply."
+            ],
+            [
+              "ITA_PRE2015_MICRO_ABSENCE",
+              "micro",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "Minimi/vantaggio and new-initiative substitute PIT rates retain actual-cost profit calculation; cash recognition alone is excluded by protocol. Former1996forfait replaced before2010. Scoped absence of ordinary replacement-base regime, NOT absence of personal small-business tax support."
+            ],
+            [
+              "ITA_VANTAGGIO_OPEN",
+              "micro",
+              " to ",
+              "",
+              "Eligible resident business/professional individuals, not partnerships.",
+              "Incumbency, age/duration, capital-purchase, workforce, export and participation restrictions apply."
+            ],
+            [
+              "ITA_FORFETTARIO_accommodation_food_services_2015",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_commercial_intermediaries_2015",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_construction_real_estate_2015",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_food_beverage_manufacturing_2015",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_itinerant_food_beverage_2015",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_itinerant_other_2015",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_other_economic_activities_2015",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_professional_scientific_technical_health_education_2015",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_wholesale_retail_2015",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_accommodation_food_services_2016",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_commercial_intermediaries_2016",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_construction_real_estate_2016",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_food_beverage_manufacturing_2016",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_itinerant_food_beverage_2016",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_itinerant_other_2016",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_other_economic_activities_2016",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_professional_scientific_technical_health_education_2016",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_wholesale_retail_2016",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_VANTAGGIO_INCUMBENTS",
+              "micro",
+              " to ",
+              "",
+              "Eligible resident business/professional individuals, not partnerships.",
+              "Incumbency, age/duration, capital-purchase, workforce, export and participation restrictions apply."
+            ],
+            [
+              "ITA_FORFETTARIO_UNIFIED_2019",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Participation, employer/customer dependence, employment-income and workforce restrictions;2019removedasset/workforcegates,2020workforceEUR20000gate returned."
+            ],
+            [
+              "ITA_FORFETTARIO_UNIFIED_2023",
+              "micro",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Participation, employer/customer dependence, employment-income and workforce restrictions;2019removedasset/workforcegates,2020workforceEUR20000gate returned."
+            ],
+            [
+              "ITA_MINIMI",
+              "vat",
+              " to ",
+              "",
+              "Eligible resident business/professional individuals, not partnerships.",
+              "Incumbency, age/duration, capital-purchase, workforce, export and participation restrictions apply."
+            ],
+            [
+              "ITA_VANTAGGIO_OPEN",
+              "vat",
+              " to ",
+              "",
+              "Eligible resident business/professional individuals, not partnerships.",
+              "Incumbency, age/duration, capital-purchase, workforce, export and participation restrictions apply."
+            ],
+            [
+              "ITA_FORFETTARIO_accommodation_food_services_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_commercial_intermediaries_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_construction_real_estate_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_food_beverage_manufacturing_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_itinerant_food_beverage_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_itinerant_other_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_other_economic_activities_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_professional_scientific_technical_health_education_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_wholesale_retail_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_accommodation_food_services_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_commercial_intermediaries_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_construction_real_estate_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_food_beverage_manufacturing_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_itinerant_food_beverage_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_itinerant_other_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_other_economic_activities_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_professional_scientific_technical_health_education_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_FORFETTARIO_wholesale_retail_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Prior-year receipts; workforce<=EUR5000andcapitalassetstock<=EUR20000; legal exclusions and employment-income restrictions."
+            ],
+            [
+              "ITA_VANTAGGIO_INCUMBENTS",
+              "vat",
+              " to ",
+              "",
+              "Eligible resident business/professional individuals, not partnerships.",
+              "Incumbency, age/duration, capital-purchase, workforce, export and participation restrictions apply."
+            ],
+            [
+              "ITA_FORFETTARIO_UNIFIED_2019",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Participation, employer/customer dependence, employment-income and workforce restrictions;2019removedasset/workforcegates,2020workforceEUR20000gate returned."
+            ],
+            [
+              "ITA_FORFETTARIO_UNIFIED_2023",
+              "vat",
+              " to ",
+              "",
+              "Resident individual businesses/professionals; no partnerships.",
+              "Participation, employer/customer dependence, employment-income and workforce restrictions;2019removedasset/workforcegates,2020workforceEUR20000gate returned."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S00f5dc6852d2",
+    "S05f95d43d14e",
+    "S062e7d185c84",
+    "S1487bd63eddf",
+    "S14d29daf36d9",
+    "S152f71e0891c",
+    "S17169a1d6c7d",
+    "S18bcc720e69f",
+    "S335b2ac24565",
+    "S34c5086d250b",
+    "S35ce7cf4a943",
+    "S655dfca7c819",
+    "S72b2d8690e9c",
+    "S732dc79b0875",
+    "S73d30bf132f3",
+    "S7ffa32f00944",
+    "S84b354f85600",
+    "S867b6f697e87",
+    "S9b521e9ef43e",
+    "S9b7d5abcca7d",
+    "Sa495dc35507b",
+    "Sb028a737a184",
+    "Sb0ee455b3a1a",
+    "Sb6087183c2a9",
+    "Sb7a61be670cd",
+    "Sc472a069d095",
+    "Scb7641880fb6",
+    "Scba9b960e417",
+    "Sd59254d16d4c",
+    "Sd93934dd8362",
+    "Se4478167e644",
+    "Se6a6937a007b",
+    "Secd7cdd7d83c",
+    "Sf632d18dad69",
+    "Sfbd9ec43c1df",
+    "Sfc46df7c7834",
+    "Sfdf5d4b52be3",
+    "Sfea8a2c97a0d"
+  ]
+}

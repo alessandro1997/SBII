@@ -1,0 +1,1229 @@
+{
+  "iso3": "FIN",
+  "country": "Finland",
+  "title": "Finland: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Finland (FIN). Corporate-compatible: 16 complete annual scores. Broader scope: 16 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9916",
+              "1.0000",
+              "0.8421",
+              "0.4723",
+              "0.4723"
+            ],
+            [
+              2011,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9916",
+              "1.0000",
+              "0.8421",
+              "0.4723",
+              "0.4723"
+            ],
+            [
+              2012,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9916",
+              "1.0000",
+              "0.8421",
+              "0.4723",
+              "0.4723"
+            ],
+            [
+              2013,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9916",
+              "1.0000",
+              "0.8421",
+              "0.4723",
+              "0.4723"
+            ],
+            [
+              2014,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9916",
+              "1.0000",
+              "0.8421",
+              "0.4723",
+              "0.4723"
+            ],
+            [
+              2015,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9916",
+              "1.0000",
+              "0.8421",
+              "0.4723",
+              "0.4723"
+            ],
+            [
+              2016,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9901",
+              "1.0000",
+              "0.8421",
+              "0.4720",
+              "0.4720"
+            ],
+            [
+              2017,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9901",
+              "1.0000",
+              "0.8947",
+              "0.4808",
+              "0.4808"
+            ],
+            [
+              2018,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9901",
+              "1.0000",
+              "0.8947",
+              "0.4808",
+              "0.4808"
+            ],
+            [
+              2019,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9901",
+              "1.0000",
+              "0.8947",
+              "0.4808",
+              "0.4808"
+            ],
+            [
+              2020,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9901",
+              "1.0000",
+              "0.8947",
+              "0.4808",
+              "0.4808"
+            ],
+            [
+              2021,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9852",
+              "1.0000",
+              "0.8947",
+              "0.4800",
+              "0.4800"
+            ],
+            [
+              2022,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9852",
+              "1.0000",
+              "0.8947",
+              "0.4800",
+              "0.4800"
+            ],
+            [
+              2023,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9852",
+              "1.0000",
+              "0.8947",
+              "0.4800",
+              "0.4800"
+            ],
+            [
+              2024,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9852",
+              "1.0000",
+              "0.8947",
+              "0.4800",
+              "0.4800"
+            ],
+            [
+              2025,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9804",
+              "1.0000",
+              "0.8947",
+              "0.4792",
+              "0.4792"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "clip(0 / 20, 0, 1) = 0.0000",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010-2011",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: inferred_continuity_between_official_anchors.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Ordinary resident taxable trading companies only; statutory percentage schedule before credits, minimum tax, owner taxes, sector rules and group top-up taxes. Not an all-reliefs absence claim. Continuity between legislative anchors, not every amending act independently checked. Scoped zero: no SIZE-BASED reduced ordinary CIT schedule; excludes credits, allowances, sector taxes and owner tax. Date basis: tax_year. Original evidence status: inferred_continuity_between_official_anchors.",
+            "Original source IDs: NW_FINRATE04;NW_FINRATE12"
+          ],
+          "sources": [
+            "S3145e95fee96",
+            "S5f9cc961db56"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2012-2013",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: inferred_continuity_between_official_anchors.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Ordinary resident taxable trading companies only; statutory percentage schedule before credits, minimum tax, owner taxes, sector rules and group top-up taxes. Not an all-reliefs absence claim. Continuity between legislative anchors, not every amending act independently checked. Scoped zero: no SIZE-BASED reduced ordinary CIT schedule; excludes credits, allowances, sector taxes and owner tax. Date basis: tax_year. Original evidence status: inferred_continuity_between_official_anchors.",
+            "Original source IDs: NW_FINRATE12;NW_FINRATE14"
+          ],
+          "sources": [
+            "S5f9cc961db56",
+            "Sb688e82ad41d"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2014-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: inferred_continuity_between_official_anchors.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Ordinary resident taxable trading companies only; statutory percentage schedule before credits, minimum tax, owner taxes, sector rules and group top-up taxes. Not an all-reliefs absence claim. Continuity between legislative anchors, not every amending act independently checked. 2014 exception: specified accounting-year changes decided from 21 March 2013 retain 24.5%; not size relief. Scoped zero: no SIZE-BASED reduced ordinary CIT schedule; excludes credits, allowances, sector taxes and owner tax. Date basis: tax_year. Original evidence status: inferred_continuity_between_official_anchors.",
+            "Original source IDs: NW_FINRATE14;NW_FINCITSCOPE"
+          ],
+          "sources": [
+            "Sb688e82ad41d",
+            "Sde647b0bc2fa"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: inferred_scoped_absence_source_backed_continuity.",
+            "Legal scope: optional_national_nonsector_turnover_lump_sum_or_deemed_income_replacement_for_corporate_profit_tax;ordinary_resident_incorporated_operating_firms;not_VAT_tonnage_nonprofits_owner_tax_or_accounts_relief",
+            "Coding interpretation: Scoped inference, NOT universal absence of SME support. Corporate legal-person charging provisions and EVL net-business-income computation, corroborated by corporate return overview and comparative regime inventory. Agricultural/forestry rules and individual-business computation excluded. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified.",
+            "Original source IDs: FP_OECD15;NW_FINCITSCOPE;NW_FINEVL;FP_FIN_BASEGUIDE"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S5ef4801854bf",
+            "Sddb2effa7752",
+            "Sde647b0bc2fa"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: nominal_local_currency. Evidence status: not_applicable_documented_absence.",
+            "Legal scope: optional_national_nonsector_turnover_lump_sum_or_deemed_income_replacement_for_corporate_profit_tax;ordinary_resident_incorporated_operating_firms;not_VAT_tonnage_nonprofits_owner_tax_or_accounts_relief",
+            "Coding interpretation: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. Corporate legal-person charging provisions and EVL net-business-income computation, corroborated by corporate return overview and comparative regime inventory. Agricultural/forestry rules and individual-business computation excluded. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified.",
+            "Original source IDs: FP_OECD15;NW_FINCITSCOPE;NW_FINEVL;FP_FIN_BASEGUIDE"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S5ef4801854bf",
+            "Sddb2effa7752",
+            "Sde647b0bc2fa"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO_4217. Evidence status: not_applicable_documented_absence.",
+            "Legal scope: optional_national_nonsector_turnover_lump_sum_or_deemed_income_replacement_for_corporate_profit_tax;ordinary_resident_incorporated_operating_firms;not_VAT_tonnage_nonprofits_owner_tax_or_accounts_relief",
+            "Coding interpretation: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. Corporate legal-person charging provisions and EVL net-business-income computation, corroborated by corporate return overview and comparative regime inventory. Agricultural/forestry rules and individual-business computation excluded. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified.",
+            "Original source IDs: FP_OECD15;NW_FINCITSCOPE;NW_FINEVL;FP_FIN_BASEGUIDE"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S5ef4801854bf",
+            "Sddb2effa7752",
+            "Sde647b0bc2fa"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 0",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2015",
+              "8500 EUR / 1 = EUR 8500; 1 / (1 + 8500 / 1000000) = 0.9916",
+              "0.9916",
+              "0.1653"
+            ],
+            [
+              "2016-2020",
+              "10000 EUR / 1 = EUR 10000; 1 / (1 + 10000 / 1000000) = 0.9901",
+              "0.9901",
+              "0.1650"
+            ],
+            [
+              "2021-2024",
+              "15000 EUR / 1 = EUR 15000; 1 / (1 + 15000 / 1000000) = 0.9852",
+              "0.9852",
+              "0.1642"
+            ],
+            [
+              "2025",
+              "20000 EUR / 1 = EUR 20000; 1 / (1 + 20000 / 1000000) = 0.9804",
+              "0.9804",
+              "0.1634"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2010"
+          ],
+          "sources": [
+            "Sdf1974b15fbc"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2016",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2016"
+          ],
+          "sources": [
+            "S414400c43199"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2017-2020",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2017"
+          ],
+          "sources": [
+            "S571034602bad"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2021-2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2021"
+          ],
+          "sources": [
+            "Se898c094609a"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2025"
+          ],
+          "sources": [
+            "S1a2c810e21f1"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 8500; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2010"
+          ],
+          "sources": [
+            "Sdf1974b15fbc"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2016",
+          "paragraphs": [
+            "Recorded value: 10000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2016"
+          ],
+          "sources": [
+            "S414400c43199"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2017-2020",
+          "paragraphs": [
+            "Recorded value: 10000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2017"
+          ],
+          "sources": [
+            "S571034602bad"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2021-2024",
+          "paragraphs": [
+            "Recorded value: 15000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2021"
+          ],
+          "sources": [
+            "Se898c094609a"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2025",
+          "paragraphs": [
+            "Recorded value: 20000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2025"
+          ],
+          "sources": [
+            "S1a2c810e21f1"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010-2015",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2010"
+          ],
+          "sources": [
+            "Sdf1974b15fbc"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2016",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2016"
+          ],
+          "sources": [
+            "S414400c43199"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2017-2020",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2017"
+          ],
+          "sources": [
+            "S571034602bad"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2021-2024",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2021"
+          ],
+          "sources": [
+            "Se898c094609a"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_VAT_2025"
+          ],
+          "sources": [
+            "S1a2c810e21f1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Qualifying employer-charge provision available = 1; no amount weighting.",
+              "1.0000",
+              "0.1667"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Graduated statutory employer unemployment contribution based on aggregate employer payroll. First payroll tranche lower rate; large employers also receive the lower rate on their first tranche. Counts as payroll-size-contingent schedule, not an exclusive SME eligibility cliff; flagged separately for scoring sensitivity. Binary continuity between2010/2025 anchors, not annual nominal-rate reconstruction.",
+            "Original source IDs: FP_FIN_PAY10;FP_FIN_PAY25"
+          ],
+          "sources": [
+            "S19c416f46d42",
+            "Sa7cbeeaf8ddc"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2016",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 200000 / 100000 / 3; normalized by 1000000 / 500000 / 10; audit subscore = 0.8333. (0.60*0.83333333 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.8421",
+              "0.8421",
+              "0.1404"
+            ],
+            [
+              "2017-2025",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 200000 / 100000 / 3; normalized by 1000000 / 500000 / 10; audit subscore = 0.8333. (0.60*0.83333333 + 0.20*1 + 0.10*1 + 0.05*1) / 0.95 = 0.8947",
+              "0.8947",
+              "0.1491"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_OLD"
+          ],
+          "sources": [
+            "Sac6a49e20eeb"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_NEW;FIN_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S48f412533c0a",
+            "Sef9dd5864c0f"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 200000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_OLD"
+          ],
+          "sources": [
+            "Sac6a49e20eeb"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 200000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_NEW;FIN_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S48f412533c0a",
+            "Sef9dd5864c0f"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 100000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_OLD"
+          ],
+          "sources": [
+            "Sac6a49e20eeb"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 100000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_NEW;FIN_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S48f412533c0a",
+            "Sef9dd5864c0f"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 3; unit: persons. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_OLD"
+          ],
+          "sources": [
+            "Sac6a49e20eeb"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 3; unit: persons. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_NEW;FIN_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S48f412533c0a",
+            "Sef9dd5864c0f"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010-2015",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_OLD"
+          ],
+          "sources": [
+            "Sac6a49e20eeb"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2016-2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_NEW;FIN_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S48f412533c0a",
+            "Sef9dd5864c0f"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010-2015",
+          "paragraphs": [
+            "Recorded value: at_most_one_exceeded_in_each_of_two_years; unit: legal_rule. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Scalar turnover field is only one limb of this joint test, not an unconditional exemption. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_OLD"
+          ],
+          "sources": [
+            "Sac6a49e20eeb"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2016-2025",
+          "paragraphs": [
+            "Recorded value: at_most_one_exceeded_in_each_of_two_years; unit: legal_rule. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: At most one threshold exceeded in both ended and immediately preceding financial periods. Articles and controlling securities-holding entities can require audit. Scalar turnover field is only one limb of this joint test, not an unconditional exemption. Date basis: law_in_force_accounting_period_conditions. Original evidence status: observed_official_rule.",
+            "Original source IDs: FIN_AUDIT_NEW;FIN_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S48f412533c0a",
+            "Sef9dd5864c0f"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Pre2016 Accounting Decree1:7 shortened balance sheet, two-year small-entity test. Successor2016 regulation provides continuity boundary; nominal limits not reconstructed here.",
+            "Original source IDs: FP_FIN_ABRIDGE97;NW_FIN16"
+          ],
+          "sources": [
+            "S59bb8f2eed1d",
+            "Sa4b4a4d9ecb2"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2016-2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Administrative reporting category, not simplified turnover income tax. In 2024 firms could opt into new thresholds; separate optional-election regime records that alternative. Reduced financial statements/disclosures; not a micro profit-tax regime. Later-enacted retrospective elections excluded. Date basis: financial_year_beginning;default_before_2025. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_FIN16;NW_FIN25"
+          ],
+          "sources": [
+            "S59bb8f2eed1d",
+            "Scf9c52573887"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Administrative reporting category, not simplified turnover income tax. In 2024 firms could opt into new thresholds; separate optional-election regime records that alternative. Reduced financial statements/disclosures; not a micro profit-tax regime. Later-enacted retrospective elections excluded. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_FIN16;NW_FIN25"
+          ],
+          "sources": [
+            "S59bb8f2eed1d",
+            "Scf9c52573887"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Optional quarterly/annual VAT periods linked to turnover; binary continuity, not unchanged nominal thresholds.",
+            "Original source IDs: FP_FIN_FILING10;FP_FIN_FILING"
+          ],
+          "sources": [
+            "Sb9cceff9f0a9",
+            "Sfc9c452eca77"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2016",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: inferred_scoped_absence_source_backed_continuity.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Scoped absence of ordinary corporate SIZE-CONDITIONED cash scheme before2017 reform, corroborated by2015 inventory. General bookkeeping cash entries subject to year-end accrual and non-invoiced sale timing available irrespective firm size not counted as SME relief; natural-person/nonprofit/sector cash statements excluded.",
+            "Original source IDs: FP_FIN_CASHLAW;FP_FIN_CASHSCOPE;FP_FIN_CASH17;FP_OECD15;NW_FIN16"
+          ],
+          "sources": [
+            "S277ac5d27e2e",
+            "S2a64cbef086f",
+            "S34c5086d250b",
+            "S59bb8f2eed1d",
+            "Sc6b9d00b70bd"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2017-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Corporate VAT cash basis from2017, net sales<=EUR500000; later continuity inferred.",
+            "Original source IDs: FP_FIN_CASH17"
+          ],
+          "sources": [
+            "Sc6b9d00b70bd"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010-2015",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Static eligibility frontier for an ordinary qualifying private company; non-size conditions held eligible. Assume same scaled firm profile throughout statutory lookback, not an observed beneficiary share. Audit Act459/2007 section4 and successor1141/2015 chapter2:2: at most one limit exceeded in both current and preceding period."
+          ],
+          "sources": [
+            "Sac6a49e20eeb"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2016-2025",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Static eligibility frontier for an ordinary qualifying private company; non-size conditions held eligible. Assume same scaled firm profile throughout statutory lookback, not an observed beneficiary share. Audit Act459/2007 section4 and successor1141/2015 chapter2:2: at most one limit exceeded in both current and preceding period."
+          ],
+          "sources": [
+            "Sef9dd5864c0f",
+            "S48f412533c0a"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate targeting 0, additional targeting 0) = 0.0000; additional ceiling EUR unresolved / inapplicable, rule absent.",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate availability 0, additional-regime availability 0) = 0.0000",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2015",
+              "max(corporate targeting 0.99157164, additional targeting 0.99157164) = 0.9916; additional ceiling EUR 8500, rule capped.",
+              "0.9916"
+            ],
+            [
+              "2016-2020",
+              "max(corporate targeting 0.99009901, additional targeting 0.99009901) = 0.9901; additional ceiling EUR 10000, rule capped.",
+              "0.9901"
+            ],
+            [
+              "2021-2024",
+              "max(corporate targeting 0.98522167, additional targeting 0.98522167) = 0.9852; additional ceiling EUR 15000, rule capped.",
+              "0.9852"
+            ],
+            [
+              "2025",
+              "max(corporate targeting 0.98039216, additional targeting 0.98039216) = 0.9804; additional ceiling EUR 20000, rule capped.",
+              "0.9804"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010-2025",
+          "paragraphs": [
+            "Regime IDs: FIN_ordinary_profit_scope",
+            "Review / evidence: reviewed / scoped_absence_inference_continuity",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: FIN_ordinary_profit_scope. Scoped absence inference, not annual statutory census. EVL sections 1-3: business income minus expenses. Section 3 unchanged historical wording dated 1992. Five-percent entrepreneur deduction reduces already-computed net profit, not actual-cost replacement. Mileage/home-office items are expense-category rules.",
+            "Corporate-menu conditions: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. Corporate legal-person charging provisions and EVL net-business-income computation, corroborated by corporate return overview and comparative regime inventory. Agricultural/forestry rules and individual-business computation excluded. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified."
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S5ef4801854bf",
+            "S8e82c704a766",
+            "Sb9d6d3488e8a",
+            "Sddb2effa7752",
+            "Sde647b0bc2fa",
+            "Se7d1f9c17039"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010-2025",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 0 / [blank] / [blank] / absent",
+            "Status: reviewed / scoped_absence_inference_continuity"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010-2015",
+          "paragraphs": [
+            "Regime IDs: FIN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 8500; selector: equal_scores",
+            "Coding interpretation: Selected: FIN_domestic_VAT. Legal-form neutral exemption. Pre-2025 accounting-period threshold; 2025 current and preceding calendar-year test. Partial VAT relief above exemption ceiling is not selected.",
+            "Corporate-menu conditions: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule."
+          ],
+          "sources": [
+            "S1a2c810e21f1",
+            "Sdf1974b15fbc"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2016",
+          "paragraphs": [
+            "Regime IDs: FIN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 10000; selector: equal_scores",
+            "Coding interpretation: Selected: FIN_domestic_VAT. Legal-form neutral exemption. Pre-2025 accounting-period threshold; 2025 current and preceding calendar-year test. Partial VAT relief above exemption ceiling is not selected.",
+            "Corporate-menu conditions: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule."
+          ],
+          "sources": [
+            "S1a2c810e21f1",
+            "S414400c43199"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2017-2020",
+          "paragraphs": [
+            "Regime IDs: FIN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 10000; selector: equal_scores",
+            "Coding interpretation: Selected: FIN_domestic_VAT. Legal-form neutral exemption. Pre-2025 accounting-period threshold; 2025 current and preceding calendar-year test. Partial VAT relief above exemption ceiling is not selected.",
+            "Corporate-menu conditions: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule."
+          ],
+          "sources": [
+            "S1a2c810e21f1",
+            "S414400c43199",
+            "S571034602bad"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2021-2024",
+          "paragraphs": [
+            "Regime IDs: FIN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 15000; selector: equal_scores",
+            "Coding interpretation: Selected: FIN_domestic_VAT. Legal-form neutral exemption. Pre-2025 accounting-period threshold; 2025 current and preceding calendar-year test. Partial VAT relief above exemption ceiling is not selected.",
+            "Corporate-menu conditions: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule."
+          ],
+          "sources": [
+            "S1a2c810e21f1",
+            "Se898c094609a"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: FIN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 20000; selector: equal_scores",
+            "Coding interpretation: Selected: FIN_domestic_VAT. Legal-form neutral exemption. Pre-2025 accounting-period threshold; 2025 current and preceding calendar-year test. Partial VAT relief above exemption ceiling is not selected.",
+            "Corporate-menu conditions: Applies across legal forms. Before 2025 accounting-period test; from 2025 current and previous calendar-year tests. Tax-base exclusions remain relevant. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: year_end_in_force_rule. Original evidence status: observed_official_rule."
+          ],
+          "sources": [
+            "S1a2c810e21f1"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010-2015",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 8500 / EUR / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2016-2020",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 10000 / EUR / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2021-2024",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 15000 / EUR / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2025",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 20000 / EUR / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2025",
+          "paragraphs": [
+            "Value: 1; status: source_backed_continuity_not_annual_verification",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "NAMED nonduplicated instrument: size-conditioned exemption from preparing CONSOLIDATED GROUP accounts. Separate task from abridging own-company statements, auditing, tax-return frequency or cash timing. Availability for qualifying nonfinancial parent companies, not all standalone firms; group-size/listing conditions apply. Residual scoring concern is subgroup eligibility, not duplicate accounting provision; see structural_scoring_issues.csv."
+          ],
+          "sources": [
+            "S3fe79461127c",
+            "S11b477fc60ca"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "FIN_net_profit_deduction",
+              "micro",
+              "2017-01-01 to 2025-12-31",
+              "excluded",
+              "natural-person business; eligible unincorporated partnerships",
+              "Five-percent deduction applies after actual net-profit calculation; not standardized business-cost replacement."
+            ],
+            [
+              "FIN_ordinary_profit_scope",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Scoped absence inference, not annual statutory census. EVL sections 1-3: business income minus expenses. Section 3 unchanged historical wording dated 1992. Five-percent entrepreneur deduction reduces already-computed net profit, not actual-cost replacement. Mileage/home-office items are expense-category rules."
+            ],
+            [
+              "FIN_domestic_VAT",
+              "vat",
+              "2010-01-01 to 2015-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Legal-form neutral exemption. Pre-2025 accounting-period threshold; 2025 current and preceding calendar-year test. Partial VAT relief above exemption ceiling is not selected."
+            ],
+            [
+              "FIN_domestic_VAT",
+              "vat",
+              "2016-01-01 to 2020-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Legal-form neutral exemption. Pre-2025 accounting-period threshold; 2025 current and preceding calendar-year test. Partial VAT relief above exemption ceiling is not selected."
+            ],
+            [
+              "FIN_domestic_VAT",
+              "vat",
+              "2021-01-01 to 2024-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Legal-form neutral exemption. Pre-2025 accounting-period threshold; 2025 current and preceding calendar-year test. Partial VAT relief above exemption ceiling is not selected."
+            ],
+            [
+              "FIN_domestic_VAT",
+              "vat",
+              "2025-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Legal-form neutral exemption. Pre-2025 accounting-period threshold; 2025 current and preceding calendar-year test. Partial VAT relief above exemption ceiling is not selected."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S11b477fc60ca",
+    "S19c416f46d42",
+    "S1a2c810e21f1",
+    "S277ac5d27e2e",
+    "S2a64cbef086f",
+    "S3145e95fee96",
+    "S34c5086d250b",
+    "S3fe79461127c",
+    "S414400c43199",
+    "S48f412533c0a",
+    "S571034602bad",
+    "S59bb8f2eed1d",
+    "S5ef4801854bf",
+    "S5f9cc961db56",
+    "S8e82c704a766",
+    "Sa4b4a4d9ecb2",
+    "Sa7cbeeaf8ddc",
+    "Sac6a49e20eeb",
+    "Sb688e82ad41d",
+    "Sb9cceff9f0a9",
+    "Sb9d6d3488e8a",
+    "Sc6b9d00b70bd",
+    "Scf9c52573887",
+    "Sddb2effa7752",
+    "Sde647b0bc2fa",
+    "Sdf1974b15fbc",
+    "Se7d1f9c17039",
+    "Se898c094609a",
+    "Sef9dd5864c0f",
+    "Sfc9c452eca77"
+  ]
+}

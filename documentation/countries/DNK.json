@@ -1,0 +1,1352 @@
+{
+  "iso3": "DNK",
+  "country": "Denmark",
+  "title": "Denmark: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Denmark (DNK). Corporate-compatible: 16 complete annual scores. Broader scope: 16 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.7662",
+              "0.4599",
+              "0.4599"
+            ],
+            [
+              2011,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2012,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2013,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2014,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2015,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2016,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2017,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2018,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2019,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2020,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2021,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2022,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2023,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2024,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ],
+            [
+              2025,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9933",
+              "1.0000",
+              "0.6205",
+              "0.4356",
+              "0.4356"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Reconciled employer-charge coding",
+      "paragraphs": [
+        "Denmark 2010-2025 is coded one for the retained AER/AUB first-FTE levy exemption. Eight official consolidation anchors support the rule; intervening annual continuity remains explicitly qualified. This is a correction of the prior inventory, not a 2010 policy adoption.",
+        "Earlier supporting review files may describe the superseded zero. They are retained as audit history; current annual parameter values and the dated reconciliation sources govern this dossier."
+      ],
+      "tables": [],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "clip(0 / 20, 0, 1) = 0.0000",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: scoped_schedule_zero_with_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Uniform ordinary national schedule. No firm-size reduced rate within this schedule; excludes cooperatives, hydrocarbons and special sectors.",
+            "Original source IDs: FP_DK_CIT|FP_DK_CIT_HISTORY|FP_DK_CIT_CURRENT"
+          ],
+          "sources": [
+            "S08ca6f76c485",
+            "S4d515c8717ee",
+            "Sa0ea8d1f0847"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: scoped_tax_base_inference_with_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: SEL8 corporate income follows ordinary actual-income rules; corporations have classB-or-higher accrual accounts. Shipping tonnage/cooperatives/special sectors excluded. Historical continuity of general base and options, not absence of every conceivable incentive.",
+            "Original source IDs: FP_DK_BASE|FP_DK_CIT|FP_DK_ABRIDGED_OLD"
+          ],
+          "sources": [
+            "S0c5ebf96f323",
+            "Sa0ea8d1f0847",
+            "Saaeb9a3ddf13"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: nominal_local_currency. Evidence status: not_applicable_in_scope.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: No in-scope national ordinary corporate-profit replacement entry ceiling. SEL8 corporate income follows ordinary actual-income rules; corporations have classB-or-higher accrual accounts. Shipping tonnage/cooperatives/special sectors excluded. Historical continuity of general base and options, not absence of every conceivable incentive.",
+            "Original source IDs: FP_DK_BASE|FP_DK_CIT|FP_DK_ABRIDGED_OLD"
+          ],
+          "sources": [
+            "S0c5ebf96f323",
+            "Sa0ea8d1f0847",
+            "Saaeb9a3ddf13"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO_4217. Evidence status: not_applicable_in_scope.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: No in-scope national ordinary corporate-profit replacement entry ceiling. SEL8 corporate income follows ordinary actual-income rules; corporations have classB-or-higher accrual accounts. Shipping tonnage/cooperatives/special sectors excluded. Historical continuity of general base and options, not absence of every conceivable incentive.",
+            "Original source IDs: FP_DK_BASE|FP_DK_CIT|FP_DK_ABRIDGED_OLD"
+          ],
+          "sources": [
+            "S0c5ebf96f323",
+            "Sa0ea8d1f0847",
+            "Saaeb9a3ddf13"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 0",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "50000 DKK / 7.4587 = EUR 6703.5811; 1 / (1 + 6703.5811 / 1000000) = 0.9933",
+              "0.9933",
+              "0.1656"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010, 2012",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inferred_continuity.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2011|DK_VAT_ROLLING"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S737f5c5fe652"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2011, 2013-2014",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2011|DK_VAT_ROLLING"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S737f5c5fe652"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2015-2023",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inferred_continuity.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_ROLLING|DK_VAT_2024"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S8419660a213c"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2024|DK_VAT_ROLLING"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S8419660a213c"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Current AND preceding calendar-year qualifying domestic turnover <=50000; no voluntary registration; threshold-crossing supply loses exemption.",
+            "Coding interpretation: Law332/2024 section2(2) dates calendar-year change to1January2025. New-vehicle and cross-border exceptions separate. Inherited basis: preceding_calendar_year_domestic_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2025|DK_VAT_2024"
+          ],
+          "sources": [
+            "S8419660a213c",
+            "S9cd814bc28fa"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010, 2012",
+          "paragraphs": [
+            "Recorded value: 50000; unit: nominal_local_currency. Evidence status: inferred_continuity.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2011|DK_VAT_ROLLING"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S737f5c5fe652"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2011, 2013-2014",
+          "paragraphs": [
+            "Recorded value: 50000; unit: nominal_local_currency. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2011|DK_VAT_ROLLING"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S737f5c5fe652"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2015-2023",
+          "paragraphs": [
+            "Recorded value: 50000; unit: nominal_local_currency. Evidence status: inferred_continuity.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_ROLLING|DK_VAT_2024"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S8419660a213c"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2024",
+          "paragraphs": [
+            "Recorded value: 50000; unit: nominal_local_currency. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2024|DK_VAT_ROLLING"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S8419660a213c"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2025",
+          "paragraphs": [
+            "Recorded value: 50000; unit: nominal_local_currency. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Current AND preceding calendar-year qualifying domestic turnover <=50000; no voluntary registration; threshold-crossing supply loses exemption.",
+            "Coding interpretation: Law332/2024 section2(2) dates calendar-year change to1January2025. New-vehicle and cross-border exceptions separate. Inherited basis: preceding_calendar_year_domestic_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2025|DK_VAT_2024"
+          ],
+          "sources": [
+            "S8419660a213c",
+            "S9cd814bc28fa"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010, 2012",
+          "paragraphs": [
+            "Recorded value: DKK; unit: ISO_4217. Evidence status: inferred_continuity.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2011|DK_VAT_ROLLING"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S737f5c5fe652"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2011, 2013-2014",
+          "paragraphs": [
+            "Recorded value: DKK; unit: ISO_4217. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2011|DK_VAT_ROLLING"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S737f5c5fe652"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2015-2023",
+          "paragraphs": [
+            "Recorded value: DKK; unit: ISO_4217. Evidence status: inferred_continuity.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_ROLLING|DK_VAT_2024"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S8419660a213c"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2024",
+          "paragraphs": [
+            "Recorded value: DKK; unit: ISO_4217. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Coding interpretation: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2024|DK_VAT_ROLLING"
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S8419660a213c"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2025",
+          "paragraphs": [
+            "Recorded value: DKK; unit: ISO_4217. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Current AND preceding calendar-year qualifying domestic turnover <=50000; no voluntary registration; threshold-crossing supply loses exemption.",
+            "Coding interpretation: Law332/2024 section2(2) dates calendar-year change to1January2025. New-vehicle and cross-border exceptions separate. Inherited basis: preceding_calendar_year_domestic_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: DK_VAT_2025|DK_VAT_2024"
+          ],
+          "sources": [
+            "S8419660a213c",
+            "S9cd814bc28fa"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Qualifying employer-charge provision available = 1; no amount weighting.",
+              "1.0000",
+              "0.1667"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary private incorporated ATP-covered employers; AER/AUB compulsory levy exemption at at most one FTE of aggregate quarterly employment, excluding specified trainees.",
+            "Coding interpretation: Omitted compulsory levy concession, not a training grant. Eight directly inspected legal anchors; continuity and intervening annual snapshots remain probable. This corrects coding, not a new 2010 reform. Binary availability does not measure monetary generosity. Certainty: probable. See reconciliation_dnk_pass4.json",
+            "Original source IDs: DNK_AER_AUB_PASS4"
+          ],
+          "sources": [
+            "S09cb37a1ad61",
+            "S0db47b3e1861",
+            "S3295eef1182b",
+            "S3f0db614fc7d",
+            "S465c085b8f12",
+            "S9e75e0b67dd1",
+            "Sa0c7550342ff",
+            "Sc1e123c8cab3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 402214.86 / 201107.43 / 12; normalized by 1000000 / 500000 / 10; audit subscore = 0.7132. (0.60*0.71315747 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.7662",
+              "0.7662",
+              "0.1277"
+            ],
+            [
+              "2011-2022",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 1072573 / 536286.48 / 12; normalized by 1000000 / 500000 / 10; audit subscore = 0.4825. (0.60*0.48249206 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.6205",
+              "0.6205",
+              "0.1034"
+            ],
+            [
+              "2023-2025",
+              "Audit rule two_of_three_with_single_limb_override; EUR turnover / EUR assets / employees = 1072573 / 536286.48 / 12; normalized by 1000000 / 500000 / 10; audit subscore = 0.4825. Additional override limits = unresolved / inapplicable / 6703581.1 / unresolved / inapplicable. (0.60*0.48249206 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.6205",
+              "0.6205",
+              "0.1034"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit.",
+            "Original source IDs: DK_AUDIT_HISTORY"
+          ],
+          "sources": [
+            "Sa8b9c7afa712"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2011",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit.",
+            "Original source IDs: DK_AUDIT_START"
+          ],
+          "sources": [
+            "S6380c0cd3077"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2012-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inferred_continuity.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit.",
+            "Original source IDs: DK_AUDIT_START|DK_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S6380c0cd3077",
+            "Sf4ff547cee0a"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010",
+          "paragraphs": [
+            "Recorded value: 3000000; unit: nominal_local_currency. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. ",
+            "Original source IDs: DK_AUDIT_HISTORY"
+          ],
+          "sources": [
+            "Sa8b9c7afa712"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2011",
+          "paragraphs": [
+            "Recorded value: 8000000; unit: nominal_local_currency. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. ",
+            "Original source IDs: DK_AUDIT_START"
+          ],
+          "sources": [
+            "S6380c0cd3077"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2012-2025",
+          "paragraphs": [
+            "Recorded value: 8000000; unit: nominal_local_currency. Evidence status: inferred_continuity.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. ",
+            "Original source IDs: DK_AUDIT_START|DK_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S6380c0cd3077",
+            "Sf4ff547cee0a"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010",
+          "paragraphs": [
+            "Recorded value: 1500000; unit: nominal_local_currency. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: balance_sheet_ceiling. Legal-form certainty: confirmed. ",
+            "Original source IDs: DK_AUDIT_HISTORY"
+          ],
+          "sources": [
+            "Sa8b9c7afa712"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2011",
+          "paragraphs": [
+            "Recorded value: 4000000; unit: nominal_local_currency. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: balance_sheet_ceiling. Legal-form certainty: confirmed. ",
+            "Original source IDs: DK_AUDIT_START"
+          ],
+          "sources": [
+            "S6380c0cd3077"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2012-2025",
+          "paragraphs": [
+            "Recorded value: 4000000; unit: nominal_local_currency. Evidence status: inferred_continuity.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: balance_sheet_ceiling. Legal-form certainty: confirmed. ",
+            "Original source IDs: DK_AUDIT_START|DK_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S6380c0cd3077",
+            "Sf4ff547cee0a"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010",
+          "paragraphs": [
+            "Recorded value: 12; unit: annual_average_employees. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: employment_ceiling. Legal-form certainty: confirmed. ",
+            "Original source IDs: DK_AUDIT_HISTORY"
+          ],
+          "sources": [
+            "Sa8b9c7afa712"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2011",
+          "paragraphs": [
+            "Recorded value: 12; unit: annual_average_employees. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: employment_ceiling. Legal-form certainty: confirmed. ",
+            "Original source IDs: DK_AUDIT_START"
+          ],
+          "sources": [
+            "S6380c0cd3077"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2012-2025",
+          "paragraphs": [
+            "Recorded value: 12; unit: annual_average_employees. Evidence status: inferred_continuity.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: employment_ceiling. Legal-form certainty: confirmed. ",
+            "Original source IDs: DK_AUDIT_START|DK_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S6380c0cd3077",
+            "Sf4ff547cee0a"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010",
+          "paragraphs": [
+            "Recorded value: DKK; unit: ISO_4217. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit.",
+            "Original source IDs: DK_AUDIT_HISTORY"
+          ],
+          "sources": [
+            "Sa8b9c7afa712"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2011",
+          "paragraphs": [
+            "Recorded value: DKK; unit: ISO_4217. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit.",
+            "Original source IDs: DK_AUDIT_START"
+          ],
+          "sources": [
+            "S6380c0cd3077"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2012-2025",
+          "paragraphs": [
+            "Recorded value: DKK; unit: ISO_4217. Evidence status: inferred_continuity.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit.",
+            "Original source IDs: DK_AUDIT_START|DK_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S6380c0cd3077",
+            "Sf4ff547cee0a"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010",
+          "paragraphs": [
+            "Recorded value: At most one of turnover/assets/headcount limits exceeded in each of two consecutive years; owner election; classB. FromFY2023 also assets<=DKK50m mandatory override; holding/group and risk conditions apply.; unit: legal_joint_rule. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit.",
+            "Original source IDs: DK_AUDIT_HISTORY"
+          ],
+          "sources": [
+            "Sa8b9c7afa712"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2011",
+          "paragraphs": [
+            "Recorded value: At most one of turnover/assets/headcount limits exceeded in each of two consecutive years; owner election; classB. FromFY2023 also assets<=DKK50m mandatory override; holding/group and risk conditions apply.; unit: legal_joint_rule. Evidence status: observed_primary.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit.",
+            "Original source IDs: DK_AUDIT_START"
+          ],
+          "sources": [
+            "S6380c0cd3077"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2012-2025",
+          "paragraphs": [
+            "Recorded value: At most one of turnover/assets/headcount limits exceeded in each of two consecutive years; owner election; classB. FromFY2023 also assets<=DKK50m mandatory override; holding/group and risk conditions apply.; unit: legal_joint_rule. Evidence status: inferred_continuity.",
+            "Legal scope: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions.",
+            "Coding interpretation: Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit.",
+            "Original source IDs: DK_AUDIT_START|DK_AUDIT_CURRENT"
+          ],
+          "sources": [
+            "S6380c0cd3077",
+            "Sf4ff547cee0a"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: ClassB gross-profit aggregation (section32), not classA sole-trader nonfiling.",
+            "Original source IDs: FP_DK_ABRIDGED_OLD|FP_DK_ABRIDGED_NOW"
+          ],
+          "sources": [
+            "Saaeb9a3ddf13",
+            "Sf219bd02d5db"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2012, 2015-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inferred_continuity.",
+            "Legal scope: corporations_and_other_businesses; Half-year at/below lower ceiling; quarterly above lower and at/below upper; monthly above upper; startup/compliance exceptions.",
+            "Coding interpretation: 2014 before/after table observed; other-year continuity explicitly inferred. Not a VAT registration exemption. Inherited basis: half_yearly_turnover_ceiling. Legal-form certainty: confirmed. ",
+            "Original source IDs: DK_VAT_2014"
+          ],
+          "sources": [
+            "S1d197de8fdfa"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2013-2014",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Half-year at/below lower ceiling; quarterly above lower and at/below upper; monthly above upper; startup/compliance exceptions.",
+            "Coding interpretation: 2014 before/after table observed; other-year continuity explicitly inferred. Not a VAT registration exemption. Inherited basis: half_yearly_turnover_ceiling. Legal-form certainty: confirmed. ",
+            "Original source IDs: DK_VAT_2014"
+          ],
+          "sources": [
+            "S1d197de8fdfa"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: scoped_cash_scheme_zero_with_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Explicit EC no cash-VAT option, paired with classB corporate accrual requirements (including27 accruals). Scoped zero for optional corporate cash-VAT/books; no inference that cash transactions or payment-on-account are prohibited. Historical continuation inferred.",
+            "Original source IDs: FP_DK_NO_CASH|FP_DK_ABRIDGED_OLD|FP_DK_ABRIDGED_NOW"
+          ],
+          "sources": [
+            "S5de62386f2f3",
+            "Saaeb9a3ddf13",
+            "Sf219bd02d5db"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions. At most one of turnover/assets/headcount limits exceeded in each of two consecutive years; owner election; classB. FromFY2023 also assets<=DKK50m mandatory override; holding/group and risk conditions apply. Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit. Main money/headcount exemption boundaries inclusive (<=); audit triggered by exceeding two limbs. Multi-period, ownership, existing mandates and legal-form conditions are not simulated by the one-dimensional scale profile. Convert nominal money to commonEUR before dividing byEUR1m/EUR0.5m; no FX applied here."
+          ],
+          "sources": [
+            "Sa8b9c7afa712"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2011",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions. At most one of turnover/assets/headcount limits exceeded in each of two consecutive years; owner election; classB. FromFY2023 also assets<=DKK50m mandatory override; holding/group and risk conditions apply. Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit. Main money/headcount exemption boundaries inclusive (<=); audit triggered by exceeding two limbs. Multi-period, ownership, existing mandates and legal-form conditions are not simulated by the one-dimensional scale profile. Convert nominal money to commonEUR before dividing byEUR1m/EUR0.5m; no FX applied here."
+          ],
+          "sources": [
+            "S6380c0cd3077"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2012-2022",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions. At most one of turnover/assets/headcount limits exceeded in each of two consecutive years; owner election; classB. FromFY2023 also assets<=DKK50m mandatory override; holding/group and risk conditions apply. Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit. Main money/headcount exemption boundaries inclusive (<=); audit triggered by exceeding two limbs. Multi-period, ownership, existing mandates and legal-form conditions are not simulated by the one-dimensional scale profile. Convert nominal money to commonEUR before dividing byEUR1m/EUR0.5m; no FX applied here."
+          ],
+          "sources": [
+            "Sf4ff547cee0a",
+            "S6380c0cd3077"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2023-2025",
+          "paragraphs": [
+            "Rule: two_of_three_with_single_limb_override. Override turnover/assets/headcount/currency: [not applicable] / 50000000 / [not applicable] / DKK",
+            "Mapping interpretation: eligible_class_B_companies; Do not exceed two of three criteria in two successive years; owner election and statutory exclusions. At most one of turnover/assets/headcount limits exceeded in each of two consecutive years; owner election; classB. FromFY2023 also assets<=DKK50m mandatory override; holding/group and risk conditions apply. Not the 36m/72m/50 extended-review bundle. Holding-company and later risk/asset overrides require dated subhistory. Inherited basis: turnover_ceiling. Legal-form certainty: confirmed. Values describe ordinary independent non-risk classB company, not extended review. DKK50m single-limb override appliesFY2023onward underLaw695/2022; see audit_rule_machine.csv. Sector-risk compilation assistance is distinct from full audit. Main money/headcount exemption boundaries inclusive (<=); audit triggered by exceeding two limbs. Additional assets>DKK50m mandatory trigger under enacted135(2), two consecutive years; FYstarting2023onward. Law says exceeds, despite some guidance headings saying50m-or-more. Multi-period, ownership, existing mandates and legal-form conditions are not simulated by the one-dimensional scale profile. Convert nominal money to commonEUR before dividing byEUR1m/EUR0.5m; no FX applied here."
+          ],
+          "sources": [
+            "Sf4ff547cee0a",
+            "S6380c0cd3077",
+            "S55c5a0018212"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate targeting 0, additional targeting 0) = 0.0000; additional ceiling EUR unresolved / inapplicable, rule absent.",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate availability 0, additional-regime availability 0) = 0.0000",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate targeting 0.99334106, additional targeting 0.99334106) = 0.9933; additional ceiling EUR 6703.5811, rule capped.",
+              "0.9933"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010-2025",
+          "paragraphs": [
+            "Regime IDs: DNK_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / historical_official_anchors_explicit_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: DNK_SCOPED_MICRO_ABSENCE. Ordinary actual-profit framework and capital-return/retained-profit allocation. OECD presumptive positive is shipping tonnage only; daycare method is sector-only.2010-12 backward continuity from2013 framework with earlier amendments, not annual census. Basis:  Conditions: ",
+            "Corporate-menu conditions: No in-scope national ordinary corporate-profit replacement entry ceiling. SEL8 corporate income follows ordinary actual-income rules; corporations have classB-or-higher accrual accounts. Shipping tonnage/cooperatives/special sectors excluded. Historical continuity of general base and options, not absence of every conceivable incentive."
+          ],
+          "sources": [
+            "S018bea094b26",
+            "S0c5ebf96f323",
+            "S34c5086d250b",
+            "Sa0ea8d1f0847",
+            "Saaeb9a3ddf13",
+            "Sb02a11519e83",
+            "Sf22aa17cf00d"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010-2025",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+            "Availability / ceiling / currency / ceiling type: 0 / [blank] / [blank] / absent",
+            "Status: reviewed / historical_official_anchors_explicit_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010, 2012",
+          "paragraphs": [
+            "Regime IDs: DNK_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_inferred_continuity_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 6703.5811; selector: equal_scores",
+            "Coding interpretation: Selected: DNK_VAT_GENERAL. Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Corporate-menu conditions: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit."
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S737f5c5fe652"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2011, 2013-2014",
+          "paragraphs": [
+            "Regime IDs: DNK_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_observed_primary_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 6703.5811; selector: equal_scores",
+            "Coding interpretation: Selected: DNK_VAT_GENERAL. Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Corporate-menu conditions: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit."
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S737f5c5fe652"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2015-2023",
+          "paragraphs": [
+            "Regime IDs: DNK_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_inferred_continuity_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 6703.5811; selector: equal_scores",
+            "Coding interpretation: Selected: DNK_VAT_GENERAL. Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Corporate-menu conditions: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit."
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S737f5c5fe652",
+            "S8419660a213c"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2024",
+          "paragraphs": [
+            "Regime IDs: DNK_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_observed_primary_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 6703.5811; selector: equal_scores",
+            "Coding interpretation: Selected: DNK_VAT_GENERAL. Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters.",
+            "Corporate-menu conditions: Registration AND payment relief; not calendar year before2025. Historical rolling interpretation combined with dated statutory amount; excludes special artist/blind thresholds. Inherited basis: rolling_12_month_taxable_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit."
+          ],
+          "sources": [
+            "S21a0550dcc6b",
+            "S737f5c5fe652",
+            "S8419660a213c"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: DNK_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_observed_primary_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 6703.5811; selector: equal_scores",
+            "Coding interpretation: Selected: DNK_VAT_GENERAL. Law332/2024 section2(2) dates calendar-year change to1January2025. New-vehicle and cross-border exceptions separate. Inherited basis: preceding_calendar_year_domestic_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Law332/2024 section2(2) dates calendar-year change to1January2025. New-vehicle and cross-border exceptions separate. Inherited basis: preceding_calendar_year_domestic_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: corporations_and_other_businesses; Current AND preceding calendar-year qualifying domestic turnover <=50000; no voluntary registration; threshold-crossing supply loses exemption.",
+            "Corporate-menu conditions: Law332/2024 section2(2) dates calendar-year change to1January2025. New-vehicle and cross-border exceptions separate. Inherited basis: preceding_calendar_year_domestic_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit."
+          ],
+          "sources": [
+            "S737f5c5fe652",
+            "S8419660a213c",
+            "S9cd814bc28fa"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010, 2012, 2015-2023",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / DKK / capped",
+            "Status: reviewed / inherited_inferred_continuity_plus_explicit_natural_person_scope"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2011, 2013-2014, 2024-2025",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / DKK / capped",
+            "Status: reviewed / inherited_observed_primary_plus_explicit_natural_person_scope"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2025",
+          "paragraphs": [
+            "Value: 1; status: inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "ClassB simplified production-cost measurement:44 need not include indirect production costs, unlike classC82. Defined recognition/measurement option distinct from32 gross-profit aggregation; binary statutory continuity."
+          ],
+          "sources": [
+            "Saaeb9a3ddf13",
+            "Sf219bd02d5db"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "DNK_DAYCARE_TONNAGE",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "excluded",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+              "Childcare and shipping-only presumptive methods excluded; not a cross-sector ordinary business menu."
+            ],
+            [
+              "DNK_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+              "Ordinary actual-profit framework and capital-return/retained-profit allocation. OECD presumptive positive is shipping tonnage only; daycare method is sector-only.2010-12 backward continuity from2013 framework with earlier amendments, not annual census."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2010-01-01 to 2010-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2011-01-01 to 2011-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2012-01-01 to 2012-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2013-01-01 to 2013-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2014-01-01 to 2014-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2015-01-01 to 2015-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2016-01-01 to 2016-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2017-01-01 to 2017-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2018-01-01 to 2018-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2019-01-01 to 2019-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2020-01-01 to 2020-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2021-01-01 to 2021-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2022-01-01 to 2022-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2023-01-01 to 2023-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2024-01-01 to 2024-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Domestic taxable person, natural or juridical; supplies <=50000 over12months; no voluntary registration; startup expectation matters."
+            ],
+            [
+              "DNK_VAT_GENERAL",
+              "vat",
+              "2025-01-01 to 2025-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Current AND preceding calendar-year qualifying domestic turnover <=50000; no voluntary registration; threshold-crossing supply loses exemption."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S018bea094b26",
+    "S0527babf585a",
+    "S08ca6f76c485",
+    "S09cb37a1ad61",
+    "S0c5ebf96f323",
+    "S0db47b3e1861",
+    "S1d197de8fdfa",
+    "S21a0550dcc6b",
+    "S3295eef1182b",
+    "S34c5086d250b",
+    "S3f0db614fc7d",
+    "S465c085b8f12",
+    "S4d515c8717ee",
+    "S55c5a0018212",
+    "S5de62386f2f3",
+    "S6380c0cd3077",
+    "S737f5c5fe652",
+    "S8419660a213c",
+    "S9cd814bc28fa",
+    "S9e75e0b67dd1",
+    "Sa0c7550342ff",
+    "Sa0ea8d1f0847",
+    "Sa8b9c7afa712",
+    "Saaeb9a3ddf13",
+    "Sab56570867c6",
+    "Sb02a11519e83",
+    "Sb231686432e4",
+    "Sc1e123c8cab3",
+    "Sda17ee5cfbc7",
+    "Sf219bd02d5db",
+    "Sf22aa17cf00d",
+    "Sf4ff547cee0a"
+  ]
+}

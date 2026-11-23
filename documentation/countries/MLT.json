@@ -1,0 +1,1973 @@
+{
+  "iso3": "MLT",
+  "country": "Malta",
+  "title": "Malta: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Malta (MLT). Corporate-compatible: 16 complete annual scores. Broader scope: 15 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9862",
+              "0.0000",
+              "0.3158",
+              "0.2170",
+              "NA"
+            ],
+            [
+              2011,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9862",
+              "0.0000",
+              "0.3158",
+              "0.2170",
+              "0.2170"
+            ],
+            [
+              2012,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9862",
+              "0.0000",
+              "0.3158",
+              "0.2170",
+              "0.2170"
+            ],
+            [
+              2013,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9862",
+              "0.0000",
+              "0.3158",
+              "0.2170",
+              "0.2170"
+            ],
+            [
+              2014,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9862",
+              "0.0000",
+              "0.3158",
+              "0.2170",
+              "0.2170"
+            ],
+            [
+              2015,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9862",
+              "1.0000",
+              "0.3158",
+              "0.3837",
+              "0.3837"
+            ],
+            [
+              2016,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9862",
+              "1.0000",
+              "0.3158",
+              "0.3837",
+              "0.3837"
+            ],
+            [
+              2017,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9862",
+              "1.0000",
+              "0.9006",
+              "0.4811",
+              "0.4811"
+            ],
+            [
+              2018,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9804",
+              "1.0000",
+              "0.9006",
+              "0.4802",
+              "0.4802"
+            ],
+            [
+              2019,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9804",
+              "1.0000",
+              "0.9006",
+              "0.4802",
+              "0.4802"
+            ],
+            [
+              2020,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9804",
+              "1.0000",
+              "0.9006",
+              "0.4802",
+              "0.4802"
+            ],
+            [
+              2021,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.9006",
+              "0.4786",
+              "0.4786"
+            ],
+            [
+              2022,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.9006",
+              "0.4786",
+              "0.4786"
+            ],
+            [
+              2023,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.9006",
+              "0.4786",
+              "0.4786"
+            ],
+            [
+              2024,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.9006",
+              "0.4786",
+              "0.4786"
+            ],
+            [
+              2025,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9662",
+              "1.0000",
+              "0.8935",
+              "0.4766",
+              "0.4766"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "clip(0 / 20, 0, 1) = 0.0000",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Scoped absence of size-based reduced ordinary central profit-rate schedule; continuity inference supported by annual ordinary-rate series and legal schedule anchors. Ordinary35% company schedule; shareholder refunds and investment credits excluded.",
+            "Original source IDs: F_MLTC|F_OECD"
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S1d9a0f93d621"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_inference_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Micro means national ordinary non-sector turnover/lump-sum/deemed-income replacement for corporate profits tax.",
+            "Coding interpretation: Comprehensive adjusted-net-profit company base and return obligation; refunds and sector-specific taxes outside scope. Scoped absence inferred from comprehensive base/options and continuity; not annually verified and not universal absence of SME support.",
+            "Original source IDs: F_MLTC"
+          ],
+          "sources": [
+            "S06c82e876e6b"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: [not recorded]. Evidence status: not_applicable.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Micro means national ordinary non-sector turnover/lump-sum/deemed-income replacement for corporate profits tax.",
+            "Coding interpretation: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling.",
+            "Original source IDs: F_MLTC"
+          ],
+          "sources": [
+            "S06c82e876e6b"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: [not recorded]. Evidence status: not_applicable.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Micro means national ordinary non-sector turnover/lump-sum/deemed-income replacement for corporate profits tax.",
+            "Coding interpretation: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling.",
+            "Original source IDs: F_MLTC"
+          ],
+          "sources": [
+            "S06c82e876e6b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 0",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2017",
+              "14000 EUR / 1 = EUR 14000; 1 / (1 + 14000 / 1000000) = 0.9862",
+              "0.9862",
+              "0.1644"
+            ],
+            [
+              "2018-2020",
+              "20000 EUR / 1 = EUR 20000; 1 / (1 + 20000 / 1000000) = 0.9804",
+              "0.9804",
+              "0.1634"
+            ],
+            [
+              "2021-2024",
+              "30000 EUR / 1 = EUR 30000; 1 / (1 + 30000 / 1000000) = 0.9709",
+              "0.9709",
+              "0.1618"
+            ],
+            [
+              "2025",
+              "35000 EUR / 1 = EUR 35000; 1 / (1 + 35000 / 1000000) = 0.9662",
+              "0.9662",
+              "0.1610"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010-2016",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Minimum ordinary categoryC; legal2009/2010 case anchor through2017 table.7000 registration-paperwork waiver is NOT lower VAT exemption entry ceiling.",
+            "Original source IDs: F_MLTV10|F_ECV17|MLT18LN"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S58b451af46dd",
+            "S8acd9cc908cb"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2017",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_official_snapshot.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Minimum ordinary category C entry ceiling, not category-neutral.",
+            "Original source IDs: F_ECV17|MLT18LN"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S8acd9cc908cb"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2018",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Direct national amendment, not inferred from score; minimum category in the three-category table.; See source for additional statutory conditions.; category C: other economic activities; entry threshold; relevant 12 months; Inherited dated field; LN163/2018 regulation 1(3), effective 1 July 2018; year-end clipping",
+            "Original source IDs: MLT18|MLT18LN"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S973834eeff07"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2019-2020",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2018 year-end minimum-category benchmark candidate; not a universal threshold.; See source for additional statutory conditions.; other/high_value_added_services; entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: MLT18|MLT18LN|MLT21"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S67874b6797cf",
+            "S973834eeff07"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2021-2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; all services entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: MLT21|MLT22"
+          ],
+          "sources": [
+            "S2499fe950ea3",
+            "S67874b6797cf"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Prior AND current domestic annual turnover <=35000; proportionate related-person turnover for non-natural persons.; domestic calendar-year turnover, not previous rolling-12-month activity categories; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31",
+            "Original source IDs: MLT25"
+          ],
+          "sources": [
+            "Se32e91e67110"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010-2016",
+          "paragraphs": [
+            "Recorded value: 14000; unit: EUR. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Minimum ordinary categoryC; legal2009/2010 case anchor through2017 table.7000 registration-paperwork waiver is NOT lower VAT exemption entry ceiling.",
+            "Original source IDs: F_MLTV10|F_ECV17|MLT18LN"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S58b451af46dd",
+            "S8acd9cc908cb"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2017",
+          "paragraphs": [
+            "Recorded value: 14000; unit: EUR. Evidence status: observed_official_snapshot.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Minimum ordinary category C entry ceiling, not category-neutral.",
+            "Original source IDs: F_ECV17|MLT18LN"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S8acd9cc908cb"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2018",
+          "paragraphs": [
+            "Recorded value: 20000; unit: EUR. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Direct national amendment, not inferred from score; minimum category in the three-category table.; See source for additional statutory conditions.; category C: other economic activities; entry threshold; relevant 12 months; Inherited dated field; LN163/2018 regulation 1(3), effective 1 July 2018; year-end clipping",
+            "Original source IDs: MLT18|MLT18LN"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S973834eeff07"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2019-2020",
+          "paragraphs": [
+            "Recorded value: 20000; unit: EUR. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2018 year-end minimum-category benchmark candidate; not a universal threshold.; See source for additional statutory conditions.; other/high_value_added_services; entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: MLT18|MLT18LN|MLT21"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S67874b6797cf",
+            "S973834eeff07"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2021-2024",
+          "paragraphs": [
+            "Recorded value: 30000; unit: EUR. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; all services entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: MLT21|MLT22"
+          ],
+          "sources": [
+            "S2499fe950ea3",
+            "S67874b6797cf"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2025",
+          "paragraphs": [
+            "Recorded value: 35000; unit: EUR. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Prior AND current domestic annual turnover <=35000; proportionate related-person turnover for non-natural persons.; domestic calendar-year turnover, not previous rolling-12-month activity categories; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31",
+            "Original source IDs: MLT25"
+          ],
+          "sources": [
+            "Se32e91e67110"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010-2016",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Minimum ordinary categoryC; legal2009/2010 case anchor through2017 table.7000 registration-paperwork waiver is NOT lower VAT exemption entry ceiling.",
+            "Original source IDs: F_MLTV10|F_ECV17|MLT18LN"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S58b451af46dd",
+            "S8acd9cc908cb"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2017",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217_or_statutory_reference_currency. Evidence status: observed_official_snapshot.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Minimum ordinary category C entry ceiling, not category-neutral.",
+            "Original source IDs: F_ECV17|MLT18LN"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S8acd9cc908cb"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2018",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217_or_statutory_reference_currency. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Direct national amendment, not inferred from score; minimum category in the three-category table.; See source for additional statutory conditions.; category C: other economic activities; entry threshold; relevant 12 months; Inherited dated field; LN163/2018 regulation 1(3), effective 1 July 2018; year-end clipping",
+            "Original source IDs: MLT18|MLT18LN"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S973834eeff07"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2019-2020",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2018 year-end minimum-category benchmark candidate; not a universal threshold.; See source for additional statutory conditions.; other/high_value_added_services; entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: MLT18|MLT18LN|MLT21"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S67874b6797cf",
+            "S973834eeff07"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2021-2024",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; all services entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: MLT21|MLT22"
+          ],
+          "sources": [
+            "S2499fe950ea3",
+            "S67874b6797cf"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217_or_statutory_reference_currency. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Prior AND current domestic annual turnover <=35000; proportionate related-person turnover for non-natural persons.; domestic calendar-year turnover, not previous rolling-12-month activity categories; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31",
+            "Original source IDs: MLT25"
+          ],
+          "sources": [
+            "Se32e91e67110"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2014",
+              "Qualifying employer-charge provision available = 0; no amount weighting.",
+              "0.0000",
+              "0.0000"
+            ],
+            [
+              "2015-2025",
+              "Qualifying employer-charge provision available = 1; no amount weighting.",
+              "1.0000",
+              "0.1667"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010-2014",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_inference_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Scoped inference from full employer schedules2010/2014, before2015 quota-payment introduction; worker-only NI concessions and personal employer care exemptions excluded.",
+            "Original source IDs: F_MLTP10|F_MLTP14|F_MLTP15"
+          ],
+          "sources": [
+            "S1a1fd5413cae",
+            "Sc88bd28b69c8",
+            "Sd550b95d9570"
+          ]
+        },
+        {
+          "title": "Employer-charge provision available | 2015-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_classification_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: <=20 employees outside quota contribution, actual2015 implementation confirmed; worker-only NI hiring relief excluded. CLASSIFICATION: broad employer payroll/headcount levy scope; not necessarily an ordinary SSC rate discount. Review separately if parent restricts payroll to SSC.",
+            "Original source IDs: F_MLTP15|F_MLTP18"
+          ],
+          "sources": [
+            "Sd550b95d9570",
+            "Se7280a1ae852"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2016",
+              "No retained audit exemption: audit subscore = 0. (0.60*0 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.3158",
+              "0.3158",
+              "0.0526"
+            ],
+            [
+              "2017-2024",
+              "Audit rule two_of_three_with_single_limb_override; EUR turnover / EUR assets / employees = 93000 / 46600 / 2; normalized by 1000000 / 500000 / 10; audit subscore = 0.9259. Additional override limits = 80000 / unresolved / inapplicable / unresolved / inapplicable. (0.60*0.92592593 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.9006",
+              "0.9006",
+              "0.1501"
+            ],
+            [
+              "2025",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 93000 / 46600 / 2; normalized by 1000000 / 500000 / 10; audit subscore = 0.9147. (0.60*0.9147457 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.8935",
+              "0.8935",
+              "0.1489"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010-2016",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_inference_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Ordinary tax audit requirement defeats company-law small exemption. Restricted tax waiver startsassessment2018; inferred historical continuity of mandatory tax audit.",
+            "Original source IDs: F_MLTA24|F_MLTA17"
+          ],
+          "sources": [
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2017-2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Restricted availability only: educational qualifications/shareholder/timing conditions assumed eligible as requested. Not a general ongoing exemption.2019 standalone startup company-law regulations NOT in force. Main thresholds are company-law two-of-three; separate80000 tax ceiling exported as actual single-limb override.",
+            "Original source IDs: F_MLTA17|F_MLTA24|F_MLTCO|F_MLTANOT"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "S96d4d726092f",
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: derived_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Full-audit definition aligned with Latvia: review is not full audit. Special qualification-targeted startups and shipping excluded.",
+            "Original source IDs: F_MLTA25|F_MLTCO"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "Sfa44e6e640b2"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010-2016",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: [not recorded]. Evidence status: not_applicable.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Not applicable: no full audit exemption; no monetary or headcount ceiling is fabricated.",
+            "Original source IDs: F_MLTA24|F_MLTA17"
+          ],
+          "sources": [
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2017-2024",
+          "paragraphs": [
+            "Recorded value: 93000; unit: EUR. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Restricted availability only: educational qualifications/shareholder/timing conditions assumed eligible as requested. Not a general ongoing exemption.2019 standalone startup company-law regulations NOT in force. Main thresholds are company-law two-of-three; separate80000 tax ceiling exported as actual single-limb override.",
+            "Original source IDs: F_MLTA17|F_MLTA24|F_MLTCO|F_MLTANOT"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "S96d4d726092f",
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2025",
+          "paragraphs": [
+            "Recorded value: 93000; unit: EUR. Evidence status: derived_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Full-audit definition aligned with Latvia: review is not full audit. Special qualification-targeted startups and shipping excluded.",
+            "Original source IDs: F_MLTA25|F_MLTCO"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "Sfa44e6e640b2"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010-2016",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: [not recorded]. Evidence status: not_applicable.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Not applicable: no full audit exemption; no monetary or headcount ceiling is fabricated.",
+            "Original source IDs: F_MLTA24|F_MLTA17"
+          ],
+          "sources": [
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2017-2024",
+          "paragraphs": [
+            "Recorded value: 46600; unit: EUR. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Restricted availability only: educational qualifications/shareholder/timing conditions assumed eligible as requested. Not a general ongoing exemption.2019 standalone startup company-law regulations NOT in force. Main thresholds are company-law two-of-three; separate80000 tax ceiling exported as actual single-limb override.",
+            "Original source IDs: F_MLTA17|F_MLTA24|F_MLTCO|F_MLTANOT"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "S96d4d726092f",
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2025",
+          "paragraphs": [
+            "Recorded value: 46600; unit: EUR. Evidence status: derived_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Full-audit definition aligned with Latvia: review is not full audit. Special qualification-targeted startups and shipping excluded.",
+            "Original source IDs: F_MLTA25|F_MLTCO"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "Sfa44e6e640b2"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010-2016",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: [not recorded]. Evidence status: not_applicable.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Not applicable: no full audit exemption; no monetary or headcount ceiling is fabricated.",
+            "Original source IDs: F_MLTA24|F_MLTA17"
+          ],
+          "sources": [
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2017-2024",
+          "paragraphs": [
+            "Recorded value: 2; unit: persons. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Restricted availability only: educational qualifications/shareholder/timing conditions assumed eligible as requested. Not a general ongoing exemption.2019 standalone startup company-law regulations NOT in force. Main thresholds are company-law two-of-three; separate80000 tax ceiling exported as actual single-limb override.",
+            "Original source IDs: F_MLTA17|F_MLTA24|F_MLTCO|F_MLTANOT"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "S96d4d726092f",
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2025",
+          "paragraphs": [
+            "Recorded value: 2; unit: persons. Evidence status: derived_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Full-audit definition aligned with Latvia: review is not full audit. Special qualification-targeted startups and shipping excluded.",
+            "Original source IDs: F_MLTA25|F_MLTCO"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "Sfa44e6e640b2"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010-2016",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: [not recorded]. Evidence status: not_applicable.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Not applicable: no full audit exemption; no monetary or headcount ceiling is fabricated.",
+            "Original source IDs: F_MLTA24|F_MLTA17"
+          ],
+          "sources": [
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2017-2024",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Restricted availability only: educational qualifications/shareholder/timing conditions assumed eligible as requested. Not a general ongoing exemption.2019 standalone startup company-law regulations NOT in force. Main thresholds are company-law two-of-three; separate80000 tax ceiling exported as actual single-limb override.",
+            "Original source IDs: F_MLTA17|F_MLTA24|F_MLTCO|F_MLTANOT"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "S96d4d726092f",
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217_or_statutory_reference_currency. Evidence status: derived_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Full-audit definition aligned with Latvia: review is not full audit. Special qualification-targeted startups and shipping excluded.",
+            "Original source IDs: F_MLTA25|F_MLTCO"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "Sfa44e6e640b2"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010-2016",
+          "paragraphs": [
+            "Recorded value: No full exemption: income-tax statutory audit remains mandatory despite company-law size exemption.; unit: legal_joint_rule. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: [not recorded]",
+            "Original source IDs: F_MLTA24|F_MLTA17"
+          ],
+          "sources": [
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2017-2024",
+          "paragraphs": [
+            "Recorded value: Qualified startup first2 accounting periods: tax turnover<=80000 AND company-law >=2 of(turnover<=93000,assets<=46600,headcount<=2). Since80000<93000, equivalent turnover<=80000 AND (assets<=46600 OR headcount<=2).; unit: legal_joint_rule. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Restricted availability only: educational qualifications/shareholder/timing conditions assumed eligible as requested. Not a general ongoing exemption.2019 standalone startup company-law regulations NOT in force. Main thresholds are company-law two-of-three; separate80000 tax ceiling exported as actual single-limb override.",
+            "Original source IDs: F_MLTA17|F_MLTA24|F_MLTCO|F_MLTANOT"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "S96d4d726092f",
+            "S9ebdca3e2520",
+            "Se7afdd7f920e"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2025",
+          "paragraphs": [
+            "Recorded value: Full audit waived if >=2 of3 do not exceed over TWO consecutive accounting periods, but independent review remains; ALL3 removes both audit and review. Parent must also meet small-group conditions.; unit: legal_joint_rule. Evidence status: derived_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Full-audit definition aligned with Latvia: review is not full audit. Special qualification-targeted startups and shipping excluded.",
+            "Original source IDs: F_MLTA25|F_MLTCO"
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "Sfa44e6e640b2"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: Size-based abbreviated financial statements or reduced statement set.",
+            "Coding interpretation: Historical small private exempt company: abridged statements and separate directors-report filing exemption under183/185.",
+            "Original source IDs: F_MLTAB08"
+          ],
+          "sources": [
+            "S198508023b50"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: Size-based abbreviated financial statements or reduced statement set.",
+            "Coding interpretation: GAPSME reduced statement set and separate directors-report exemption. Old legal term abridged accounts abolished, but raw flag denotes substantively reduced statements.",
+            "Original source IDs: F_MLTAB16|F_MLTAR16"
+          ],
+          "sources": [
+            "S792c677c3466",
+            "S95611403f7bb"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: Size-based less frequent tax return filing; not merely instalment/payment relief.",
+            "Coding interpretation: Annual VAT period for small article10 registered taxable persons, not merely exempt article11 firms.",
+            "Original source IDs: F_MLTF|F_MLTFAQ"
+          ],
+          "sources": [
+            "S3d9b783319a7",
+            "Scf5cfdf704d9"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_inference_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: General small-corporation cash-based VAT liability or cash-income profit-tax recognition; not necessarily cash statutory accounts. Excludes sector-only schemes and duplicate micro-regime receipt records.",
+            "Coding interpretation: Scoped inference: ordinary corporate accrual base; VAT cash permission is sector/profession-specific, not general small-company eligibility.",
+            "Original source IDs: F_MLTFAQ|F_MLTC"
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S3d9b783319a7"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010-2016",
+          "paragraphs": [
+            "Rule: none. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: No full exemption: income-tax statutory audit remains mandatory despite company-law size exemption.  Non-size and filing conditions assumed satisfied; stable profile across statutory look-back periods. Not an actual population eligibility share."
+          ],
+          "sources": [
+            "Se7afdd7f920e",
+            "S9ebdca3e2520"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2017-2024",
+          "paragraphs": [
+            "Rule: two_of_three_with_single_limb_override. Override turnover/assets/headcount/currency: 80000 / [not applicable] / [not applicable] / EUR",
+            "Mapping interpretation: Qualified startup first2 accounting periods: tax turnover<=80000 AND company-law >=2 of(turnover<=93000,assets<=46600,headcount<=2). Since80000<93000, equivalent turnover<=80000 AND (assets<=46600 OR headcount<=2). Restricted availability only: educational qualifications/shareholder/timing conditions assumed eligible as requested. Not a general ongoing exemption.2019 standalone startup company-law regulations NOT in force. Main thresholds are company-law two-of-three; separate80000 tax ceiling exported as actual single-limb override. RESTRICTED STARTUP / COMPOUND LAW: company-law two-of-three93000/46600/2 AND income-tax turnover80000; qualified founders and first2 periods assumed eligible. Partial override uses actual tax ceiling only, assets/headcount overrides legally absent. Not a general ongoing exemption. Non-size and filing conditions assumed satisfied; stable profile across statutory look-back periods. Not an actual population eligibility share."
+          ],
+          "sources": [
+            "S96d4d726092f",
+            "S3d4d0aaf9a14",
+            "Se7afdd7f920e",
+            "S9ebdca3e2520"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2025",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Full audit waived if >=2 of3 do not exceed over TWO consecutive accounting periods, but independent review remains; ALL3 removes both audit and review. Parent must also meet small-group conditions. Full-audit definition aligned with Latvia: review is not full audit. Special qualification-targeted startups and shipping excluded. Non-size and filing conditions assumed satisfied; stable profile across statutory look-back periods. Not an actual population eligibility share."
+          ],
+          "sources": [
+            "S3d4d0aaf9a14",
+            "Sfa44e6e640b2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010",
+              "Unresolved broader point score; legal menu/ceiling evidence does not establish a complete comparable value.",
+              "NA"
+            ],
+            [
+              "2011-2025",
+              "max(corporate targeting 0, additional targeting 0) = 0.0000; additional ceiling EUR unresolved / inapplicable, rule absent.",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010",
+              "Unresolved broader point score; legal menu/ceiling evidence does not establish a complete comparable value.",
+              "NA"
+            ],
+            [
+              "2011-2025",
+              "max(corporate availability 0, additional-regime availability 0) = 0.0000",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2017",
+              "max(corporate targeting 0.98619329, additional targeting 0.98619329) = 0.9862; additional ceiling EUR 14000, rule capped.",
+              "0.9862"
+            ],
+            [
+              "2018-2020",
+              "max(corporate targeting 0.98039216, additional targeting 0.98039216) = 0.9804; additional ceiling EUR 20000, rule capped.",
+              "0.9804"
+            ],
+            [
+              "2021-2024",
+              "max(corporate targeting 0.97087379, additional targeting 0.97087379) = 0.9709; additional ceiling EUR 30000, rule capped.",
+              "0.9709"
+            ],
+            [
+              "2025",
+              "max(corporate targeting 0.96618357, additional targeting 0.96618357) = 0.9662; additional ceiling EUR 35000, rule capped.",
+              "0.9662"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010",
+          "paragraphs": [
+            "Regime IDs: MLT_MICRO_HISTORY_GAP",
+            "Review / evidence: partial / historical_official_anchors_explicit_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: unresolved",
+            "Coding interpretation: Selected: MLT_MICRO_HISTORY_GAP. 2010 remains unknown, not zero: earliest retrieved basis-year inventory is2011. No independent2010 guide or complete amendment/scope closure. OECD2015 does not cover Malta; later actual-profit sources not silently backcast. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S436323bf037c"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2011",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2011 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2012",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2012 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "S6e886f6011ff",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2013",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2013 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "Saff8ebdb1568",
+            "Scf397c56895d",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2014",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2014 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "Saff8ebdb1568",
+            "Sb00ced32cc36",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2015",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2015 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2016",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2016 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S4c3aa6858804",
+            "S550a74f0df3a",
+            "S5e8b556ad37f",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2017",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2017 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S3a3e790afce4",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2018",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2018 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S4a7fead186eb",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2019",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2019 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "S9d8c11bdd120",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2020",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2020 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sed438c83dc12",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2021-2022",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / historical_official_anchors_explicit_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. 2021-22 continuity between2020 and2023 guides, corroborated by2022 net-profit part-time reform.2021 PDF oversized/403 and2022 links404/403, not direct annual observations. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S3c635fd9cc10",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "S9aac6b61c6eb",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sed438c83dc12",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2023",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2023 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S3c635fd9cc10",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2024",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2024 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S185efecc55f5",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: MLT_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / dated_basis_year_official_scope_inventory",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: MLT_SCOPED_MICRO_ABSENCE. Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2025 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill. Basis:  Conditions: ",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S06c82e876e6b",
+            "S21f2aafedbdb",
+            "S33aae37f51f4",
+            "S4c3aa6858804",
+            "S5e8b556ad37f",
+            "Saff8ebdb1568",
+            "Sde30de4171ce",
+            "Sedfeae0f1a13"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+            "Availability / ceiling / currency / ceiling type: [blank] / [blank] / [blank] / unresolved",
+            "Status: partial / historical_official_anchors_explicit_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2011-2020, 2023-2025",
+          "paragraphs": [
+            "Eligible forms: Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+            "Availability / ceiling / currency / ceiling type: 0 / [blank] / [blank] / absent",
+            "Status: reviewed / dated_basis_year_official_scope_inventory"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2021-2022",
+          "paragraphs": [
+            "Eligible forms: Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+            "Availability / ceiling / currency / ceiling type: 0 / [blank] / [blank] / absent",
+            "Status: reviewed / historical_official_anchors_explicit_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010-2016",
+          "paragraphs": [
+            "Regime IDs: MLT_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_inferred_continuity_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 14000; selector: equal_scores",
+            "Coding interpretation: Selected: MLT_VAT_GENERAL. Minimum ordinary categoryC; legal2009/2010 case anchor through2017 table.7000 registration-paperwork waiver is NOT lower VAT exemption entry ceiling. Minimum ordinary categoryC; legal2009/2010 case anchor through2017 table.7000 registration-paperwork waiver is NOT lower VAT exemption entry ceiling. Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Corporate-menu conditions: Minimum ordinary categoryC; legal2009/2010 case anchor through2017 table.7000 registration-paperwork waiver is NOT lower VAT exemption entry ceiling."
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S58b451af46dd",
+            "S67874b6797cf",
+            "S8acd9cc908cb",
+            "Se32e91e67110"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2017",
+          "paragraphs": [
+            "Regime IDs: MLT_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_observed_official_snapshot_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 14000; selector: equal_scores",
+            "Coding interpretation: Selected: MLT_VAT_GENERAL. Minimum ordinary category C entry ceiling, not category-neutral. Minimum ordinary category C entry ceiling, not category-neutral. Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Corporate-menu conditions: Minimum ordinary category C entry ceiling, not category-neutral."
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S67874b6797cf",
+            "S8acd9cc908cb",
+            "Se32e91e67110"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2018",
+          "paragraphs": [
+            "Regime IDs: MLT_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_observed_primary_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 20000; selector: equal_scores",
+            "Coding interpretation: Selected: MLT_VAT_GENERAL. Direct national amendment, not inferred from score; minimum category in the three-category table.; See source for additional statutory conditions.; category C: other economic activities; entry threshold; relevant 12 months; Inherited dated field; LN163/2018 regulation 1(3), effective 1 July 2018; year-end clipping Direct national amendment, not inferred from score; minimum category in the three-category table.; See source for additional statutory conditions.; category C: other economic activities; entry threshold; relevant 12 months; Inherited dated field; LN163/2018 regulation 1(3), effective 1 July 2018; year-end clipping Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Corporate-menu conditions: Direct national amendment, not inferred from score; minimum category in the three-category table.; See source for additional statutory conditions.; category C: other economic activities; entry threshold; relevant 12 months; Inherited dated field; LN163/2018 regulation 1(3), effective 1 July 2018; year-end clipping"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S67874b6797cf",
+            "S973834eeff07",
+            "Se32e91e67110"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2019-2020",
+          "paragraphs": [
+            "Regime IDs: MLT_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_inferred_continuity_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 20000; selector: equal_scores",
+            "Coding interpretation: Selected: MLT_VAT_GENERAL. 2018 year-end minimum-category benchmark candidate; not a universal threshold.; See source for additional statutory conditions.; other/high_value_added_services; entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually 2018 year-end minimum-category benchmark candidate; not a universal threshold.; See source for additional statutory conditions.; other/high_value_added_services; entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Corporate-menu conditions: 2018 year-end minimum-category benchmark candidate; not a universal threshold.; See source for additional statutory conditions.; other/high_value_added_services; entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually"
+          ],
+          "sources": [
+            "S35d5140a1c8d",
+            "S67874b6797cf",
+            "S973834eeff07",
+            "Se32e91e67110"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2021-2024",
+          "paragraphs": [
+            "Regime IDs: MLT_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_inferred_continuity_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 30000; selector: equal_scores",
+            "Coding interpretation: Selected: MLT_VAT_GENERAL. See source for additional statutory conditions.; all services entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually See source for additional statutory conditions.; all services entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Corporate-menu conditions: See source for additional statutory conditions.; all services entry threshold; relevant 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually"
+          ],
+          "sources": [
+            "S2499fe950ea3",
+            "S67874b6797cf",
+            "Se32e91e67110"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: MLT_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_observed_primary_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 35000; selector: equal_scores",
+            "Coding interpretation: Selected: MLT_VAT_GENERAL. Prior AND current domestic annual turnover <=35000; proportionate related-person turnover for non-natural persons.; domestic calendar-year turnover, not previous rolling-12-month activity categories; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31 Prior AND current domestic annual turnover <=35000; proportionate related-person turnover for non-natural persons.; domestic calendar-year turnover, not previous rolling-12-month activity categories; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31 Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Corporate-menu conditions: Prior AND current domestic annual turnover <=35000; proportionate related-person turnover for non-natural persons.; domestic calendar-year turnover, not previous rolling-12-month activity categories; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31"
+          ],
+          "sources": [
+            "S67874b6797cf",
+            "Se32e91e67110"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010-2016",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+            "Availability / ceiling / currency / ceiling type: 1 / 14000 / EUR / capped",
+            "Status: reviewed / inherited_inferred_continuity_plus_explicit_natural_person_scope"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2017",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+            "Availability / ceiling / currency / ceiling type: 1 / 14000 / EUR / capped",
+            "Status: reviewed / inherited_observed_official_snapshot_plus_explicit_natural_person_scope"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2018",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+            "Availability / ceiling / currency / ceiling type: 1 / 20000 / EUR / capped",
+            "Status: reviewed / inherited_observed_primary_plus_explicit_natural_person_scope"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2019-2020",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+            "Availability / ceiling / currency / ceiling type: 1 / 20000 / EUR / capped",
+            "Status: reviewed / inherited_inferred_continuity_plus_explicit_natural_person_scope"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2021-2024",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+            "Availability / ceiling / currency / ceiling type: 1 / 30000 / EUR / capped",
+            "Status: reviewed / inherited_inferred_continuity_plus_explicit_natural_person_scope"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2025",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+            "Availability / ceiling / currency / ceiling type: 1 / 35000 / EUR / capped",
+            "Status: reviewed / inherited_observed_primary_plus_explicit_natural_person_scope"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2015",
+          "paragraphs": [
+            "Value: 1; status: inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "Historical small private exempt company: abridged statements and separate directors-report filing exemption under183/185."
+          ],
+          "sources": [
+            "S198508023b50"
+          ]
+        },
+        {
+          "title": "Unscored other administrative relief | 2016-2025",
+          "paragraphs": [
+            "Value: 1; status: inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "GAPSME reduced statement set and separate directors-report exemption. Old legal term abridged accounts abolished, but raw flag denotes substantively reduced statements."
+          ],
+          "sources": [
+            "S792c677c3466",
+            "S95611403f7bb"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "MLT_CREDITS_NET_RATES_DEDUCTIONS",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "excluded",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+              "MicroInvest tax credit; creative-practitioner rate on NET income; actual-cost vehicle/emolument/IP deductions. None replaces ordinary actual-cost business profit; screening window not constant rate history."
+            ],
+            [
+              "MLT_MICRO_HISTORY_GAP",
+              "micro",
+              "2010-01-01 to 2010-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+              "2010 remains unknown, not zero: earliest retrieved basis-year inventory is2011. No independent2010 guide or complete amendment/scope closure. OECD2015 does not cover Malta; later actual-profit sources not silently backcast."
+            ],
+            [
+              "MLT_PART_TIME_NET_PROFIT",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "excluded",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+              "Part-time reduced rate on net profit excluded; profit tranche cannot become turnover ceiling. Does not prove national absence."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2011-01-01 to 2011-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2011 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2012-01-01 to 2012-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2012 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2013-01-01 to 2013-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2013 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2014-01-01 to 2014-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2014 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2015-01-01 to 2015-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2015 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2016-01-01 to 2016-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2016 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2017-01-01 to 2017-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2017 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2018-01-01 to 2018-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2018 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2019-01-01 to 2019-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2019 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2020-01-01 to 2020-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2020 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2021-01-01 to 2021-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. 2021-22 continuity between2020 and2023 guides, corroborated by2022 net-profit part-time reform.2021 PDF oversized/403 and2022 links404/403, not direct annual observations."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2022-01-01 to 2022-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. 2021-22 continuity between2020 and2023 guides, corroborated by2022 net-profit part-time reform.2021 PDF oversized/403 and2022 links404/403, not direct annual observations."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2023-01-01 to 2023-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2023 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2024-01-01 to 2024-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2024 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2025-01-01 to 2025-12-31",
+              "retained",
+              "Ordinary resident sole traders/professionals and income-attribution natural-person partnerships",
+              "Bounded absence from historical business-return inventory plus statutory deductions and explicit alternative-method review. Actual net-profit accounts; part-time/creative rates do not replace costs; MicroInvest is a credit; student-hosting and rental percentage methods sector-only. Basis2025 business section directly reviewed; guidance may be published in following assessment year, not a later-enacted regime backfill."
+            ],
+            [
+              "MLT_STUDENT_HOSTING_RENTAL",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "excluded",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+              "Student-hosting percentage expenses and rental20% deduction are real methods but sector-only, not a cross-sector business/professional regime. Current RA6 numerical parameters not backcast."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2010-01-01 to 2010-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2011-01-01 to 2011-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2012-01-01 to 2012-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2013-01-01 to 2013-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2014-01-01 to 2014-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2015-01-01 to 2015-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2016-01-01 to 2016-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2017-01-01 to 2017-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2018-01-01 to 2018-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2019-01-01 to 2019-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2020-01-01 to 2020-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2021-01-01 to 2021-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2022-01-01 to 2022-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2023-01-01 to 2023-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2024-01-01 to 2024-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ],
+            [
+              "MLT_VAT_GENERAL",
+              "vat",
+              "2025-01-01 to 2025-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S06c82e876e6b",
+    "S185efecc55f5",
+    "S198508023b50",
+    "S1a1fd5413cae",
+    "S1d9a0f93d621",
+    "S21f2aafedbdb",
+    "S2499fe950ea3",
+    "S33aae37f51f4",
+    "S35d5140a1c8d",
+    "S3a3e790afce4",
+    "S3c635fd9cc10",
+    "S3d4d0aaf9a14",
+    "S3d9b783319a7",
+    "S436323bf037c",
+    "S4a7fead186eb",
+    "S4c3aa6858804",
+    "S550a74f0df3a",
+    "S58b451af46dd",
+    "S5e8b556ad37f",
+    "S67874b6797cf",
+    "S6e886f6011ff",
+    "S792c677c3466",
+    "S8acd9cc908cb",
+    "S95611403f7bb",
+    "S96d4d726092f",
+    "S973834eeff07",
+    "S9aac6b61c6eb",
+    "S9d8c11bdd120",
+    "S9ebdca3e2520",
+    "Saff8ebdb1568",
+    "Sb00ced32cc36",
+    "Sc88bd28b69c8",
+    "Scf397c56895d",
+    "Scf5cfdf704d9",
+    "Sd550b95d9570",
+    "Sde30de4171ce",
+    "Se32e91e67110",
+    "Se7280a1ae852",
+    "Se7afdd7f920e",
+    "Sed438c83dc12",
+    "Sedfeae0f1a13",
+    "Sfa44e6e640b2"
+  ]
+}

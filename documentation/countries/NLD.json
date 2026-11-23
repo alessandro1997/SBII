@@ -1,0 +1,1308 @@
+{
+  "iso3": "NLD",
+  "country": "Netherlands",
+  "title": "Netherlands: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Netherlands (NLD). Corporate-compatible: 16 complete annual scores. Broader scope: 16 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.2750",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.2750",
+              "0.0917",
+              "0.0917"
+            ],
+            [
+              2011,
+              "0.2500",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.2750",
+              "0.2542",
+              "0.2542"
+            ],
+            [
+              2012,
+              "0.2500",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.2750",
+              "0.2542",
+              "0.2542"
+            ],
+            [
+              2013,
+              "0.2500",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "1.0000",
+              "0.2750",
+              "0.2542",
+              "0.2542"
+            ],
+            [
+              2014,
+              "0.2500",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.2750",
+              "0.0875",
+              "0.0875"
+            ],
+            [
+              2015,
+              "0.2500",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.3117",
+              "0.0936",
+              "0.0936"
+            ],
+            [
+              2016,
+              "0.2500",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.3117",
+              "0.0936",
+              "0.0936"
+            ],
+            [
+              2017,
+              "0.2500",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.3117",
+              "0.0936",
+              "0.0936"
+            ],
+            [
+              2018,
+              "0.2500",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.3117",
+              "0.0936",
+              "0.0936"
+            ],
+            [
+              2019,
+              "0.3000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.3117",
+              "0.1020",
+              "0.1020"
+            ],
+            [
+              2020,
+              "0.4250",
+              "0.0000",
+              "0.0000",
+              "0.9804",
+              "0.0000",
+              "0.3117",
+              "0.2862",
+              "0.2862"
+            ],
+            [
+              2021,
+              "0.5000",
+              "0.0000",
+              "0.0000",
+              "0.9804",
+              "0.0000",
+              "0.3117",
+              "0.2987",
+              "0.2987"
+            ],
+            [
+              2022,
+              "0.5400",
+              "0.0000",
+              "0.0000",
+              "0.9804",
+              "1.0000",
+              "0.3117",
+              "0.4720",
+              "0.4720"
+            ],
+            [
+              2023,
+              "0.3400",
+              "0.0000",
+              "0.0000",
+              "0.9804",
+              "1.0000",
+              "0.3117",
+              "0.4387",
+              "0.4387"
+            ],
+            [
+              2024,
+              "0.3400",
+              "0.0000",
+              "0.0000",
+              "0.9804",
+              "1.0000",
+              "0.3026",
+              "0.4372",
+              "0.4372"
+            ],
+            [
+              2025,
+              "0.3400",
+              "0.0000",
+              "0.0000",
+              "0.9804",
+              "1.0000",
+              "0.3026",
+              "0.4372",
+              "0.4372"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Reconciled employer-charge coding",
+      "paragraphs": [
+        "Netherlands 2011-2013 is coded one for positive size-plus-new-employer WGA contribution relief. The saved annual schedules show small/large starter rates 0.56/0.62, 0.48/0.55 and 0.47/0.54 percent. The 2010 equal-rate boundary and 2014 operational replacement prevent automatic continuation. Later Aof positives concern a different rule.",
+        "Earlier supporting review files may describe the superseded zero. They are retained as audit history; current annual parameter values and the dated reconciliation sources govern this dossier."
+      ],
+      "tables": [],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010",
+              "clip(5.5 / 20, 0, 1) = 0.2750",
+              "0.2750",
+              "0.0458"
+            ],
+            [
+              "2011-2018",
+              "clip(5 / 20, 0, 1) = 0.2500",
+              "0.2500",
+              "0.0417"
+            ],
+            [
+              "2019",
+              "clip(6 / 20, 0, 1) = 0.3000",
+              "0.3000",
+              "0.0500"
+            ],
+            [
+              "2020",
+              "clip(8.5 / 20, 0, 1) = 0.4250",
+              "0.4250",
+              "0.0708"
+            ],
+            [
+              "2021",
+              "clip(10 / 20, 0, 1) = 0.5000",
+              "0.5000",
+              "0.0833"
+            ],
+            [
+              "2022",
+              "clip(10.8 / 20, 0, 1) = 0.5400",
+              "0.5400",
+              "0.0900"
+            ],
+            [
+              "2023-2025",
+              "clip(6.8 / 20, 0, 1) = 0.3400",
+              "0.3400",
+              "0.0567"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010",
+          "paragraphs": [
+            "Recorded value: 5.5; unit: percentage_points. Evidence status: derived_primary_annual_schedule.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Legacy input: 25.5% upper minus 20% first EUR200000 taxable-profit bracket. GENERAL PROFIT BRACKETS; NO FIRM-SIZE ELIGIBILITY. Not an effective rate or tax saving at fixed profit.",
+            "Original source IDs: FP_NL_CIT_HISTORY|FP_NL_CIT_CURRENT"
+          ],
+          "sources": [
+            "S2ab888a12b23",
+            "Sd1245c3694bb"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2011-2018",
+          "paragraphs": [
+            "Recorded value: 5; unit: percentage_points. Evidence status: derived_primary_annual_schedule.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Legacy input: 25% upper minus 20% first EUR200000 taxable-profit bracket. GENERAL PROFIT BRACKETS; NO FIRM-SIZE ELIGIBILITY. Not an effective rate or tax saving at fixed profit.",
+            "Original source IDs: FP_NL_CIT_HISTORY|FP_NL_CIT_CURRENT"
+          ],
+          "sources": [
+            "S2ab888a12b23",
+            "Sd1245c3694bb"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2019",
+          "paragraphs": [
+            "Recorded value: 6; unit: percentage_points. Evidence status: derived_primary_annual_schedule.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Legacy input: 25% upper minus 19% first EUR200000 taxable-profit bracket. GENERAL PROFIT BRACKETS; NO FIRM-SIZE ELIGIBILITY. Not an effective rate or tax saving at fixed profit.",
+            "Original source IDs: FP_NL_CIT_HISTORY|FP_NL_CIT_CURRENT"
+          ],
+          "sources": [
+            "S2ab888a12b23",
+            "Sd1245c3694bb"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2020",
+          "paragraphs": [
+            "Recorded value: 8.5; unit: percentage_points. Evidence status: derived_primary_annual_schedule.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Legacy input: 25% upper minus 16.5% first EUR200000 taxable-profit bracket. GENERAL PROFIT BRACKETS; NO FIRM-SIZE ELIGIBILITY. Not an effective rate or tax saving at fixed profit.",
+            "Original source IDs: FP_NL_CIT_HISTORY|FP_NL_CIT_CURRENT"
+          ],
+          "sources": [
+            "S2ab888a12b23",
+            "Sd1245c3694bb"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2021",
+          "paragraphs": [
+            "Recorded value: 10; unit: percentage_points. Evidence status: derived_primary_annual_schedule.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Legacy input: 25% upper minus 15% first EUR245000 taxable-profit bracket. GENERAL PROFIT BRACKETS; NO FIRM-SIZE ELIGIBILITY. Not an effective rate or tax saving at fixed profit.",
+            "Original source IDs: FP_NL_CIT_HISTORY|FP_NL_CIT_CURRENT"
+          ],
+          "sources": [
+            "S2ab888a12b23",
+            "Sd1245c3694bb"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2022",
+          "paragraphs": [
+            "Recorded value: 10.8; unit: percentage_points. Evidence status: derived_primary_annual_schedule.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Legacy input: 25.8% upper minus 15% first EUR395000 taxable-profit bracket. GENERAL PROFIT BRACKETS; NO FIRM-SIZE ELIGIBILITY. Not an effective rate or tax saving at fixed profit.",
+            "Original source IDs: FP_NL_CIT_HISTORY|FP_NL_CIT_CURRENT"
+          ],
+          "sources": [
+            "S2ab888a12b23",
+            "Sd1245c3694bb"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2023-2025",
+          "paragraphs": [
+            "Recorded value: 6.8; unit: percentage_points. Evidence status: derived_primary_annual_schedule.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Legacy input: 25.8% upper minus 19% first EUR200000 taxable-profit bracket. GENERAL PROFIT BRACKETS; NO FIRM-SIZE ELIGIBILITY. Not an effective rate or tax saving at fixed profit.",
+            "Original source IDs: FP_NL_CIT_HISTORY|FP_NL_CIT_CURRENT"
+          ],
+          "sources": [
+            "S2ab888a12b23",
+            "Sd1245c3694bb"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: scoped_tax_base_inference_with_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Corporate base is commercial profit/loss and balance sheet adjusted under tax law; ordinary options are deductions/reserves/valuation, not general turnover replacement. Shipping tonnage and sector/innovation regimes excluded. Historical ordinary-base continuity inferred.",
+            "Original source IDs: FP_NL_BASE|FP_NL_CIT_HISTORY"
+          ],
+          "sources": [
+            "S2ab888a12b23",
+            "Sd10638b34c47"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: nominal_local_currency. Evidence status: not_applicable_in_scope.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: No in-scope national ordinary corporate-profit replacement entry ceiling. Corporate base is commercial profit/loss and balance sheet adjusted under tax law; ordinary options are deductions/reserves/valuation, not general turnover replacement. Shipping tonnage and sector/innovation regimes excluded. Historical ordinary-base continuity inferred.",
+            "Original source IDs: FP_NL_BASE|FP_NL_CIT_HISTORY"
+          ],
+          "sources": [
+            "S2ab888a12b23",
+            "Sd10638b34c47"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO_4217. Evidence status: not_applicable_in_scope.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: No in-scope national ordinary corporate-profit replacement entry ceiling. Corporate base is commercial profit/loss and balance sheet adjusted under tax law; ordinary options are deductions/reserves/valuation, not general turnover replacement. Shipping tonnage and sector/innovation regimes excluded. Historical ordinary-base continuity inferred.",
+            "Original source IDs: FP_NL_BASE|FP_NL_CIT_HISTORY"
+          ],
+          "sources": [
+            "S2ab888a12b23",
+            "Sd10638b34c47"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 0",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2019",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ],
+            [
+              "2020-2025",
+              "20000 EUR / 1 = EUR 20000; 1 / (1 + 20000 / 1000000) = 0.9804",
+              "0.9804",
+              "0.1634"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010-2019",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: observed_primary.",
+            "Legal scope: ordinary_corporations_excluded; ",
+            "Coding interpretation: Old KOR limited to natural persons and qualifying natural-person partnerships; scheme exists, corporate eligibility zero. Zero is corporate eligibility for this named regime, not country-wide absence of small-business relief. Inherited basis: eligible_for_corporate_population. Legal-form certainty: confirmed. ",
+            "Original source IDs: NL_KOR_HISTORY|NL_KOR_CHANGE"
+          ],
+          "sources": [
+            "S2dc6ace9be06",
+            "S740c3482792a"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2020",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Coding interpretation: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: NL_KOR_2020|NL_KOR_CHANGE"
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "S740c3482792a"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2021-2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inferred_continuity.",
+            "Legal scope: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Coding interpretation: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: NL_KOR_2020|NL_KOR_2025"
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "Sae1b5f8a30cb"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Coding interpretation: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: NL_KOR_2025|NL_KOR_2020"
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "Sae1b5f8a30cb"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010-2019",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: nominal_local_currency. Evidence status: not_applicable_in_scope.",
+            "Legal scope: ordinary_corporations_excluded; ",
+            "Coding interpretation: No in-scope corporate exemption ceiling; absent/ineligible is NOT a numeric zero threshold.",
+            "Original source IDs: NL_KOR_HISTORY|NL_KOR_CHANGE"
+          ],
+          "sources": [
+            "S2dc6ace9be06",
+            "S740c3482792a"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2020",
+          "paragraphs": [
+            "Recorded value: 20000; unit: nominal_local_currency. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Coding interpretation: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: NL_KOR_2020|NL_KOR_CHANGE"
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "S740c3482792a"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2021-2024",
+          "paragraphs": [
+            "Recorded value: 20000; unit: nominal_local_currency. Evidence status: inferred_continuity.",
+            "Legal scope: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Coding interpretation: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: NL_KOR_2020|NL_KOR_2025"
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "Sae1b5f8a30cb"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2025",
+          "paragraphs": [
+            "Recorded value: 20000; unit: nominal_local_currency. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Coding interpretation: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: NL_KOR_2025|NL_KOR_2020"
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "Sae1b5f8a30cb"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010-2019",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO_4217. Evidence status: not_applicable_in_scope.",
+            "Legal scope: ordinary_corporations_excluded; ",
+            "Coding interpretation: No in-scope corporate exemption ceiling; absent/ineligible is NOT a numeric zero threshold.",
+            "Original source IDs: NL_KOR_HISTORY|NL_KOR_CHANGE"
+          ],
+          "sources": [
+            "S2dc6ace9be06",
+            "S740c3482792a"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2020",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Coding interpretation: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: NL_KOR_2020|NL_KOR_CHANGE"
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "S740c3482792a"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2021-2024",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inferred_continuity.",
+            "Legal scope: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Coding interpretation: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: NL_KOR_2020|NL_KOR_2025"
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "Sae1b5f8a30cb"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: observed_primary.",
+            "Legal scope: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Coding interpretation: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit.",
+            "Original source IDs: NL_KOR_2025|NL_KOR_2020"
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "Sae1b5f8a30cb"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010, 2014-2021",
+              "Qualifying employer-charge provision available = 0; no amount weighting.",
+              "0.0000",
+              "0.0000"
+            ],
+            [
+              "2011-2013, 2022-2025",
+              "Qualifying employer-charge provision available = 1; no amount weighting.",
+              "1.0000",
+              "0.1667"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010, 2014-2021",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: scoped_ordinary_plus_quota_zero_with_inferred_continuity.",
+            "Legal scope: Ordinary national employer social-contribution schedules for resident nonfinancial corporations. Scoped absence inference, not absence of employment grants, insurance reimbursement, research support, sector/cantonal preferences or worker-only incentives. Disability/quota compensatory levies reviewed separately; fines excluded.",
+            "Coding interpretation: Uniform ordinary Aof before2022; AWf contract-type and Whk sector/experience-risk pricing do not establish a general small-firm discount. Worker-targeted premium credits and R&D withholding relief excluded.2010-21 continuity inference,not annual scheme inventory. Broad labour-levy harmonization: Private-sector disability quota levy not operative through2025. Public-sector activated2018 but implementation suspended, outside corporate scope.2025 reform is not automatic2025 private levy. Existing Aof1 from2022 unaffected; historical continuation inference.",
+            "Original source IDs: FP_OECD_PAYROLL_2011|FP_NL_PAYROLL_TRANSITION|FP_NL_QUOTA_HISTORY|FP_NL_QUOTA_2025|FP_NL_QUOTA_UWV"
+          ],
+          "sources": [
+            "S01e9e9e41dc1",
+            "S0527babf585a",
+            "S2b0de59a587d",
+            "S893e677ce7c3",
+            "Scaa8b96707d1"
+          ]
+        },
+        {
+          "title": "Employer-charge provision available | 2011-2013",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: observed_historical.",
+            "Legal scope: Ordinary incorporated new employers in public WGA insurance, with small-employer payroll classification; first employer year and two subsequent calendar years, excluding transfers of undertakings.",
+            "Coding interpretation: Parent accepts the same joint age/size availability interpretation as historical 2007-2009. Direct annual small/large starter rates are 0.56/0.62, 0.48/0.55 and 0.47/0.54 percent. Rates are observed; construct classification is probable. Not a universal discount for established small employers. No carryover into 2010 or 2014; annual rate differences are not clean adoption/repeal shocks. Certainty: probable. See reconciliation_nld_pass4.json",
+            "Original source IDs: NLD_WGA_STARTER_PASS4"
+          ],
+          "sources": [
+            "S2ee1e37a8d8f",
+            "S473c3c7b0b1a",
+            "S931d7c819b2d",
+            "S98760ceb5db2"
+          ]
+        },
+        {
+          "title": "Employer-charge provision available | 2022-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated. Disability/quota compensatory levies reviewed separately; fines excluded.",
+            "Coding interpretation: Small-employer lower Aof premium since2022; payroll<=25 times national average insurable wage, t-2 determination. Specific positive, not inventory of every scheme. Broad labour-levy harmonization: Private-sector disability quota levy not operative through2025. Public-sector activated2018 but implementation suspended, outside corporate scope.2025 reform is not automatic2025 private levy. Existing Aof1 from2022 unaffected; historical continuation inference.",
+            "Original source IDs: FP_NL_AOF|FP_NL_QUOTA_HISTORY|FP_NL_QUOTA_2025|FP_NL_QUOTA_UWV"
+          ],
+          "sources": [
+            "S01e9e9e41dc1",
+            "S3ee43683509e",
+            "S893e677ce7c3",
+            "Scaa8b96707d1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2014",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 8800000 / 4400000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.1020. (0.60*0.10204082 + 0.20*1 + 0.10*0 + 0.05*0) / 0.95 = 0.2750",
+              "0.2750",
+              "0.0458"
+            ],
+            [
+              "2015-2023",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 12000000 / 6000000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.0769. (0.60*0.076923077 + 0.20*1 + 0.10*0 + 0.05*1) / 0.95 = 0.3117",
+              "0.3117",
+              "0.0520"
+            ],
+            [
+              "2024-2025",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 15000000 / 7500000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.0625. (0.60*0.0625 + 0.20*1 + 0.10*0 + 0.05*1) / 0.95 = 0.3026",
+              "0.3026",
+              "0.0504"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Headcount50 is EXCLUSIVE (<50), money ceilings inclusive. 2015 optional higher limits already enacted; mandatory2016. 2023 uses then-in-force6m/12m; 2024 retrospective2023 option recorded but not backdated into year-end snapshot.",
+            "Original source IDs: FP_NL_AUDIT_OLD|FP_NL_ACCOUNTS_2015|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "S9027a1edb185",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010-2014",
+          "paragraphs": [
+            "Recorded value: 8800000; unit: nominal_local_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Headcount50 is EXCLUSIVE (<50), money ceilings inclusive. 2015 optional higher limits already enacted; mandatory2016. 2023 uses then-in-force6m/12m; 2024 retrospective2023 option recorded but not backdated into year-end snapshot.",
+            "Original source IDs: FP_NL_AUDIT_OLD|FP_NL_ACCOUNTS_2015|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "S9027a1edb185",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2015-2023",
+          "paragraphs": [
+            "Recorded value: 12000000; unit: nominal_local_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Headcount50 is EXCLUSIVE (<50), money ceilings inclusive. 2015 optional higher limits already enacted; mandatory2016. 2023 uses then-in-force6m/12m; 2024 retrospective2023 option recorded but not backdated into year-end snapshot.",
+            "Original source IDs: FP_NL_AUDIT_OLD|FP_NL_ACCOUNTS_2015|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "S9027a1edb185",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 15000000; unit: nominal_local_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Headcount50 is EXCLUSIVE (<50), money ceilings inclusive. 2015 optional higher limits already enacted; mandatory2016. 2023 uses then-in-force6m/12m; 2024 retrospective2023 option recorded but not backdated into year-end snapshot.",
+            "Original source IDs: FP_NL_AUDIT_OLD|FP_NL_ACCOUNTS_2015|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "S9027a1edb185",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010-2014",
+          "paragraphs": [
+            "Recorded value: 4400000; unit: nominal_local_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Headcount50 is EXCLUSIVE (<50), money ceilings inclusive. 2015 optional higher limits already enacted; mandatory2016. 2023 uses then-in-force6m/12m; 2024 retrospective2023 option recorded but not backdated into year-end snapshot.",
+            "Original source IDs: FP_NL_AUDIT_OLD|FP_NL_ACCOUNTS_2015|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "S9027a1edb185",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2015-2023",
+          "paragraphs": [
+            "Recorded value: 6000000; unit: nominal_local_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Headcount50 is EXCLUSIVE (<50), money ceilings inclusive. 2015 optional higher limits already enacted; mandatory2016. 2023 uses then-in-force6m/12m; 2024 retrospective2023 option recorded but not backdated into year-end snapshot.",
+            "Original source IDs: FP_NL_AUDIT_OLD|FP_NL_ACCOUNTS_2015|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "S9027a1edb185",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 7500000; unit: nominal_local_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Headcount50 is EXCLUSIVE (<50), money ceilings inclusive. 2015 optional higher limits already enacted; mandatory2016. 2023 uses then-in-force6m/12m; 2024 retrospective2023 option recorded but not backdated into year-end snapshot.",
+            "Original source IDs: FP_NL_AUDIT_OLD|FP_NL_ACCOUNTS_2015|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "S9027a1edb185",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 50; unit: annual_average_employees. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Headcount50 is EXCLUSIVE (<50), money ceilings inclusive. 2015 optional higher limits already enacted; mandatory2016. 2023 uses then-in-force6m/12m; 2024 retrospective2023 option recorded but not backdated into year-end snapshot.",
+            "Original source IDs: FP_NL_AUDIT_OLD|FP_NL_ACCOUNTS_2015|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "S9027a1edb185",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Headcount50 is EXCLUSIVE (<50), money ceilings inclusive. 2015 optional higher limits already enacted; mandatory2016. 2023 uses then-in-force6m/12m; 2024 retrospective2023 option recorded but not backdated into year-end snapshot.",
+            "Original source IDs: FP_NL_AUDIT_OLD|FP_NL_ACCOUNTS_2015|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "S9027a1edb185",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010-2025",
+          "paragraphs": [
+            "Recorded value: At least two of assets<=A, turnover<=T, employees<50, at two successive balance dates; group aggregation and public-interest exclusions.; unit: legal_joint_rule. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Headcount50 is EXCLUSIVE (<50), money ceilings inclusive. 2015 optional higher limits already enacted; mandatory2016. 2023 uses then-in-force6m/12m; 2024 retrospective2023 option recorded but not backdated into year-end snapshot.",
+            "Original source IDs: FP_NL_AUDIT_OLD|FP_NL_ACCOUNTS_2015|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "S9027a1edb185",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated.",
+            "Coding interpretation: Small-company abbreviated balance sheet/notes; historical availability continuity.",
+            "Original source IDs: FP_NL_AUDIT_OLD|FP_NL_ACCOUNTS_2015|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "S9027a1edb185",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: scoped_size_targeted_filing_zero_with_continuity.",
+            "Legal scope: Size-targeted periodic VAT-return-frequency concession for ordinary incorporated businesses; universal options and exemption-related nonfiling not counted.",
+            "Coding interpretation: Monthly-to-quarterly VAT option universal in2009-10 and permanently2011; no firm-size differential. Annual filing natural-person-only. Zero does NOT mean quarterly filing unavailable. Ordinary annualCIT/accounts filings are not special size relief. Historical continuity of explicit general-option/legal-form boundary; no annual verification.2020handbook residual15000wording is superseded by specific2010policy explanation and current guidance.",
+            "Original source IDs: FP_NL_FILING_GENERAL|FP_NL_FILING_SCOPE"
+          ],
+          "sources": [
+            "S007bc29dd55b",
+            "S3eeac310ae8d"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2014",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: scoped_three_route_zero_with_inferred_continuity.",
+            "Legal scope: Size-conditioned corporate cash VAT OR cash business-income tax OR cash bookkeeping (including partial statutory cash recognition and year-end accrual adjustments). Universal/no-size options and personal-only books excluded.",
+            "Coding interpretation: Finite route review: VAT cash eligibility is retail/80%B2C not size; corporate accrual books and fiscal-profit base apply; small-company tax valuation is not cash bookkeeping. Micro expense-accrual waiver first availableNov2015. General sound-business-practice valuation freedom not size-linked.2010-14 continuity inference, not all cash methods prohibited.",
+            "Original source IDs: FP_NL_CASH_2012|FP_NL_CASH_2024|FP_NL_ACCRUAL_2011|FP_NL_TAX_ACCRUAL|FP_NL_BASE|FP_NL_OTHER_OLD|FP_NL_MICRO_CASH_LAW"
+          ],
+          "sources": [
+            "S24bccb0d05a8",
+            "S298468ff941d",
+            "S5039a9a71478",
+            "S69978e608be1",
+            "Scf0e24c6339b",
+            "Sd10638b34c47",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2015-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: dated_partial_cash_bookkeeping_with_continuity.",
+            "Legal scope: Size-conditioned corporate cash VAT OR cash business-income tax OR cash bookkeeping (including partial statutory cash recognition and year-end accrual adjustments). Universal/no-size options and personal-only books excluded.",
+            "Coding interpretation: BW2:395a(3) micro legal persons may recognize OTHER OPERATING EXPENSES (e.g.rent) in year paid rather than accrue. Partial cash-bookkeeping route, NOT entire cash profit and NOT untargeted VAT cash. Two-of-three micro limits350000assets/700000revenue/<10employees until2023;450000/900000/<10 from2024 year-end law. Group/two-year rules. Effective1Nov2015, optional2015 adoption, mandatory2016. If construction demands whole-book cash recording, alternative0 is a definition sensitivity, not unknown law. Other-admin retains distinct tax-valuation option, no double count of this waiver.",
+            "Original source IDs: FP_NL_MICRO_CASH_LAW|FP_NL_MICRO_CASH_EXPLANATION|FP_NL_MICRO_CASH_START|FP_NL_ACCOUNTS_2024"
+          ],
+          "sources": [
+            "S327b4488c6df",
+            "S9027a1edb185",
+            "Safbf2e536537",
+            "Se5cc99bf4ea5"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010-2025",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Ordinary resident nonfinancial incorporated businesses; special sectors, public-interest and listed entities excluded unless stated. At least two of assets<=A, turnover<=T, employees<50, at two successive balance dates; group aggregation and public-interest exclusions. Headcount50 is EXCLUSIVE (<50), money ceilings inclusive. 2015 optional higher limits already enacted; mandatory2016. 2023 uses then-in-force6m/12m; 2024 retrospective2023 option recorded but not backdated into year-end snapshot. Money limits inclusive; headcount STRICTLY BELOW50. Continuous scale boundary is supremum; equality eligibility differs at headcount limb. Multi-period, ownership, existing mandates and legal-form conditions are not simulated by the one-dimensional scale profile. Convert nominal money to commonEUR before dividing byEUR1m/EUR0.5m; no FX applied here."
+          ],
+          "sources": [
+            "S034f2e29e977",
+            "Se5cc99bf4ea5",
+            "S9027a1edb185"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate targeting 0, additional targeting 0) = 0.0000; additional ceiling EUR unresolved / inapplicable, rule absent.",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate availability 0, additional-regime availability 0) = 0.0000",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2019",
+              "max(corporate targeting 0, additional targeting 0) = 0.0000; additional ceiling EUR unresolved / inapplicable, rule uncapped.",
+              "0.0000"
+            ],
+            [
+              "2020-2025",
+              "max(corporate targeting 0.98039216, additional targeting 0.98039216) = 0.9804; additional ceiling EUR 20000, rule capped.",
+              "0.9804"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010-2025",
+          "paragraphs": [
+            "Regime IDs: NLD_SCOPED_MICRO_ABSENCE",
+            "Review / evidence: reviewed / historical_official_anchors_explicit_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: NLD_SCOPED_MICRO_ABSENCE. Actual business profit under articles3.8/3.25. General MKB profit deduction and flat entrepreneur allowance do not replace costs. Historical foundation plus2015 inventory and2020 guidance; outside-anchor continuity explicit. Basis:  Conditions: ",
+            "Corporate-menu conditions: No in-scope national ordinary corporate-profit replacement entry ceiling. Corporate base is commercial profit/loss and balance sheet adjusted under tax law; ordinary options are deductions/reserves/valuation, not general turnover replacement. Shipping tonnage and sector/innovation regimes excluded. Historical ordinary-base continuity inferred."
+          ],
+          "sources": [
+            "S2ab888a12b23",
+            "S34c5086d250b",
+            "S4641c140d448",
+            "S877c62ecb772",
+            "Sd10638b34c47"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010-2025",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+            "Availability / ceiling / currency / ceiling type: 0 / [blank] / [blank] / absent",
+            "Status: reviewed / historical_official_anchors_explicit_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010-2019",
+          "paragraphs": [
+            "Regime IDs: NLD_KOR_ONTHEFFING",
+            "Review / evidence: reviewed / historical_official_anchors_explicit_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected: NLD_KOR_ONTHEFFING. Only ontheffing retained, not tax-reduction-only KOR. EUR1345/1883 are VAT-liability amounts, never turnover. Uncapped means no turnover cap, NOT unconditional eligibility. Protocol targeting score is zero by design; no numerical targeting change does NOT mean absence of relief. 2010-14 backward continuity from historical2015/2018 anchors. Basis: No statutory gross-turnover ceiling; eligibility is net annual VAT due before relief Conditions: Net VAT after input tax no more than EUR1345 plus application/approval for administrative and invoicing waiver. No VAT shown on invoices; no input credit under waiver.",
+            "Corporate-menu conditions: No in-scope corporate exemption ceiling; absent/ineligible is NOT a numeric zero threshold."
+          ],
+          "sources": [
+            "S2dc6ace9be06",
+            "S34c5086d250b",
+            "S4af2b85e63f8",
+            "S740c3482792a"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2020",
+          "paragraphs": [
+            "Regime IDs: NLD_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_observed_primary_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 20000; selector: equal_scores",
+            "Coding interpretation: Selected: NLD_VAT_GENERAL. Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Corporate-menu conditions: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit."
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "S2dc6ace9be06",
+            "S4af2b85e63f8",
+            "S740c3482792a"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2021-2024",
+          "paragraphs": [
+            "Regime IDs: NLD_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_inferred_continuity_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 20000; selector: equal_scores",
+            "Coding interpretation: Selected: NLD_VAT_GENERAL. Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Corporate-menu conditions: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit."
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "S2dc6ace9be06",
+            "S4af2b85e63f8",
+            "Sae1b5f8a30cb"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: NLD_VAT_GENERAL",
+            "Review / evidence: reviewed / inherited_observed_primary_plus_explicit_natural_person_scope",
+            "Selected additional ceiling EUR: 20000; selector: equal_scores",
+            "Coding interpretation: Selected: NLD_VAT_GENERAL. Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit. Same general scheme as frozen corporate input; no additional-form effect inferred. Basis: VAT-law qualifying supplies; reference period and joint tests as recorded in inherited notes Conditions: corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed.",
+            "Corporate-menu conditions: Three-year minimum participation before2025; abolished2025. EU-wide100000 test is not this domestic threshold. Inherited basis: domestic_calendar_year_turnover_ceiling_inclusive. Legal-form certainty: confirmed. Minimum ordinary category base/entry ceiling, not tolerance or other-method limit."
+          ],
+          "sources": [
+            "S1a57c79e36d3",
+            "S2dc6ace9be06",
+            "S4af2b85e63f8",
+            "Sae1b5f8a30cb"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010-2019",
+          "paragraphs": [
+            "Eligible forms: Natural persons and partnerships composed of natural persons, established in Netherlands; not BV/NV",
+            "Availability / ceiling / currency / ceiling type: 1 / [blank] / [blank] / uncapped",
+            "Status: reviewed / historical_official_anchors_explicit_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2020, 2025",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+            "Availability / ceiling / currency / ceiling type: 1 / 20000 / EUR / capped",
+            "Status: reviewed / inherited_observed_primary_plus_explicit_natural_person_scope"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2021-2024",
+          "paragraphs": [
+            "Eligible forms: Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+            "Availability / ceiling / currency / ceiling type: 1 / 20000 / EUR / capped",
+            "Status: reviewed / inherited_inferred_continuity_plus_explicit_natural_person_scope"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2014",
+          "paragraphs": [
+            "Value: 1; status: inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "Small legal persons may use corporate-tax valuation bases in statutory individual accounts since2008 forFY2007onward; continuity; not duplicated abridged statement presentation."
+          ],
+          "sources": [
+            "S5039a9a71478"
+          ]
+        },
+        {
+          "title": "Unscored other administrative relief | 2015-2025",
+          "paragraphs": [
+            "Value: 1; status: inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "Micro-company option to use corporate-tax recognition/measurement bases in statutory accounts (395a), separate from abbreviated presentation.2015 early application lawful; mandatory framework2016."
+          ],
+          "sources": [
+            "Se5cc99bf4ea5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "NLD_MKB_AND_SELFEMP_DEDUCTION",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "excluded",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+              "Universal business-profit percentage deduction and flat entrepreneur allowance excluded; neither replaces actual-cost computation."
+            ],
+            [
+              "NLD_SCOPED_MICRO_ABSENCE",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+              "Actual business profit under articles3.8/3.25. General MKB profit deduction and flat entrepreneur allowance do not replace costs. Historical foundation plus2015 inventory and2020 guidance; outside-anchor continuity explicit."
+            ],
+            [
+              "NLD_KOR_ONTHEFFING",
+              "vat",
+              "2010-01-01 to 2019-12-31",
+              "retained",
+              "Natural persons and partnerships composed of natural persons, established in Netherlands; not BV/NV",
+              "Net VAT after input tax no more than EUR1345 plus application/approval for administrative and invoicing waiver. No VAT shown on invoices; no input credit under waiver."
+            ],
+            [
+              "NLD_KOR_REDUCTION_ONLY",
+              "vat",
+              "2010-01-01 to 2019-12-31",
+              "excluded",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules",
+              "Degressive VAT reduction alone is not ordinary output-VAT exemption; only separate ontheffing retained."
+            ],
+            [
+              "NLD_VAT_GENERAL",
+              "vat",
+              "2020-01-01 to 2020-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed."
+            ],
+            [
+              "NLD_VAT_GENERAL",
+              "vat",
+              "2021-01-01 to 2021-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed."
+            ],
+            [
+              "NLD_VAT_GENERAL",
+              "vat",
+              "2022-01-01 to 2022-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed."
+            ],
+            [
+              "NLD_VAT_GENERAL",
+              "vat",
+              "2023-01-01 to 2023-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed."
+            ],
+            [
+              "NLD_VAT_GENERAL",
+              "vat",
+              "2024-01-01 to 2024-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed."
+            ],
+            [
+              "NLD_VAT_GENERAL",
+              "vat",
+              "2025-01-01 to 2025-12-31",
+              "retained",
+              "Resident natural-person businesses/professionals; eligible unincorporated partnerships subject to regime-specific rules; general domestic scheme also available to ordinary corporations where available",
+              "corporations_and_other_businesses; Netherlands-established entrepreneur includingBV/NV; domestic annual qualifying turnover <=20000; valid election; crossing supply taxed."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S007bc29dd55b",
+    "S01e9e9e41dc1",
+    "S034f2e29e977",
+    "S0527babf585a",
+    "S1a57c79e36d3",
+    "S24bccb0d05a8",
+    "S298468ff941d",
+    "S2ab888a12b23",
+    "S2b0de59a587d",
+    "S2dc6ace9be06",
+    "S2ee1e37a8d8f",
+    "S327b4488c6df",
+    "S34c5086d250b",
+    "S3ee43683509e",
+    "S3eeac310ae8d",
+    "S4641c140d448",
+    "S473c3c7b0b1a",
+    "S4af2b85e63f8",
+    "S5039a9a71478",
+    "S69978e608be1",
+    "S740c3482792a",
+    "S877c62ecb772",
+    "S893e677ce7c3",
+    "S9027a1edb185",
+    "S931d7c819b2d",
+    "S98760ceb5db2",
+    "Sae1b5f8a30cb",
+    "Safbf2e536537",
+    "Scaa8b96707d1",
+    "Scf0e24c6339b",
+    "Sd10638b34c47",
+    "Sd1245c3694bb",
+    "Se5cc99bf4ea5"
+  ]
+}

@@ -1,0 +1,1498 @@
+{
+  "iso3": "ISL",
+  "country": "Iceland",
+  "title": "Iceland: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Iceland (ISL). Corporate-compatible: 16 complete annual scores. Broader scope: 16 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9966",
+              "0.0000",
+              "0.5550",
+              "0.2586",
+              "0.2586"
+            ],
+            [
+              2011,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9932",
+              "0.0000",
+              "0.5550",
+              "0.2580",
+              "0.2580"
+            ],
+            [
+              2012,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9932",
+              "0.0000",
+              "0.5550",
+              "0.2580",
+              "0.2580"
+            ],
+            [
+              2013,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9932",
+              "0.0000",
+              "0.4849",
+              "0.2464",
+              "0.2464"
+            ],
+            [
+              2014,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9932",
+              "0.0000",
+              "0.4849",
+              "0.2464",
+              "0.2464"
+            ],
+            [
+              2015,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9932",
+              "0.0000",
+              "0.4849",
+              "0.2464",
+              "0.2464"
+            ],
+            [
+              2016,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9932",
+              "0.0000",
+              "0.4849",
+              "0.2464",
+              "0.2464"
+            ],
+            [
+              2017,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9865",
+              "0.0000",
+              "0.4849",
+              "0.2452",
+              "0.2452"
+            ],
+            [
+              2018,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9865",
+              "0.0000",
+              "0.4849",
+              "0.2452",
+              "0.2452"
+            ],
+            [
+              2019,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9865",
+              "0.0000",
+              "0.4849",
+              "0.2452",
+              "0.2452"
+            ],
+            [
+              2020,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9865",
+              "0.0000",
+              "0.4849",
+              "0.2452",
+              "0.2452"
+            ],
+            [
+              2021,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9865",
+              "0.0000",
+              "0.4849",
+              "0.2452",
+              "0.2452"
+            ],
+            [
+              2022,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9865",
+              "0.0000",
+              "0.4849",
+              "0.2452",
+              "0.2452"
+            ],
+            [
+              2023,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9865",
+              "0.0000",
+              "0.4849",
+              "0.2452",
+              "0.2452"
+            ],
+            [
+              2024,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9865",
+              "0.0000",
+              "0.4849",
+              "0.2452",
+              "0.2452"
+            ],
+            [
+              2025,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9865",
+              "0.0000",
+              "0.4849",
+              "0.2452",
+              "0.2452"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "clip(0 / 20, 0, 1) = 0.0000",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: verified_primary_scope.",
+            "Legal scope: Ordinary resident capital-company central profit-tax schedule only; not universal absence of incentives.",
+            "Coding interpretation: Act 164/2010 article 5 replaces the single 18% rate in Income Tax Act 90/2003 article 71(1) with 20%; article 29(1) applies the change from income year 2011 (assessment 2012). The preceding 2010 rate likewise is not a size band. Scope: resident limited companies, not other legal-person classes.",
+            "Original source IDs: scope:014:0|scope:014:1"
+          ],
+          "sources": [
+            "S19b407835a5d",
+            "S3a083aefcf7a"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2011",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: verified_primary_scope.",
+            "Legal scope: Ordinary resident capital-company central profit-tax schedule only; not universal absence of incentives.",
+            "Coding interpretation: Act 90/2003 articles 2(1)(1)-(2), 61 and 71(1), with Act 164/2010 articles 5/29: one company rate on taxable profit. Different rates for other legal forms are not small-company bands; sector taxes and incentives remain outside the decision.",
+            "Original source IDs: scope:015:0|scope:015:1"
+          ],
+          "sources": [
+            "S19b407835a5d",
+            "S3a083aefcf7a"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2012-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: verified_scope_inferred_continuity.",
+            "Legal scope: Ordinary resident capital-company central profit-tax schedule only; not universal absence of incentives.",
+            "Coding interpretation: Article 71(1) remains unbanded for ordinary resident limited companies in checked 2011/2020/January-2026 consolidations. Intervening continuity inferred. Do not infer a constant rate: temporary corporate-rate provisions and sectoral taxes exist.",
+            "Original source IDs: scope:016:0|scope:016:1|scope:016:2"
+          ],
+          "sources": [
+            "S0f55686080df",
+            "S3a083aefcf7a",
+            "Se0075194fe1d"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_absence_inferred_tax_base_continuity.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Act90/2003 articles31,59(2),61(2),71 require ordinary corporate net income with accrual recognition; no ordinary turnover election in this base. Personal deemed remuneration and nonresident gross taxation excluded. 2010 and2025 edge continuity plus intervening continuity inferred from legislative anchors.",
+            "Original source IDs: ISL_TAX_BASE_2011|ISL_TAX_BASE_2024"
+          ],
+          "sources": [
+            "S3a083aefcf7a",
+            "Sb5088bb26f4b"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: local_currency. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Act90/2003 articles31,59(2),61(2),71 require ordinary corporate net income with accrual recognition; no ordinary turnover election in this base. Personal deemed remuneration and nonresident gross taxation excluded. 2010 and2025 edge continuity plus intervening continuity inferred from legislative anchors.",
+            "Original source IDs: ISL_TAX_BASE_2011|ISL_TAX_BASE_2024"
+          ],
+          "sources": [
+            "S3a083aefcf7a",
+            "Sb5088bb26f4b"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO4217. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Act90/2003 articles31,59(2),61(2),71 require ordinary corporate net income with accrual recognition; no ordinary turnover election in this base. Personal deemed remuneration and nonresident gross taxation excluded. 2010 and2025 edge continuity plus intervening continuity inferred from legislative anchors.",
+            "Original source IDs: ISL_TAX_BASE_2011|ISL_TAX_BASE_2024"
+          ],
+          "sources": [
+            "S3a083aefcf7a",
+            "Sb5088bb26f4b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 0",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010",
+              "500000 ISK / 146.3 = EUR 3417.635; 1 / (1 + 3417.635 / 1000000) = 0.9966",
+              "0.9966",
+              "0.1661"
+            ],
+            [
+              "2011-2016",
+              "1000000 ISK / 146.3 = EUR 6835.27; 1 / (1 + 6835.27 / 1000000) = 0.9932",
+              "0.9932",
+              "0.1655"
+            ],
+            [
+              "2017-2025",
+              "2000000 ISK / 146.3 = EUR 13670.54; 1 / (1 + 13670.54 / 1000000) = 0.9865",
+              "0.9865",
+              "0.1644"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:ISL_VAT"
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010",
+          "paragraphs": [
+            "Recorded value: 500000; unit: ISK. Evidence status: verified_historical_statute.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: Correction 2026-11-09: Article 4(3) at 1 October 2010 specifies ISK500000. Act 163/2010 Article 1 raises this to ISK1000000; Article 16 makes it effective 1 January 2011. No 2010 backcasting.",
+            "Original source IDs: ISL_VAT_2010_ART4_3|ISL_ACT163_2010_ART1_ART16"
+          ],
+          "sources": [
+            "S17e724a27f16",
+            "Sd886a38345d7"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2011-2016",
+          "paragraphs": [
+            "Recorded value: 1000000; unit: ISK. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:ISL_VAT"
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2017-2025",
+          "paragraphs": [
+            "Recorded value: 2000000; unit: ISK. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:ISL_VAT"
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: ISK; unit: ISO4217. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:ISL_VAT"
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Qualifying employer-charge provision available = 0; no amount weighting.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_inference_anchors_continuity.",
+            "Legal scope: Ordinary national private incorporated employers: size-conditioned employer-contribution relief OR exemption from disability/quota/rehabilitation compensation levies. Excludes worker-only, sector-only and region-only relief, public-employer-only quotas, nonmonetary hiring duties and individually adjudicated administrative enforcement fines. The last exclusion is a separately exported harmonization boundary, not unknown law.",
+            "Coding interpretation: All-employer payroll levy;2019-20 reductions motivated partly by SME burden but not legally SME-restricted. A1 and seafarer distinctions excluded. Scoped zero inferred from comprehensive ordinary schedule with historical/current anchors; continuity is not annual verification or a claim that no conceivable employment subsidy exists. BROAD LEVY REVIEW: Rehabilitation contribution exists, but common0.13%/temporary0.10% rates do not create size relief. 2008funding history plus2012-25statute support continuity; comparative quota inventory is corroboration, not national law. Retain scoped0; worker-targeted rehabilitation reimbursements do not alone establish employer-size preference.",
+            "Original source IDs: ISL_PAYROLL_2010|ISL_PAYROLL_REFORMS|ISL_PAYROLL_CURRENT|ISL_REHAB_ACT2012|ISL_VIRK_HISTORY2018|NORDIC_QUOTA_REVIEW2019"
+          ],
+          "sources": [
+            "S64f5e9a38d4c",
+            "Sb81cc3758595",
+            "Sccb89bae5dc1",
+            "Sd9be88033adf",
+            "Se3adecc53af9",
+            "Sff73afd63da4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2012",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 1640464.8 / 820232.4 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.3787. (0.60*0.3787212 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.5550",
+              "0.5550",
+              "0.0925"
+            ],
+            [
+              "2013-2025",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 2734108 / 1367054 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.2678. (0.60*0.26780157 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.4849",
+              "0.4849",
+              "0.0808"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010-2012",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary private limited companies; listed/unrestricted-transfer companies and special entities excluded.",
+            "Coding interpretation: Historical2012 legal anchor extended to2010-12; examiner may remain required under96. Not exemption from all external assurance.",
+            "Original source IDs: ISL_AUDIT_2012"
+          ],
+          "sources": [
+            "Se038987429fc"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2013-2015",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Assets and operating income; annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013"
+          ],
+          "sources": [
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Balance-sheet total and net turnover; mean annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013|expansion:ISL_ACCOUNTS_2016|expansion:ISL_ACCOUNTS_2025"
+          ],
+          "sources": [
+            "S5e551ed10058",
+            "Sd8e5c8c713ee",
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010-2012",
+          "paragraphs": [
+            "Recorded value: 240000000; unit: ISK. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary private limited companies; listed/unrestricted-transfer companies and special entities excluded.",
+            "Coding interpretation: Historical2012 legal anchor extended to2010-12; examiner may remain required under96. Not exemption from all external assurance.",
+            "Original source IDs: ISL_AUDIT_2012"
+          ],
+          "sources": [
+            "Se038987429fc"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2013-2015",
+          "paragraphs": [
+            "Recorded value: 400000000; unit: ISK. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Assets and operating income; annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013"
+          ],
+          "sources": [
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 400000000; unit: ISK. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Balance-sheet total and net turnover; mean annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013|expansion:ISL_ACCOUNTS_2016|expansion:ISL_ACCOUNTS_2025"
+          ],
+          "sources": [
+            "S5e551ed10058",
+            "Sd8e5c8c713ee",
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010-2012",
+          "paragraphs": [
+            "Recorded value: 120000000; unit: ISK. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary private limited companies; listed/unrestricted-transfer companies and special entities excluded.",
+            "Coding interpretation: Historical2012 legal anchor extended to2010-12; examiner may remain required under96. Not exemption from all external assurance.",
+            "Original source IDs: ISL_AUDIT_2012"
+          ],
+          "sources": [
+            "Se038987429fc"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2013-2015",
+          "paragraphs": [
+            "Recorded value: 200000000; unit: ISK. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Assets and operating income; annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013"
+          ],
+          "sources": [
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 200000000; unit: ISK. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Balance-sheet total and net turnover; mean annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013|expansion:ISL_ACCOUNTS_2016|expansion:ISL_ACCOUNTS_2025"
+          ],
+          "sources": [
+            "S5e551ed10058",
+            "Sd8e5c8c713ee",
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010-2012",
+          "paragraphs": [
+            "Recorded value: 50; unit: FTE. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary private limited companies; listed/unrestricted-transfer companies and special entities excluded.",
+            "Coding interpretation: Historical2012 legal anchor extended to2010-12; examiner may remain required under96. Not exemption from all external assurance.",
+            "Original source IDs: ISL_AUDIT_2012"
+          ],
+          "sources": [
+            "Se038987429fc"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2013-2015",
+          "paragraphs": [
+            "Recorded value: 50; unit: FTE. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Assets and operating income; annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013"
+          ],
+          "sources": [
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 50; unit: FTE. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Balance-sheet total and net turnover; mean annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013|expansion:ISL_ACCOUNTS_2016|expansion:ISL_ACCOUNTS_2025"
+          ],
+          "sources": [
+            "S5e551ed10058",
+            "Sd8e5c8c713ee",
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010-2012",
+          "paragraphs": [
+            "Recorded value: ISK; unit: ISO4217. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary private limited companies; listed/unrestricted-transfer companies and special entities excluded.",
+            "Coding interpretation: Historical2012 legal anchor extended to2010-12; examiner may remain required under96. Not exemption from all external assurance.",
+            "Original source IDs: ISL_AUDIT_2012"
+          ],
+          "sources": [
+            "Se038987429fc"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2013-2015",
+          "paragraphs": [
+            "Recorded value: ISK; unit: ISO4217. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Assets and operating income; annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013"
+          ],
+          "sources": [
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2016-2025",
+          "paragraphs": [
+            "Recorded value: ISK; unit: ISO4217. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Balance-sheet total and net turnover; mean annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013|expansion:ISL_ACCOUNTS_2016|expansion:ISL_ACCOUNTS_2025"
+          ],
+          "sources": [
+            "S5e551ed10058",
+            "Sd8e5c8c713ee",
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010-2012",
+          "paragraphs": [
+            "Recorded value: Full audit mandatory if TWO of assets/revenue/FTE criteria exceeded for two consecutive years; otherwise exemption, subject to formation and special-entity/shareholder overrides.; unit: legal_rule. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary private limited companies; listed/unrestricted-transfer companies and special entities excluded.",
+            "Coding interpretation: Historical2012 legal anchor extended to2010-12; examiner may remain required under96. Not exemption from all external assurance.",
+            "Original source IDs: ISL_AUDIT_2012"
+          ],
+          "sources": [
+            "Se038987429fc"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2013-2015",
+          "paragraphs": [
+            "Recorded value: Below2 of3 thresholds in2 preceding financial years; exclude mandatory-consolidation parents, unrestricted-share-transfer companies and other statutory cases;10% shareholder audit demand overrides.; unit: legal_rule. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Assets and operating income; annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013"
+          ],
+          "sources": [
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2016-2025",
+          "paragraphs": [
+            "Recorded value: Below2 of3 thresholds in2 preceding financial years; exclude mandatory-consolidation parents, unrestricted-share-transfer companies and other statutory cases;10% shareholder audit demand overrides.; unit: legal_rule. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: companies within Annual Accounts Act including hf/ehf; statutory exceptions apply",
+            "Coding interpretation: An examiner/reviewer can remain required: not zero assurance. From2016 public-interest entities explicitly excluded. End-period continuity inferred, not annual re-verification. Balance-sheet total and net turnover; mean annual FTE. Below-boundary test; not all-three.",
+            "Original source IDs: expansion:ISL_AUDIT_2013|expansion:ISL_ACCOUNTS_2016|expansion:ISL_ACCOUNTS_2025"
+          ],
+          "sources": [
+            "S5e551ed10058",
+            "Sd8e5c8c713ee",
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; regime-specific legal-form exclusions apply.",
+            "Coding interpretation: Article109 permits condensed accounts for register filing by qualifying small entities before micro2016 reform. This is filing abridgement, not permission to dispense with full internal preparation or assurance; continuity inferred.",
+            "Original source IDs: ISL_ABRIDGED_2012|expansion:ISL_ACCOUNTS_2016"
+          ],
+          "sources": [
+            "Sd8e5c8c713ee",
+            "Se038987429fc"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; regime-specific legal-form exclusions apply.",
+            "Coding interpretation: Small and micro companies need not prepare cash-flow statement under article3(2); independent of micro tax-return-basis option recorded in other_admin. Continuity inferred.",
+            "Original source IDs: ISL_TAX_BASIS_2016"
+          ],
+          "sources": [
+            "Sd8e5c8c713ee"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; regime-specific legal-form exclusions apply.",
+            "Coding interpretation: Annual VAT filing for small taxable turnover. Official historical table2010-21 plus later rule; threshold amounts depend on preceding turnover/return year. This output needs presence only.",
+            "Original source IDs: ISL_FILING_HISTORY|ISL_FILING_CURRENT"
+          ],
+          "sources": [
+            "S469f29e17957",
+            "Sf1e22f073937"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_absence_inferred_prescribed_accrual.",
+            "Legal scope: Size-eligible ordinary corporate cash-basis profit/accounting or cash-VAT option; general transaction timing and individual dispensations excluded.",
+            "Coding interpretation: Delivery/invoice-based VAT and claim-based corporate income recognition. Advance-payment and commission-agent rules are transaction rules, not a general small-company cash election. Narrow absence inferred from prescribed timing/base and listed exceptions; historical/current continuity inferred.",
+            "Original source IDs: ISL_VAT_2012|ISL_VAT_CURRENT|ISL_TAX_BASE_2011|ISL_TAX_BASE_2024"
+          ],
+          "sources": [
+            "S0b4458176517",
+            "S3a083aefcf7a",
+            "Sb5088bb26f4b",
+            "See08d9546e29"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010-2012",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Two qualifying criteria suffice; turnover is not independently a maximum. Formation-year any-criterion override held inapplicable for mature-firm profile. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. Full audit mandatory if TWO of assets/revenue/FTE criteria exceeded for two consecutive years; otherwise exemption, subject to formation and special-entity/shareholder overrides."
+          ],
+          "sources": [
+            "Se038987429fc"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2013-2015",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Two qualifying criteria suffice; turnover is not independently a maximum. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. Below2 of3 thresholds in2 preceding financial years; exclude mandatory-consolidation parents, unrestricted-share-transfer companies and other statutory cases;10% shareholder audit demand overrides."
+          ],
+          "sources": [
+            "Se8f5dc7a317a"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2016-2025",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Two qualifying criteria suffice; turnover is not independently a maximum. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. Below2 of3 thresholds in2 preceding financial years; exclude mandatory-consolidation parents, unrestricted-share-transfer companies and other statutory cases;10% shareholder audit demand overrides."
+          ],
+          "sources": [
+            "Se8f5dc7a317a",
+            "Sd8e5c8c713ee",
+            "S5e551ed10058"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate targeting 0, additional targeting 0) = 0.0000; additional ceiling EUR unresolved / inapplicable, rule absent.",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate availability 0, additional-regime availability 0) = 0.0000",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010",
+              "max(corporate targeting 0.99659401, additional targeting 0.99659401) = 0.9966; additional ceiling EUR 3417.635, rule capped.",
+              "0.9966"
+            ],
+            [
+              "2011-2016",
+              "max(corporate targeting 0.99321113, additional targeting 0.99321113) = 0.9932; additional ceiling EUR 6835.27, rule capped.",
+              "0.9932"
+            ],
+            [
+              "2017-2025",
+              "max(corporate targeting 0.98651382, additional targeting 0.98651382) = 0.9865; additional ceiling EUR 13670.54, rule capped.",
+              "0.9865"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010-2025",
+          "paragraphs": [
+            "Regime IDs: ISL_ORDINARY_MICRO_ABSENCE",
+            "Review / evidence: reviewed / scoped_absence_inferred_from_legal_framework_and_anchors",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_ORDINARY_MICRO_ABSENCE. Menu includes all retained operative regimes; not one simultaneously claimable package. Actual-cost business base continues. Reiknad endurgjald is own deemed employment remuneration, deducted from business profit; does not replace the business-income computation and is not an SME income-tax preference. Statutory2011/2024anchors plus administrator explanation support continuity.",
+            "Corporate-menu conditions: Act90/2003 articles31,59(2),61(2),71 require ordinary corporate net income with accrual recognition; no ordinary turnover election in this base. Personal deemed remuneration and nonresident gross taxation excluded. 2010 and2025 edge continuity plus intervening continuity inferred from legislative anchors."
+          ],
+          "sources": [
+            "S3a083aefcf7a",
+            "S8c5bd55329b6",
+            "Sb5088bb26f4b"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010-2025",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 0 / [blank] / [blank] / absent",
+            "Status: reviewed / scoped_absence_inferred_from_legal_framework_and_anchors"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2010_CORRECTED",
+            "Review / evidence: reviewed / official_historical_law_correction_verified",
+            "Selected additional ceiling EUR: 3417.635; selector: equal_scores",
+            "Coding interpretation: Article 4(3) in the October 2010 VAT Act gives ISK500000; Act 163/2010 articles 1 and 16 raise it to ISK1000000 only from 1 January 2011. Verified 9 November 2026. Applies to both corporate and natural-person businesses.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S17e724a27f16",
+            "S6d6942caf345",
+            "Sd886a38345d7"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2011",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2011",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 6835.27; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2011. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2012",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2012",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 6835.27; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2012. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2013",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2013",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 6835.27; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2013. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2014",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2014",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 6835.27; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2014. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2015",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2015",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 6835.27; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2015. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2016",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2016",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 6835.27; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2016. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2017",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2017",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 13670.54; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2017. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2018",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2018",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 13670.54; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2018. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2019",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2019",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 13670.54; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2019. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2020",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2020",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 13670.54; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2020. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2021",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2021",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 13670.54; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2021. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2022",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2022",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 13670.54; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2022. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2023",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2023",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 13670.54; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2023. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2024",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2024",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 13670.54; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2024. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: ISL_VAT_GENERAL_2025",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 13670.54; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: ISL_VAT_GENERAL_2025. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S6d6942caf345"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 500000 / ISK / capped",
+            "Status: reviewed / official_historical_law_correction_verified"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2011",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 1000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2012",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 1000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2013",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 1000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2014",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 1000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2015",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 1000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2016",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 1000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2017",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2018",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2019",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2020",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2021",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2022",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2023",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2024",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2025",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / ISK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2015",
+          "paragraphs": [
+            "Value: 1; status: verified_anchors_inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "Act3/2006 article68 small-group consolidation exemption. Numeric limits amended2013; availability spans both legal anchors. Size-eligible parent companies with subsidiaries only; ordinary nonfinancial operating parents can qualify, not only financial holding companies. Group/public-interest exceptions held eligible. This is exemption from PREPARING a separate consolidation, not abridging the parent own accounts and not exemption from statutory audit. Binary legal availability, not all-firm coverage or take-up; between-anchor continuity inferred."
+          ],
+          "sources": [
+            "S57a17d5a9af8",
+            "S8379f1e4c396"
+          ]
+        },
+        {
+          "title": "Unscored other administrative relief | 2016-2025",
+          "paragraphs": [
+            "Value: 1; status: verified_anchors_inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "Distinct micro tax-return-based accounting preparation/basis option under article3(7), not a second credit for condensed presentation. Abridged flag separately uses article3(2) cash-flow-statement omission. Not cash-basis profits tax; statutory exclusions retained. Post-enactment continuity inferred."
+          ],
+          "sources": [
+            "Sd8e5c8c713ee"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "ISL_ORDINARY_MICRO_ABSENCE",
+              "micro",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "Actual-cost business base continues. Reiknad endurgjald is own deemed employment remuneration, deducted from business profit; does not replace the business-income computation and is not an SME income-tax preference. Statutory2011/2024anchors plus administrator explanation support continuity."
+            ],
+            [
+              "ISL_VAT_GENERAL_2010_CORRECTED",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "Annual sales below500000ISK; voluntary registration possible."
+            ],
+            [
+              "ISL_VAT_GENERAL_2011",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2012",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2013",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2014",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2017",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2018",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2019",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2020",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2021",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2022",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2023",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2024",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "ISL_VAT_GENERAL_2025",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. National authority expressly dates previous threshold; rolling twelve months, not a calendar-year turnover test. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S0b4458176517",
+    "S0f55686080df",
+    "S17e724a27f16",
+    "S19b407835a5d",
+    "S3a083aefcf7a",
+    "S469f29e17957",
+    "S57a17d5a9af8",
+    "S5e551ed10058",
+    "S64f5e9a38d4c",
+    "S6d6942caf345",
+    "S8379f1e4c396",
+    "S8c5bd55329b6",
+    "Sb5088bb26f4b",
+    "Sb81cc3758595",
+    "Sccb89bae5dc1",
+    "Sd886a38345d7",
+    "Sd8e5c8c713ee",
+    "Sd9be88033adf",
+    "Se0075194fe1d",
+    "Se038987429fc",
+    "Se3adecc53af9",
+    "Se8f5dc7a317a",
+    "See08d9546e29",
+    "Sf1e22f073937",
+    "Sff73afd63da4"
+  ]
+}

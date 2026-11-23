@@ -1,0 +1,1938 @@
+{
+  "iso3": "HUN",
+  "country": "Hungary",
+  "title": "Hungary: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Hungary (HUN). Corporate-compatible: 16 complete annual scores. Broader scope: 16 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.4500",
+              "0.9254",
+              "1.0000",
+              "0.9841",
+              "1.0000",
+              "0.7933",
+              "0.8588",
+              "0.8635"
+            ],
+            [
+              2011,
+              "0.4500",
+              "0.9254",
+              "1.0000",
+              "0.9841",
+              "1.0000",
+              "0.7933",
+              "0.8588",
+              "0.8635"
+            ],
+            [
+              2012,
+              "0.4500",
+              "0.9118",
+              "1.0000",
+              "0.9841",
+              "1.0000",
+              "0.6997",
+              "0.8409",
+              "0.8479"
+            ],
+            [
+              2013,
+              "0.4500",
+              "0.9118",
+              "1.0000",
+              "0.9810",
+              "1.0000",
+              "0.7523",
+              "0.8492",
+              "0.8562"
+            ],
+            [
+              2014,
+              "0.4500",
+              "0.9118",
+              "1.0000",
+              "0.9810",
+              "1.0000",
+              "0.6894",
+              "0.8387",
+              "0.8457"
+            ],
+            [
+              2015,
+              "0.4500",
+              "0.9118",
+              "1.0000",
+              "0.9810",
+              "1.0000",
+              "0.6894",
+              "0.8387",
+              "0.8457"
+            ],
+            [
+              2016,
+              "0.4500",
+              "0.9118",
+              "1.0000",
+              "0.9810",
+              "1.0000",
+              "0.6894",
+              "0.8387",
+              "0.8457"
+            ],
+            [
+              2017,
+              "0.0000",
+              "0.9118",
+              "1.0000",
+              "0.9748",
+              "1.0000",
+              "0.6894",
+              "0.7627",
+              "0.7697"
+            ],
+            [
+              2018,
+              "0.0000",
+              "0.9118",
+              "1.0000",
+              "0.9748",
+              "1.0000",
+              "0.6894",
+              "0.7627",
+              "0.7697"
+            ],
+            [
+              2019,
+              "0.0000",
+              "0.9118",
+              "1.0000",
+              "0.9627",
+              "1.0000",
+              "0.6894",
+              "0.7606",
+              "0.7677"
+            ],
+            [
+              2020,
+              "0.0000",
+              "0.2366",
+              "1.0000",
+              "0.9627",
+              "1.0000",
+              "0.6894",
+              "0.6481",
+              "0.7677"
+            ],
+            [
+              2021,
+              "0.0000",
+              "0.0937",
+              "1.0000",
+              "0.9627",
+              "1.0000",
+              "0.6894",
+              "0.6243",
+              "0.7677"
+            ],
+            [
+              2022,
+              "0.0000",
+              "0.0937",
+              "1.0000",
+              "0.9627",
+              "1.0000",
+              "0.6894",
+              "0.6243",
+              "0.7652"
+            ],
+            [
+              2023,
+              "0.0000",
+              "0.0937",
+              "1.0000",
+              "0.9627",
+              "1.0000",
+              "0.6894",
+              "0.6243",
+              "0.7616"
+            ],
+            [
+              2024,
+              "0.0000",
+              "0.0937",
+              "1.0000",
+              "0.9627",
+              "1.0000",
+              "0.6894",
+              "0.6243",
+              "0.7598"
+            ],
+            [
+              2025,
+              "0.0000",
+              "0.0937",
+              "1.0000",
+              "0.9451",
+              "1.0000",
+              "0.5836",
+              "0.6037",
+              "0.7379"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2016",
+              "clip(9 / 20, 0, 1) = 0.4500",
+              "0.4500",
+              "0.0750"
+            ],
+            [
+              "2017-2025",
+              "clip(0 / 20, 0, 1) = 0.0000",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010-2016",
+          "paragraphs": [
+            "Recorded value: 9; unit: percentage_points. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: LEGACY GENERAL PROFIT BRACKET, NO FIRM-SIZE ELIGIBILITY:19 minus10 on firstHUF500m profit; year-end2010, not whole-year average.",
+            "Original source IDs: F_HUNC"
+          ],
+          "sources": [
+            "Sa13341d4ebbb"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2017-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Scoped zero: uniform9% ordinary profit schedule; KIVA/EVA are not ordinary CIT rate reductions.",
+            "Original source IDs: F_HUNC|F_OECD"
+          ],
+          "sources": [
+            "S1d9a0f93d621",
+            "Sa13341d4ebbb"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2011",
+              "25000000 HUF / 310 = EUR 80645.161; 1 / (1 + 80645.161 / 1000000) = 0.9254",
+              "0.9254",
+              "0.1542"
+            ],
+            [
+              "2012-2019",
+              "30000000 HUF / 310 = EUR 96774.194; 1 / (1 + 96774.194 / 1000000) = 0.9118",
+              "0.9118",
+              "0.1520"
+            ],
+            [
+              "2020",
+              "1e+09 HUF / 310 = EUR 3225806.5; 1 / (1 + 3225806.5 / 1000000) = 0.2366",
+              "0.2366",
+              "0.0394"
+            ],
+            [
+              "2021-2025",
+              "3e+09 HUF / 310 = EUR 9677419.4; 1 / (1 + 9677419.4 / 1000000) = 0.0937",
+              "0.0937",
+              "0.0156"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2011",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: EVA, includesKft/Bt;2011 continuity.",
+            "Original source IDs: F_HUNE10|F_HUNE12|HUNEVAFORMS"
+          ],
+          "sources": [
+            "S28af2e5a488d",
+            "S3175eb1e6e86",
+            "Sb2d38fdd911f"
+          ]
+        },
+        {
+          "title": "Micro regime available | 2012-2018",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: EVA corporate-compatible entry; KATA6m/12m triggers are excess-tax thresholds, not entry ceilings. KIVA wider.2017-18 continuity.",
+            "Original source IDs: F_HUNE12|HUNEVA16|HUNEVAFORMS"
+          ],
+          "sources": [
+            "S28af2e5a488d",
+            "S6385891853f7",
+            "Sb2d38fdd911f"
+          ]
+        },
+        {
+          "title": "Micro regime available | 2019",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Operative corporate EVA incumbent ceiling, includingKft/Bt. Sections2(4)-(5):30m statutory revenue, including VAT where prescribed; section3(1)(c):status ends day after exceeding ceiling. Section24 closes elections after20Dec2018, not incumbent entitlement. Repeal effective1Jan2020. Minimum applicable ordinary ceiling includes incumbents, so EVA30m rather than wider KIVA1bn; not a KATA excess-rate breakpoint.",
+            "Original source IDs: F_HUNE19LAW"
+          ],
+          "sources": [
+            "S28af2e5a488d"
+          ]
+        },
+        {
+          "title": "Micro regime available | 2020",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: KIVA corporate-compatible revenue AND balance-sheet entry ceiling plus<=50 employees. EVA remained operative for incumbents in2019 at30m, but was repealed1Jan2020; this2020 ceiling is the minimum applicable remaining ordinary regime ceiling.",
+            "Original source IDs: F_HUNK19|HUNK20"
+          ],
+          "sources": [
+            "S96c4a61f27c1",
+            "Sae6b954cfe8f"
+          ]
+        },
+        {
+          "title": "Micro regime available | 2021",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: KIVA bundled payroll/cash-flow base, not conventional profit tax. Revenue AND assets ceiling AND <=50 entry employees; related-party aggregation. EVA no longer operative from2020.",
+            "Original source IDs: HUNK21"
+          ],
+          "sources": [
+            "Sc47afbb55d82"
+          ]
+        },
+        {
+          "title": "Micro regime available | 2022-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: KIVA bundled payroll/cash-flow base, not conventional profit tax. Revenue AND assets ceiling AND <=50 entry employees; related-party aggregation. EVA no longer operative from2020.",
+            "Original source IDs: HUNK22|HUNK25"
+          ],
+          "sources": [
+            "S32c1bb635638",
+            "S41d0569762c0"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2011",
+          "paragraphs": [
+            "Recorded value: 25000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: EVA, includesKft/Bt;2011 continuity.",
+            "Original source IDs: F_HUNE10|F_HUNE12|HUNEVAFORMS"
+          ],
+          "sources": [
+            "S28af2e5a488d",
+            "S3175eb1e6e86",
+            "Sb2d38fdd911f"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2012-2018",
+          "paragraphs": [
+            "Recorded value: 30000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: EVA corporate-compatible entry; KATA6m/12m triggers are excess-tax thresholds, not entry ceilings. KIVA wider.2017-18 continuity.",
+            "Original source IDs: F_HUNE12|HUNEVA16|HUNEVAFORMS"
+          ],
+          "sources": [
+            "S28af2e5a488d",
+            "S6385891853f7",
+            "Sb2d38fdd911f"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2019",
+          "paragraphs": [
+            "Recorded value: 30000000; unit: HUF. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Operative corporate EVA incumbent ceiling, includingKft/Bt. Sections2(4)-(5):30m statutory revenue, including VAT where prescribed; section3(1)(c):status ends day after exceeding ceiling. Section24 closes elections after20Dec2018, not incumbent entitlement. Repeal effective1Jan2020. Minimum applicable ordinary ceiling includes incumbents, so EVA30m rather than wider KIVA1bn; not a KATA excess-rate breakpoint.",
+            "Original source IDs: F_HUNE19LAW"
+          ],
+          "sources": [
+            "S28af2e5a488d"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2020",
+          "paragraphs": [
+            "Recorded value: 1000000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: KIVA corporate-compatible revenue AND balance-sheet entry ceiling plus<=50 employees. EVA remained operative for incumbents in2019 at30m, but was repealed1Jan2020; this2020 ceiling is the minimum applicable remaining ordinary regime ceiling.",
+            "Original source IDs: F_HUNK19|HUNK20"
+          ],
+          "sources": [
+            "S96c4a61f27c1",
+            "Sae6b954cfe8f"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2021",
+          "paragraphs": [
+            "Recorded value: 3000000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: KIVA bundled payroll/cash-flow base, not conventional profit tax. Revenue AND assets ceiling AND <=50 entry employees; related-party aggregation. EVA no longer operative from2020.",
+            "Original source IDs: HUNK21"
+          ],
+          "sources": [
+            "Sc47afbb55d82"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2022-2025",
+          "paragraphs": [
+            "Recorded value: 3000000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: KIVA bundled payroll/cash-flow base, not conventional profit tax. Revenue AND assets ceiling AND <=50 entry employees; related-party aggregation. EVA no longer operative from2020.",
+            "Original source IDs: HUNK22|HUNK25"
+          ],
+          "sources": [
+            "S32c1bb635638",
+            "S41d0569762c0"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2011",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: EVA, includesKft/Bt;2011 continuity.",
+            "Original source IDs: F_HUNE10|F_HUNE12|HUNEVAFORMS"
+          ],
+          "sources": [
+            "S28af2e5a488d",
+            "S3175eb1e6e86",
+            "Sb2d38fdd911f"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2012-2018",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: EVA corporate-compatible entry; KATA6m/12m triggers are excess-tax thresholds, not entry ceilings. KIVA wider.2017-18 continuity.",
+            "Original source IDs: F_HUNE12|HUNEVA16|HUNEVAFORMS"
+          ],
+          "sources": [
+            "S28af2e5a488d",
+            "S6385891853f7",
+            "Sb2d38fdd911f"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2019",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Operative corporate EVA incumbent ceiling, includingKft/Bt. Sections2(4)-(5):30m statutory revenue, including VAT where prescribed; section3(1)(c):status ends day after exceeding ceiling. Section24 closes elections after20Dec2018, not incumbent entitlement. Repeal effective1Jan2020. Minimum applicable ordinary ceiling includes incumbents, so EVA30m rather than wider KIVA1bn; not a KATA excess-rate breakpoint.",
+            "Original source IDs: F_HUNE19LAW"
+          ],
+          "sources": [
+            "S28af2e5a488d"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2020",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: KIVA corporate-compatible revenue AND balance-sheet entry ceiling plus<=50 employees. EVA remained operative for incumbents in2019 at30m, but was repealed1Jan2020; this2020 ceiling is the minimum applicable remaining ordinary regime ceiling.",
+            "Original source IDs: F_HUNK19|HUNK20"
+          ],
+          "sources": [
+            "S96c4a61f27c1",
+            "Sae6b954cfe8f"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2021",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: KIVA bundled payroll/cash-flow base, not conventional profit tax. Revenue AND assets ceiling AND <=50 entry employees; related-party aggregation. EVA no longer operative from2020.",
+            "Original source IDs: HUNK21"
+          ],
+          "sources": [
+            "Sc47afbb55d82"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2022-2025",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: KIVA bundled payroll/cash-flow base, not conventional profit tax. Revenue AND assets ceiling AND <=50 entry employees; related-party aggregation. EVA no longer operative from2020.",
+            "Original source IDs: HUNK22|HUNK25"
+          ],
+          "sources": [
+            "S32c1bb635638",
+            "S41d0569762c0"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 1",
+              "1.0000",
+              "0.1667"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2012",
+              "5000000 HUF / 310 = EUR 16129.032; 1 / (1 + 16129.032 / 1000000) = 0.9841",
+              "0.9841",
+              "0.1640"
+            ],
+            [
+              "2013-2016",
+              "6000000 HUF / 310 = EUR 19354.839; 1 / (1 + 19354.839 / 1000000) = 0.9810",
+              "0.9810",
+              "0.1635"
+            ],
+            [
+              "2017-2018",
+              "8000000 HUF / 310 = EUR 25806.452; 1 / (1 + 25806.452 / 1000000) = 0.9748",
+              "0.9748",
+              "0.1625"
+            ],
+            [
+              "2019-2024",
+              "12000000 HUF / 310 = EUR 38709.677; 1 / (1 + 38709.677 / 1000000) = 0.9627",
+              "0.9627",
+              "0.1605"
+            ],
+            [
+              "2025",
+              "18000000 HUF / 310 = EUR 58064.516; 1 / (1 + 58064.516 / 1000000) = 0.9451",
+              "0.9451",
+              "0.1575"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010-2012",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Judgment quotes historical national law; carryback to2010 inferred.",
+            "Original source IDs: F_HUNV10"
+          ],
+          "sources": [
+            "S81030c84c5a1"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2013-2016",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2013 commencement explicit; continuation inferred.",
+            "Original source IDs: F_HUNV10"
+          ],
+          "sources": [
+            "S81030c84c5a1"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2017",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_official_snapshot.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Commission pre2018 table and2018 national anchor.",
+            "Original source IDs: F_ECV17|HUNV19"
+          ],
+          "sources": [
+            "S7545851c4b4d",
+            "S8acd9cc908cb"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2018",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; prior/current calendar years; Inherited dated field; 2018 old value explicitly stated in December 2018 notice",
+            "Original source IDs: HUNV19"
+          ],
+          "sources": [
+            "S7545851c4b4d"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2019-2023",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; prior/current calendar years; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: HUNV19|HUNV25"
+          ],
+          "sources": [
+            "S7545851c4b4d",
+            "Sbc4be7299d86"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; calendar-year turnover; Inherited dated field; old threshold explicitly identified in 2025 notice",
+            "Original source IDs: HUNV25"
+          ],
+          "sources": [
+            "Sbc4be7299d86"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Retrospective effect; election deadline 28 February 2025.; See source for additional statutory conditions.; prior actual AND current expected/actual calendar-year turnover; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31",
+            "Original source IDs: HUNV25"
+          ],
+          "sources": [
+            "Sbc4be7299d86"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010-2012",
+          "paragraphs": [
+            "Recorded value: 5000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Judgment quotes historical national law; carryback to2010 inferred.",
+            "Original source IDs: F_HUNV10"
+          ],
+          "sources": [
+            "S81030c84c5a1"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2013-2016",
+          "paragraphs": [
+            "Recorded value: 6000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2013 commencement explicit; continuation inferred.",
+            "Original source IDs: F_HUNV10"
+          ],
+          "sources": [
+            "S81030c84c5a1"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2017",
+          "paragraphs": [
+            "Recorded value: 8000000; unit: HUF. Evidence status: observed_official_snapshot.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Commission pre2018 table and2018 national anchor.",
+            "Original source IDs: F_ECV17|HUNV19"
+          ],
+          "sources": [
+            "S7545851c4b4d",
+            "S8acd9cc908cb"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2018",
+          "paragraphs": [
+            "Recorded value: 8000000; unit: HUF. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; prior/current calendar years; Inherited dated field; 2018 old value explicitly stated in December 2018 notice",
+            "Original source IDs: HUNV19"
+          ],
+          "sources": [
+            "S7545851c4b4d"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2019-2023",
+          "paragraphs": [
+            "Recorded value: 12000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; prior/current calendar years; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: HUNV19|HUNV25"
+          ],
+          "sources": [
+            "S7545851c4b4d",
+            "Sbc4be7299d86"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2024",
+          "paragraphs": [
+            "Recorded value: 12000000; unit: HUF. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; calendar-year turnover; Inherited dated field; old threshold explicitly identified in 2025 notice",
+            "Original source IDs: HUNV25"
+          ],
+          "sources": [
+            "Sbc4be7299d86"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2025",
+          "paragraphs": [
+            "Recorded value: 18000000; unit: HUF. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Retrospective effect; election deadline 28 February 2025.; See source for additional statutory conditions.; prior actual AND current expected/actual calendar-year turnover; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31",
+            "Original source IDs: HUNV25"
+          ],
+          "sources": [
+            "Sbc4be7299d86"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010-2012",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Judgment quotes historical national law; carryback to2010 inferred.",
+            "Original source IDs: F_HUNV10"
+          ],
+          "sources": [
+            "S81030c84c5a1"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2013-2016",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2013 commencement explicit; continuation inferred.",
+            "Original source IDs: F_HUNV10"
+          ],
+          "sources": [
+            "S81030c84c5a1"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2017",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: observed_official_snapshot.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Commission pre2018 table and2018 national anchor.",
+            "Original source IDs: F_ECV17|HUNV19"
+          ],
+          "sources": [
+            "S7545851c4b4d",
+            "S8acd9cc908cb"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2018",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; prior/current calendar years; Inherited dated field; 2018 old value explicitly stated in December 2018 notice",
+            "Original source IDs: HUNV19"
+          ],
+          "sources": [
+            "S7545851c4b4d"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2019-2023",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; prior/current calendar years; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: HUNV19|HUNV25"
+          ],
+          "sources": [
+            "S7545851c4b4d",
+            "Sbc4be7299d86"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2024",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; calendar-year turnover; Inherited dated field; old threshold explicitly identified in 2025 notice",
+            "Original source IDs: HUNV25"
+          ],
+          "sources": [
+            "Sbc4be7299d86"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2025",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Retrospective effect; election deadline 28 February 2025.; See source for additional statutory conditions.; prior actual AND current expected/actual calendar-year turnover; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31",
+            "Original source IDs: HUNV25"
+          ],
+          "sources": [
+            "Sbc4be7299d86"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Qualifying employer-charge provision available = 1; no amount weighting.",
+              "1.0000",
+              "0.1667"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010-2011",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_classification_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: <=20 workers outside rehabilitation levy, historical2011 anchor with2010 continuity. CLASSIFICATION: broad employer payroll/headcount levy scope; not necessarily an ordinary SSC rate discount. Review separately if parent restricts payroll to SSC.",
+            "Original source IDs: F_HUNP11"
+          ],
+          "sources": [
+            "S6d3169b1099f"
+          ]
+        },
+        {
+          "title": "Employer-charge provision available | 2012",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_classification_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: <=25 workers outside rehabilitation levy from2012. CLASSIFICATION: broad employer payroll/headcount levy scope; not necessarily an ordinary SSC rate discount. Review separately if parent restricts payroll to SSC.",
+            "Original source IDs: F_HUNP12"
+          ],
+          "sources": [
+            "Sc5a3e916d8d7"
+          ]
+        },
+        {
+          "title": "Employer-charge provision available | 2013-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: KIVA firm-size-contingent replacement of employer social contribution plus CIT; bundled with micro, not an independent additive benefit.",
+            "Original source IDs: HUN13KIVA|HUN16LAW|HUNASZ|HUNK22|HUNK25"
+          ],
+          "sources": [
+            "S32c1bb635638",
+            "S36de1a5aad1f",
+            "S41d0569762c0",
+            "S478ac0217ca4",
+            "Sd0852b82fa90"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2011",
+              "Audit rule all_available; EUR turnover / EUR assets / employees = 322580.65 / unresolved / inapplicable / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.7561. (0.60*0.75609756 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.7933",
+              "0.7933",
+              "0.1322"
+            ],
+            [
+              "2012",
+              "Audit rule all_available; EUR turnover / EUR assets / employees = 645161.29 / unresolved / inapplicable / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.6078. (0.60*0.60784314 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.6997",
+              "0.6997",
+              "0.1166"
+            ],
+            [
+              "2013",
+              "Audit rule all_available; EUR turnover / EUR assets / employees = 645161.29 / unresolved / inapplicable / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.6078. (0.60*0.60784314 + 0.20*1 + 0.10*1 + 0.05*1) / 0.95 = 0.7523",
+              "0.7523",
+              "0.1254"
+            ],
+            [
+              "2014-2024",
+              "Audit rule all_available; EUR turnover / EUR assets / employees = 967741.94 / unresolved / inapplicable / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.5082. (0.60*0.50819672 + 0.20*1 + 0.10*1 + 0.05*1) / 0.95 = 0.6894",
+              "0.6894",
+              "0.1149"
+            ],
+            [
+              "2025",
+              "Audit rule all_available; EUR turnover / EUR assets / employees = 1935483.9 / unresolved / inapplicable / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.3407. (0.60*0.34065934 + 0.20*1 + 0.10*1 + 0.05*1) / 0.95 = 0.5836",
+              "0.5836",
+              "0.0973"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Revenue AND employment, not two-of-three. Asset field is structural not_applicable, not unknown.",
+            "Original source IDs: F_HUNA12|F_HUNA|F_HUNA25"
+          ],
+          "sources": [
+            "S1a04fd3c1184",
+            "Sa6e9ab67b239",
+            "Sb5f14ea28707"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010-2011",
+          "paragraphs": [
+            "Recorded value: 100000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Revenue AND employment, not two-of-three. Asset field is structural not_applicable, not unknown.",
+            "Original source IDs: F_HUNA12|F_HUNA|F_HUNA25"
+          ],
+          "sources": [
+            "S1a04fd3c1184",
+            "Sa6e9ab67b239",
+            "Sb5f14ea28707"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2012-2013",
+          "paragraphs": [
+            "Recorded value: 200000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Revenue AND employment, not two-of-three. Asset field is structural not_applicable, not unknown.",
+            "Original source IDs: F_HUNA12|F_HUNA|F_HUNA25"
+          ],
+          "sources": [
+            "S1a04fd3c1184",
+            "Sa6e9ab67b239",
+            "Sb5f14ea28707"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2014-2024",
+          "paragraphs": [
+            "Recorded value: 300000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Revenue AND employment, not two-of-three. Asset field is structural not_applicable, not unknown.",
+            "Original source IDs: F_HUNA12|F_HUNA|F_HUNA25"
+          ],
+          "sources": [
+            "S1a04fd3c1184",
+            "Sa6e9ab67b239",
+            "Sb5f14ea28707"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2025",
+          "paragraphs": [
+            "Recorded value: 600000000; unit: HUF. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Revenue AND employment, not two-of-three. Asset field is structural not_applicable, not unknown.",
+            "Original source IDs: F_HUNA12|F_HUNA|F_HUNA25"
+          ],
+          "sources": [
+            "S1a04fd3c1184",
+            "Sa6e9ab67b239",
+            "Sb5f14ea28707"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: HUF. Evidence status: not_applicable.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Legally absent criterion, not unknown or zero. Revenue AND employment, not two-of-three. Asset field is structural not_applicable, not unknown.",
+            "Original source IDs: F_HUNA12|F_HUNA|F_HUNA25"
+          ],
+          "sources": [
+            "S1a04fd3c1184",
+            "Sa6e9ab67b239",
+            "Sb5f14ea28707"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Revenue AND employment, not two-of-three. Asset field is structural not_applicable, not unknown.",
+            "Original source IDs: F_HUNA12|F_HUNA|F_HUNA25"
+          ],
+          "sources": [
+            "S1a04fd3c1184",
+            "Sa6e9ab67b239",
+            "Sb5f14ea28707"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: HUF; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Revenue AND employment, not two-of-three. Asset field is structural not_applicable, not unknown.",
+            "Original source IDs: F_HUNA12|F_HUNA|F_HUNA25"
+          ],
+          "sources": [
+            "S1a04fd3c1184",
+            "Sa6e9ab67b239",
+            "Sb5f14ea28707"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010-2025",
+          "paragraphs": [
+            "Recorded value: Exempt if preceding TWO-year average revenue<=threshold AND average employees<=50; NO asset test; statutory excluded entities still audited.; unit: legal_joint_rule. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Revenue AND employment, not two-of-three. Asset field is structural not_applicable, not unknown.",
+            "Original source IDs: F_HUNA12|F_HUNA|F_HUNA25"
+          ],
+          "sources": [
+            "S1a04fd3c1184",
+            "Sa6e9ab67b239",
+            "Sb5f14ea28707"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: Size-based abbreviated financial statements or reduced statement set.",
+            "Coding interpretation: Size-based simplified annual accounts; 2010/11 official and current-law anchors.",
+            "Original source IDs: F_HUNA12|F_HUNA"
+          ],
+          "sources": [
+            "S1a04fd3c1184",
+            "Sb5f14ea28707"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: Size-based less frequent tax return filing; not merely instalment/payment relief.",
+            "Coding interpretation: Small-liability quarterly/annual VAT frequency;2012 legal anchor, backward2010-11 and forward continuity, not annual verification.",
+            "Original source IDs: F_HUNF12"
+          ],
+          "sources": [
+            "Sa2a6b5dc10eb"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2012",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_inference_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: General small-corporation cash-based VAT liability or cash-income profit-tax recognition; not necessarily cash statutory accounts. Excludes sector-only schemes and duplicate micro-regime receipt records.",
+            "Coding interpretation: Ordinary corporate accrual accounts; general small-payer cash VAT first2013. EVA turnover-tax receipt records not counted again as an independent cash-accounting option.",
+            "Original source IDs: F_HUNA|F_HUNCASH13"
+          ],
+          "sources": [
+            "S1a04fd3c1184",
+            "S93734384bb01"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2013-2014",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: General small-corporation cash-based VAT liability or cash-income profit-tax recognition; not necessarily cash statutory accounts. Excludes sector-only schemes and duplicate micro-regime receipt records.",
+            "Coding interpretation: First2013 cash VAT option; not election in2012 for2013.",
+            "Original source IDs: F_HUNCASH13|F_OECDSME"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S93734384bb01"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2015-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: General small-corporation cash-based VAT liability or cash-income profit-tax recognition; not necessarily cash statutory accounts. Excludes sector-only schemes and duplicate micro-regime receipt records.",
+            "Coding interpretation: General small-business VAT cash accounting,125m HUF initial ceiling; forward continuity from2015 questionnaire, threshold not carried as a new annual measurement.",
+            "Original source IDs: F_OECDSME"
+          ],
+          "sources": [
+            "S34c5086d250b"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010-2025",
+          "paragraphs": [
+            "Rule: all_available. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Exempt if preceding TWO-year average revenue<=threshold AND average employees<=50; NO asset test; statutory excluded entities still audited. Revenue AND employment, not two-of-three. Asset field is structural not_applicable, not unknown. KNOWN LAW / RULE SEMANTICS: turnover AND headcount, no asset limb. r*=min(turnoverEUR/1m,headcount/10). all_available used as all legally present criteria (NO ASSET criterion here, not NO HEADCOUNT). This extends the wording of the earlier no-headcount example but matches the implemented minimum-of-actual-limbs formula. Do not impute assets; review this semantic distinction. Non-size and filing conditions assumed satisfied; stable profile across statutory look-back periods. Not an actual population eligibility share."
+          ],
+          "sources": [
+            "Sb5f14ea28707",
+            "Sa6e9ab67b239",
+            "S1a04fd3c1184"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2011",
+              "max(corporate targeting 0.92537313, additional targeting 0.95384615) = 0.9538; additional ceiling EUR 48387.097, rule capped.",
+              "0.9538"
+            ],
+            [
+              "2012-2019",
+              "max(corporate targeting 0.91176471, additional targeting 0.95384615) = 0.9538; additional ceiling EUR 48387.097, rule capped.",
+              "0.9538"
+            ],
+            [
+              "2020",
+              "max(corporate targeting 0.23664122, additional targeting 0.95384615) = 0.9538; additional ceiling EUR 48387.097, rule capped.",
+              "0.9538"
+            ],
+            [
+              "2021",
+              "max(corporate targeting 0.093655589, additional targeting 0.95384615) = 0.9538; additional ceiling EUR 48387.097, rule capped.",
+              "0.9538"
+            ],
+            [
+              "2022",
+              "max(corporate targeting 0.093655589, additional targeting 0.9391435) = 0.9391; additional ceiling EUR 64800, rule capped.",
+              "0.9391"
+            ],
+            [
+              "2023",
+              "max(corporate targeting 0.093655589, additional targeting 0.91759413) = 0.9176; additional ceiling EUR 89806.452, rule capped.",
+              "0.9176"
+            ],
+            [
+              "2024",
+              "max(corporate targeting 0.093655589, additional targeting 0.90639034) = 0.9064; additional ceiling EUR 103277.42, rule capped.",
+              "0.9064"
+            ],
+            [
+              "2025",
+              "max(corporate targeting 0.093655589, additional targeting 0.89882167) = 0.8988; additional ceiling EUR 112567.74, rule capped.",
+              "0.8988"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate availability 1, additional-regime availability 1) = 1.0000",
+              "1.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2012",
+              "max(corporate targeting 0.98412698, additional targeting 0.98412698) = 0.9841; additional ceiling EUR 16129.032, rule capped.",
+              "0.9841"
+            ],
+            [
+              "2013-2016",
+              "max(corporate targeting 0.98101266, additional targeting 0.98101266) = 0.9810; additional ceiling EUR 19354.839, rule capped.",
+              "0.9810"
+            ],
+            [
+              "2017-2018",
+              "max(corporate targeting 0.97484277, additional targeting 0.97484277) = 0.9748; additional ceiling EUR 25806.452, rule capped.",
+              "0.9748"
+            ],
+            [
+              "2019-2024",
+              "max(corporate targeting 0.96273292, additional targeting 0.96273292) = 0.9627; additional ceiling EUR 38709.677, rule capped.",
+              "0.9627"
+            ],
+            [
+              "2025",
+              "max(corporate targeting 0.94512195, additional targeting 0.94512195) = 0.9451; additional ceiling EUR 58064.516, rule capped.",
+              "0.9451"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010",
+          "paragraphs": [
+            "Regime IDs: HUN_EVA|HUN_flat_rate_expenses",
+            "Review / evidence: reviewed / official_source_observation",
+            "Selected additional ceiling EUR: 48387.097; selector: additional_forms",
+            "Coding interpretation: Selected: HUN_flat_rate_expenses. Sole entrepreneurs also eligible, with operating-history and activity restrictions. Gross receipts include VAT; ceiling exceeds selected general flat-rate-expense ceiling. General sole-entrepreneur receipts ceiling; exclusive-retail higher ceiling not selected. Prior-year/current-year tests and time apportionment.",
+            "Corporate-menu conditions: EVA, includesKft/Bt;2011 continuity."
+          ],
+          "sources": [
+            "S28af2e5a488d",
+            "S3175eb1e6e86",
+            "S7ebdef13c588",
+            "Sb2d38fdd911f",
+            "Sbe0af63f9a76"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2011",
+          "paragraphs": [
+            "Regime IDs: HUN_EVA|HUN_flat_rate_expenses",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 48387.097; selector: additional_forms",
+            "Coding interpretation: Selected: HUN_flat_rate_expenses. Sole entrepreneurs also eligible, with operating-history and activity restrictions. Gross receipts include VAT; ceiling exceeds selected general flat-rate-expense ceiling. General sole-entrepreneur receipts ceiling; exclusive-retail higher ceiling not selected. Prior-year/current-year tests and time apportionment.",
+            "Corporate-menu conditions: EVA, includesKft/Bt;2011 continuity."
+          ],
+          "sources": [
+            "S28af2e5a488d",
+            "S3175eb1e6e86",
+            "S7ebdef13c588",
+            "Sb2d38fdd911f",
+            "Sbe0af63f9a76"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2012",
+          "paragraphs": [
+            "Regime IDs: HUN_EVA|HUN_flat_rate_expenses",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 48387.097; selector: additional_forms",
+            "Coding interpretation: Selected: HUN_flat_rate_expenses. Higher than personal flat-rate ceiling; VAT-inclusive receipts. Ordinary status ends after ceiling exceeded. General sole-entrepreneur receipts ceiling; exclusive-retail higher ceiling not selected. Prior-year/current-year tests and time apportionment.",
+            "Corporate-menu conditions: EVA corporate-compatible entry; KATA6m/12m triggers are excess-tax thresholds, not entry ceilings. KIVA wider.2017-18 continuity."
+          ],
+          "sources": [
+            "S28af2e5a488d",
+            "S6385891853f7",
+            "S7ebdef13c588",
+            "Sb2d38fdd911f",
+            "Sbe0af63f9a76"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2013-2016",
+          "paragraphs": [
+            "Regime IDs: HUN_EVA|HUN_old_KATA|HUN_flat_rate_expenses",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 48387.097; selector: additional_forms",
+            "Coding interpretation: Selected: HUN_flat_rate_expenses. Higher than personal flat-rate ceiling; VAT-inclusive receipts. Ordinary status ends after ceiling exceeded. Sole entrepreneurs and specified natural-person-owned partnerships. Monthly lump sum plus 40% on receipts above breakpoint. No gross-receipts eligibility ceiling. General sole-entrepreneur receipts ceiling; exclusive-retail higher ceiling not selected. Prior-year/current-year tests and time apportionment.",
+            "Corporate-menu conditions: EVA corporate-compatible entry; KATA6m/12m triggers are excess-tax thresholds, not entry ceilings. KIVA wider.2017-18 continuity."
+          ],
+          "sources": [
+            "S240f1d534e6e",
+            "S28af2e5a488d",
+            "S48269f1bae60",
+            "S6385891853f7",
+            "S7ebdef13c588",
+            "Sb2d38fdd911f",
+            "Sbe0af63f9a76"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2017-2018",
+          "paragraphs": [
+            "Regime IDs: HUN_EVA|HUN_old_KATA|HUN_flat_rate_expenses",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 48387.097; selector: additional_forms",
+            "Coding interpretation: Selected: HUN_flat_rate_expenses. Higher than personal flat-rate ceiling; VAT-inclusive receipts. Ordinary status ends after ceiling exceeded. Receipts breakpoint changes, not eligibility ceiling; later payer-concentration surcharge is not a hard revenue exit. General sole-entrepreneur receipts ceiling; exclusive-retail higher ceiling not selected. Prior-year/current-year tests and time apportionment.",
+            "Corporate-menu conditions: EVA corporate-compatible entry; KATA6m/12m triggers are excess-tax thresholds, not entry ceilings. KIVA wider.2017-18 continuity."
+          ],
+          "sources": [
+            "S28af2e5a488d",
+            "S478ac0217ca4",
+            "S516327744d9c",
+            "S6385891853f7",
+            "S7ebdef13c588",
+            "Sb2d38fdd911f",
+            "Sbe0af63f9a76"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2019",
+          "paragraphs": [
+            "Regime IDs: HUN_EVA|HUN_old_KATA|HUN_flat_rate_expenses",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 48387.097; selector: additional_forms",
+            "Coding interpretation: Selected: HUN_flat_rate_expenses. Incumbents retained after last election December2018; repeal January2020. Closed entry does not waive ceiling. Receipts breakpoint changes, not eligibility ceiling; later payer-concentration surcharge is not a hard revenue exit. General sole-entrepreneur receipts ceiling; exclusive-retail higher ceiling not selected. Prior-year/current-year tests and time apportionment.",
+            "Corporate-menu conditions: Operative corporate EVA incumbent ceiling, includingKft/Bt. Sections2(4)-(5):30m statutory revenue, including VAT where prescribed; section3(1)(c):status ends day after exceeding ceiling. Section24 closes elections after20Dec2018, not incumbent entitlement. Repeal effective1Jan2020. Minimum applicable ordinary ceiling includes incumbents, so EVA30m rather than wider KIVA1bn; not a KATA excess-rate breakpoint."
+          ],
+          "sources": [
+            "S28af2e5a488d",
+            "S478ac0217ca4",
+            "S516327744d9c",
+            "S7ebdef13c588",
+            "Sbe0af63f9a76"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2020",
+          "paragraphs": [
+            "Regime IDs: HUN_old_KATA|HUN_flat_rate_expenses",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 48387.097; selector: additional_forms",
+            "Coding interpretation: Selected: HUN_flat_rate_expenses. Receipts breakpoint changes, not eligibility ceiling; later payer-concentration surcharge is not a hard revenue exit. General sole-entrepreneur receipts ceiling; exclusive-retail higher ceiling not selected. Prior-year/current-year tests and time apportionment.",
+            "Corporate-menu conditions: KIVA corporate-compatible revenue AND balance-sheet entry ceiling plus<=50 employees. EVA remained operative for incumbents in2019 at30m, but was repealed1Jan2020; this2020 ceiling is the minimum applicable remaining ordinary regime ceiling."
+          ],
+          "sources": [
+            "S478ac0217ca4",
+            "S516327744d9c",
+            "S7ebdef13c588",
+            "S96c4a61f27c1",
+            "Sae6b954cfe8f",
+            "Sbe0af63f9a76"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2021",
+          "paragraphs": [
+            "Regime IDs: HUN_old_KATA|HUN_flat_rate_expenses",
+            "Review / evidence: reviewed / official_source_observation",
+            "Selected additional ceiling EUR: 48387.097; selector: additional_forms",
+            "Coding interpretation: Selected: HUN_flat_rate_expenses. Receipts breakpoint changes, not eligibility ceiling; later payer-concentration surcharge is not a hard revenue exit. General sole-entrepreneur receipts ceiling; exclusive-retail higher ceiling not selected. Prior-year/current-year tests and time apportionment.",
+            "Corporate-menu conditions: KIVA bundled payroll/cash-flow base, not conventional profit tax. Revenue AND assets ceiling AND <=50 entry employees; related-party aggregation. EVA no longer operative from2020."
+          ],
+          "sources": [
+            "S478ac0217ca4",
+            "S516327744d9c",
+            "S7ebdef13c588",
+            "Sbe0af63f9a76",
+            "Sc47afbb55d82"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2022",
+          "paragraphs": [
+            "Regime IDs: HUN_flat_rate_expenses|HUN_new_KATA",
+            "Review / evidence: reviewed / official_dated_sources_full_year_entitlement_cohort_adjudication",
+            "Selected additional ceiling EUR: 64800; selector: additional_forms",
+            "Coding interpretation: Minimum across the full ordinary menu not resolved. Smaller ordinary entry test: prior-2021 receipts <=20088000; current-2022 ceiling 24000000. September former-KATA transition waives prior-year test for specified taxpayers; not a fabricated common ceiling. Operative from 1 September 2022; full-time sole entrepreneurs, generally no business payers except taxi exception. HUF18m excess-receipts rate breakpoint is NOT an eligibility ceiling. GAPS: Two different turnover test years and September KATA transition; do not force a single reviewed common 2022 ceiling. Parent adjudication: Minimum ordinary full-year receipts test governing an operative2022 cohort: HUF20088000 on2021 receipts, alongside the HUF24000000 forecast2022 test. The former-KATA transition waives the prior-year test for a specified cohort; it does not erase ordinary full-year eligibility. Not a universal ceiling on2022 receipts and not an invented annualization of a part-year limit. See IRINA_FINAL_ADJUDICATION_20261109.txt for source locators and qualifications.",
+            "Corporate-menu conditions: KIVA bundled payroll/cash-flow base, not conventional profit tax. Revenue AND assets ceiling AND <=50 entry employees; related-party aggregation. EVA no longer operative from2020."
+          ],
+          "sources": [
+            "S32c1bb635638",
+            "S41d0569762c0",
+            "S516327744d9c",
+            "S6e0decebda7e",
+            "Sed10ea401616",
+            "Sf4223f1b5ecc"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2023",
+          "paragraphs": [
+            "Regime IDs: HUN_flat_rate_expenses|HUN_new_KATA",
+            "Review / evidence: reviewed / official_source_observation",
+            "Selected additional ceiling EUR: 89806.452; selector: additional_forms",
+            "Coding interpretation: Selected: HUN_flat_rate_expenses. General ceiling: ten times annual Jan1 minimum wage. Previous-year test removed from 2023. Exclusive retail has higher ceiling. Do not use midyear wage change. Operative from 1 September 2022; full-time sole entrepreneurs, generally no business payers except taxi exception. HUF18m excess-receipts rate breakpoint is NOT an eligibility ceiling.",
+            "Corporate-menu conditions: KIVA bundled payroll/cash-flow base, not conventional profit tax. Revenue AND assets ceiling AND <=50 entry employees; related-party aggregation. EVA no longer operative from2020."
+          ],
+          "sources": [
+            "S32c1bb635638",
+            "S41d0569762c0",
+            "S516327744d9c",
+            "Sb2506e862733",
+            "Sc62b7f0c87a4",
+            "Sf4223f1b5ecc"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2024",
+          "paragraphs": [
+            "Regime IDs: HUN_flat_rate_expenses|HUN_new_KATA",
+            "Review / evidence: reviewed / official_source_observation",
+            "Selected additional ceiling EUR: 103277.42; selector: additional_forms",
+            "Coding interpretation: Selected: HUN_flat_rate_expenses. General ceiling: ten times annual Jan1 minimum wage. Previous-year test removed from 2023. Exclusive retail has higher ceiling. Do not use midyear wage change. Operative from 1 September 2022; full-time sole entrepreneurs, generally no business payers except taxi exception. HUF18m excess-receipts rate breakpoint is NOT an eligibility ceiling.",
+            "Corporate-menu conditions: KIVA bundled payroll/cash-flow base, not conventional profit tax. Revenue AND assets ceiling AND <=50 entry employees; related-party aggregation. EVA no longer operative from2020."
+          ],
+          "sources": [
+            "S32c1bb635638",
+            "S41d0569762c0",
+            "S516327744d9c",
+            "Sc62b7f0c87a4",
+            "Sf4223f1b5ecc"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: HUN_flat_rate_expenses|HUN_new_KATA",
+            "Review / evidence: reviewed / official_source_observation",
+            "Selected additional ceiling EUR: 112567.74; selector: additional_forms",
+            "Coding interpretation: Selected: HUN_flat_rate_expenses. General ceiling: ten times annual Jan1 minimum wage. Previous-year test removed from 2023. Exclusive retail has higher ceiling. Do not use midyear wage change. Operative from 1 September 2022; full-time sole entrepreneurs, generally no business payers except taxi exception. HUF18m excess-receipts rate breakpoint is NOT an eligibility ceiling.",
+            "Corporate-menu conditions: KIVA bundled payroll/cash-flow base, not conventional profit tax. Revenue AND assets ceiling AND <=50 entry employees; related-party aggregation. EVA no longer operative from2020."
+          ],
+          "sources": [
+            "S32c1bb635638",
+            "S41d0569762c0",
+            "S516327744d9c",
+            "S6185b405cd6f",
+            "Sc62b7f0c87a4",
+            "Sf4223f1b5ecc"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010",
+          "paragraphs": [
+            "Eligible forms: sole entrepreneur; eligible entities/partnerships also in corporate baseline; natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 15000000 / HUF / capped",
+            "Status: reviewed / official_source_observation"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2011-2012",
+          "paragraphs": [
+            "Eligible forms: sole entrepreneur; eligible entities/partnerships also in corporate baseline; natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 15000000 / HUF / capped",
+            "Status: reviewed / official_anchors_continuity"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2013-2019",
+          "paragraphs": [
+            "Eligible forms: sole entrepreneur; eligible entities/partnerships also in corporate baseline; sole entrepreneur; individual company; natural-person-only Bt/Kkt; natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 15000000 / HUF / capped",
+            "Status: reviewed / official_anchors_continuity"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2020",
+          "paragraphs": [
+            "Eligible forms: sole entrepreneur; individual company; natural-person-only Bt/Kkt; natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 15000000 / HUF / capped",
+            "Status: reviewed / official_anchors_continuity"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2021",
+          "paragraphs": [
+            "Eligible forms: sole entrepreneur; individual company; natural-person-only Bt/Kkt; natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 15000000 / HUF / capped",
+            "Status: reviewed / official_source_observation"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2022",
+          "paragraphs": [
+            "Eligible forms: natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 20088000 / HUF / capped",
+            "Status: reviewed / official_dated_sources_full_year_entitlement_cohort_adjudication"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2023",
+          "paragraphs": [
+            "Eligible forms: natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 27840000 / HUF / capped",
+            "Status: reviewed / official_source_observation"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2024",
+          "paragraphs": [
+            "Eligible forms: natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 32016000 / HUF / capped",
+            "Status: reviewed / official_source_observation"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2025",
+          "paragraphs": [
+            "Eligible forms: natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 34896000 / HUF / capped",
+            "Status: reviewed / official_source_observation"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010-2012",
+          "paragraphs": [
+            "Regime IDs: HUN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 16129.032; selector: equal_scores",
+            "Coding interpretation: Selected: HUN_domestic_VAT. Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility. Frozen corporate comparison: same_general_menu_not_legal_form_effect.",
+            "Corporate-menu conditions: Judgment quotes historical national law; carryback to2010 inferred."
+          ],
+          "sources": [
+            "S81030c84c5a1"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2013-2016",
+          "paragraphs": [
+            "Regime IDs: HUN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 19354.839; selector: equal_scores",
+            "Coding interpretation: Selected: HUN_domestic_VAT. Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility. Frozen corporate comparison: same_general_menu_not_legal_form_effect.",
+            "Corporate-menu conditions: 2013 commencement explicit; continuation inferred."
+          ],
+          "sources": [
+            "S81030c84c5a1"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2017",
+          "paragraphs": [
+            "Regime IDs: HUN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 25806.452; selector: equal_scores",
+            "Coding interpretation: Selected: HUN_domestic_VAT. Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility. Frozen corporate comparison: same_general_menu_not_legal_form_effect.",
+            "Corporate-menu conditions: Commission pre2018 table and2018 national anchor."
+          ],
+          "sources": [
+            "S7545851c4b4d",
+            "S81030c84c5a1",
+            "S8acd9cc908cb"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2018",
+          "paragraphs": [
+            "Regime IDs: HUN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 25806.452; selector: equal_scores",
+            "Coding interpretation: Selected: HUN_domestic_VAT. Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility. Frozen corporate comparison: same_general_menu_not_legal_form_effect.",
+            "Corporate-menu conditions: See source for additional statutory conditions.; prior/current calendar years; Inherited dated field; 2018 old value explicitly stated in December 2018 notice"
+          ],
+          "sources": [
+            "S7545851c4b4d",
+            "S81030c84c5a1",
+            "S8acd9cc908cb"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2019-2023",
+          "paragraphs": [
+            "Regime IDs: HUN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 38709.677; selector: equal_scores",
+            "Coding interpretation: Selected: HUN_domestic_VAT. Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility. Frozen corporate comparison: same_general_menu_not_legal_form_effect.",
+            "Corporate-menu conditions: See source for additional statutory conditions.; prior/current calendar years; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually"
+          ],
+          "sources": [
+            "S7545851c4b4d",
+            "S81030c84c5a1",
+            "Sbc4be7299d86"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2024",
+          "paragraphs": [
+            "Regime IDs: HUN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 38709.677; selector: equal_scores",
+            "Coding interpretation: Selected: HUN_domestic_VAT. Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility. Frozen corporate comparison: same_general_menu_not_legal_form_effect.",
+            "Corporate-menu conditions: See source for additional statutory conditions.; calendar-year turnover; Inherited dated field; old threshold explicitly identified in 2025 notice"
+          ],
+          "sources": [
+            "S7545851c4b4d",
+            "S81030c84c5a1",
+            "Sbc4be7299d86"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: HUN_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 58064.516; selector: equal_scores",
+            "Coding interpretation: Selected: HUN_domestic_VAT. Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility. Frozen corporate comparison: same_general_menu_not_legal_form_effect.",
+            "Corporate-menu conditions: Retrospective effect; election deadline 28 February 2025.; See source for additional statutory conditions.; prior actual AND current expected/actual calendar-year turnover; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31"
+          ],
+          "sources": [
+            "S81030c84c5a1",
+            "Sbc4be7299d86"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010-2012",
+          "paragraphs": [
+            "Eligible forms: domestic natural/legal taxable persons; eligible unincorporated businesses",
+            "Availability / ceiling / currency / ceiling type: 1 / 5000000 / HUF / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2013-2016",
+          "paragraphs": [
+            "Eligible forms: domestic natural/legal taxable persons; eligible unincorporated businesses",
+            "Availability / ceiling / currency / ceiling type: 1 / 6000000 / HUF / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2017-2018",
+          "paragraphs": [
+            "Eligible forms: domestic natural/legal taxable persons; eligible unincorporated businesses",
+            "Availability / ceiling / currency / ceiling type: 1 / 8000000 / HUF / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2019-2024",
+          "paragraphs": [
+            "Eligible forms: domestic natural/legal taxable persons; eligible unincorporated businesses",
+            "Availability / ceiling / currency / ceiling type: 1 / 12000000 / HUF / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2025",
+          "paragraphs": [
+            "Eligible forms: domestic natural/legal taxable persons; eligible unincorporated businesses",
+            "Availability / ceiling / currency / ceiling type: 1 / 18000000 / HUF / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2025",
+          "paragraphs": [
+            "Value: 1; status: inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "Accounting Act96(1): simplified annual-report entities do not prepare separate management/business report. Distinct from abridged financial statements."
+          ],
+          "sources": [
+            "Sb5f14ea28707",
+            "S1a04fd3c1184"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "HUN_EVA",
+              "micro",
+              "2010-01-01 to 2011-12-31",
+              "retained",
+              "sole entrepreneur; eligible entities/partnerships also in corporate baseline",
+              "Sole entrepreneurs also eligible, with operating-history and activity restrictions. Gross receipts include VAT; ceiling exceeds selected general flat-rate-expense ceiling."
+            ],
+            [
+              "HUN_EVA",
+              "micro",
+              "2012-01-01 to 2018-12-31",
+              "retained",
+              "sole entrepreneur; eligible entities/partnerships also in corporate baseline",
+              "Higher than personal flat-rate ceiling; VAT-inclusive receipts. Ordinary status ends after ceiling exceeded."
+            ],
+            [
+              "HUN_EVA",
+              "micro",
+              "2019-01-01 to 2019-12-31",
+              "retained",
+              "sole entrepreneur; eligible entities/partnerships also in corporate baseline",
+              "Incumbents retained after last election December2018; repeal January2020. Closed entry does not waive ceiling."
+            ],
+            [
+              "HUN_old_KATA",
+              "micro",
+              "2013-01-01 to 2016-12-31",
+              "retained",
+              "sole entrepreneur; individual company; natural-person-only Bt/Kkt",
+              "Sole entrepreneurs and specified natural-person-owned partnerships. Monthly lump sum plus 40% on receipts above breakpoint. No gross-receipts eligibility ceiling."
+            ],
+            [
+              "HUN_old_KATA",
+              "micro",
+              "2017-01-01 to 2021-12-31",
+              "retained",
+              "sole entrepreneur; individual company; natural-person-only Bt/Kkt",
+              "Receipts breakpoint changes, not eligibility ceiling; later payer-concentration surcharge is not a hard revenue exit."
+            ],
+            [
+              "HUN_flat_rate_expenses",
+              "micro",
+              "2010-01-01 to 2021-12-31",
+              "retained",
+              "natural-person business",
+              "General sole-entrepreneur receipts ceiling; exclusive-retail higher ceiling not selected. Prior-year/current-year tests and time apportionment."
+            ],
+            [
+              "HUN_flat_rate_expenses",
+              "micro",
+              "2022-01-01 to 2022-12-31",
+              "retained",
+              "natural-person business",
+              "Smaller ordinary entry test: prior-2021 receipts <=20088000; current-2022 ceiling 24000000. September former-KATA transition waives prior-year test for specified taxpayers; not a fabricated common ceiling."
+            ],
+            [
+              "HUN_flat_rate_expenses",
+              "micro",
+              "2023-01-01 to 2023-12-31",
+              "retained",
+              "natural-person business",
+              "General ceiling: ten times annual Jan1 minimum wage. Previous-year test removed from 2023. Exclusive retail has higher ceiling. Do not use midyear wage change."
+            ],
+            [
+              "HUN_flat_rate_expenses",
+              "micro",
+              "2024-01-01 to 2024-12-31",
+              "retained",
+              "natural-person business",
+              "General ceiling: ten times annual Jan1 minimum wage. Previous-year test removed from 2023. Exclusive retail has higher ceiling. Do not use midyear wage change."
+            ],
+            [
+              "HUN_flat_rate_expenses",
+              "micro",
+              "2025-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business",
+              "General ceiling: ten times annual Jan1 minimum wage. Previous-year test removed from 2023. Exclusive retail has higher ceiling. Do not use midyear wage change."
+            ],
+            [
+              "HUN_new_KATA",
+              "micro",
+              "2022-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business",
+              "Operative from 1 September 2022; full-time sole entrepreneurs, generally no business payers except taxi exception. HUF18m excess-receipts rate breakpoint is NOT an eligibility ceiling."
+            ],
+            [
+              "HUN_domestic_VAT",
+              "vat",
+              "2010-01-01 to 2012-12-31",
+              "retained",
+              "domestic natural/legal taxable persons; eligible unincorporated businesses",
+              "Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility."
+            ],
+            [
+              "HUN_domestic_VAT",
+              "vat",
+              "2013-01-01 to 2016-12-31",
+              "retained",
+              "domestic natural/legal taxable persons; eligible unincorporated businesses",
+              "Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility."
+            ],
+            [
+              "HUN_domestic_VAT",
+              "vat",
+              "2017-01-01 to 2018-12-31",
+              "retained",
+              "domestic natural/legal taxable persons; eligible unincorporated businesses",
+              "Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility."
+            ],
+            [
+              "HUN_domestic_VAT",
+              "vat",
+              "2019-01-01 to 2024-12-31",
+              "retained",
+              "domestic natural/legal taxable persons; eligible unincorporated businesses",
+              "Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility."
+            ],
+            [
+              "HUN_domestic_VAT",
+              "vat",
+              "2025-01-01 to 2025-12-31",
+              "retained",
+              "domestic natural/legal taxable persons; eligible unincorporated businesses",
+              "Vamos, natural-person trader: general small-business exemption. Higher 2025 HUF18m applies across forms; KATA excess-tax breakpoint is unrelated to VAT eligibility."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S1a04fd3c1184",
+    "S1d9a0f93d621",
+    "S240f1d534e6e",
+    "S28af2e5a488d",
+    "S3175eb1e6e86",
+    "S32c1bb635638",
+    "S34c5086d250b",
+    "S36de1a5aad1f",
+    "S41d0569762c0",
+    "S478ac0217ca4",
+    "S48269f1bae60",
+    "S516327744d9c",
+    "S6185b405cd6f",
+    "S6385891853f7",
+    "S6d3169b1099f",
+    "S6e0decebda7e",
+    "S7545851c4b4d",
+    "S7ebdef13c588",
+    "S81030c84c5a1",
+    "S8acd9cc908cb",
+    "S93734384bb01",
+    "S96c4a61f27c1",
+    "Sa13341d4ebbb",
+    "Sa2a6b5dc10eb",
+    "Sa6e9ab67b239",
+    "Sae6b954cfe8f",
+    "Sb2506e862733",
+    "Sb2d38fdd911f",
+    "Sb5f14ea28707",
+    "Sbc4be7299d86",
+    "Sbe0af63f9a76",
+    "Sc47afbb55d82",
+    "Sc5a3e916d8d7",
+    "Sc62b7f0c87a4",
+    "Sd0852b82fa90",
+    "Sed10ea401616",
+    "Sf4223f1b5ecc"
+  ]
+}

@@ -1,0 +1,1178 @@
+{
+  "iso3": "CZE",
+  "country": "Czech Republic",
+  "title": "Czech Republic: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Czech Republic (CZE). Corporate-compatible: 16 complete annual scores. Broader scope: 16 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7144"
+            ],
+            [
+              2011,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7144"
+            ],
+            [
+              2012,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7144"
+            ],
+            [
+              2013,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7144"
+            ],
+            [
+              2014,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7144"
+            ],
+            [
+              2015,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7144"
+            ],
+            [
+              2016,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7144"
+            ],
+            [
+              2017,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7144"
+            ],
+            [
+              2018,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7144"
+            ],
+            [
+              2019,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7144"
+            ],
+            [
+              2020,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7144"
+            ],
+            [
+              2021,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7343"
+            ],
+            [
+              2022,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9646",
+              "1.0000",
+              "0.4764",
+              "0.4068",
+              "0.7343"
+            ],
+            [
+              2023,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9317",
+              "1.0000",
+              "0.4764",
+              "0.4013",
+              "0.7233"
+            ],
+            [
+              2024,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9317",
+              "1.0000",
+              "0.4764",
+              "0.4013",
+              "0.7233"
+            ],
+            [
+              2025,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9317",
+              "1.0000",
+              "0.4764",
+              "0.4013",
+              "0.7233"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "clip(0 / 20, 0, 1) = 0.0000",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Scoped absence of size-based reduced ordinary central profit-rate schedule; continuity inference supported by annual ordinary-rate series and legal schedule anchors. Fund and pension rates, investment credits excluded.",
+            "Original source IDs: F_CZEC|F_CZEC10|F_OECD"
+          ],
+          "sources": [
+            "S1d9a0f93d621",
+            "S3c02800f2c6b",
+            "S89d33b5ceb7f"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_inference_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Micro means national ordinary non-sector turnover/lump-sum/deemed-income replacement for corporate profits tax.",
+            "Coding interpretation: Accounting-profit CIT base; personal presumptive options in OECD questionnaire are not corporate replacement regimes. Scoped absence inferred from comprehensive base/options and continuity; not annually verified and not universal absence of SME support.",
+            "Original source IDs: F_CZEC|F_CZEC10|F_OECDSME"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S3c02800f2c6b",
+            "S89d33b5ceb7f"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: [not recorded]. Evidence status: not_applicable.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Micro means national ordinary non-sector turnover/lump-sum/deemed-income replacement for corporate profits tax.",
+            "Coding interpretation: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling.",
+            "Original source IDs: F_CZEC|F_CZEC10|F_OECDSME"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S3c02800f2c6b",
+            "S89d33b5ceb7f"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: [not recorded]. Evidence status: not_applicable.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Micro means national ordinary non-sector turnover/lump-sum/deemed-income replacement for corporate profits tax.",
+            "Coding interpretation: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling.",
+            "Original source IDs: F_CZEC|F_CZEC10|F_OECDSME"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S3c02800f2c6b",
+            "S89d33b5ceb7f"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 0",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2022",
+              "1000000 CZK / 27.279 = EUR 36658.235; 1 / (1 + 36658.235 / 1000000) = 0.9646",
+              "0.9646",
+              "0.1608"
+            ],
+            [
+              "2023-2025",
+              "2000000 CZK / 27.279 = EUR 73316.471; 1 / (1 + 73316.471 / 1000000) = 0.9317",
+              "0.9317",
+              "0.1553"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010-2022",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Carryback to 2010 not independently reverified; 2022 transitional exception below.; See source for additional statutory conditions.; domestic rolling 12 months; Inherited dated field; 2022 old-value anchor; sample-start carryback inferred; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: CZE23"
+          ],
+          "sources": [
+            "Scb2b6924dba1"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2023-2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; domestic rolling 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: CZE23|CZE25"
+          ],
+          "sources": [
+            "Scb2b6924dba1",
+            "Sfa6bb7f6eb35"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; calendar-year turnover; crossing ordinarily registers from next January; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31",
+            "Original source IDs: CZE25"
+          ],
+          "sources": [
+            "Sfa6bb7f6eb35"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010-2022",
+          "paragraphs": [
+            "Recorded value: 1000000; unit: CZK. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Carryback to 2010 not independently reverified; 2022 transitional exception below.; See source for additional statutory conditions.; domestic rolling 12 months; Inherited dated field; 2022 old-value anchor; sample-start carryback inferred; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: CZE23"
+          ],
+          "sources": [
+            "Scb2b6924dba1"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2023-2024",
+          "paragraphs": [
+            "Recorded value: 2000000; unit: CZK. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; domestic rolling 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: CZE23|CZE25"
+          ],
+          "sources": [
+            "Scb2b6924dba1",
+            "Sfa6bb7f6eb35"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2025",
+          "paragraphs": [
+            "Recorded value: 2000000; unit: CZK. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; calendar-year turnover; crossing ordinarily registers from next January; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31",
+            "Original source IDs: CZE25"
+          ],
+          "sources": [
+            "Sfa6bb7f6eb35"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010-2022",
+          "paragraphs": [
+            "Recorded value: CZK; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Carryback to 2010 not independently reverified; 2022 transitional exception below.; See source for additional statutory conditions.; domestic rolling 12 months; Inherited dated field; 2022 old-value anchor; sample-start carryback inferred; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: CZE23"
+          ],
+          "sources": [
+            "Scb2b6924dba1"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2023-2024",
+          "paragraphs": [
+            "Recorded value: CZK; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; domestic rolling 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually",
+            "Original source IDs: CZE23|CZE25"
+          ],
+          "sources": [
+            "Scb2b6924dba1",
+            "Sfa6bb7f6eb35"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2025",
+          "paragraphs": [
+            "Recorded value: CZK; unit: ISO_4217_or_statutory_reference_currency. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: See source for additional statutory conditions.; calendar-year turnover; crossing ordinarily registers from next January; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31",
+            "Original source IDs: CZE25"
+          ],
+          "sources": [
+            "Sfa6bb7f6eb35"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Qualifying employer-charge provision available = 1; no amount weighting.",
+              "1.0000",
+              "0.1667"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_classification_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: <=25 employees exempt from headcount-linked disability-quota budget contribution; not a worker hiring subsidy. CLASSIFICATION: broad employer payroll/headcount levy scope; not necessarily an ordinary SSC rate discount. Review separately if parent restricts payroll to SSC.",
+            "Original source IDs: F_CZEP10|F_CZEP"
+          ],
+          "sources": [
+            "S4542e00ce5e2",
+            "Sd04963b45f3c"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Audit rule two_of_three; EUR turnover / EUR assets / employees = 2932658.8 / 1466329.4 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.2543. (0.60*0.25428089 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.4764",
+              "0.4764",
+              "0.0794"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2011 and2014 legal anchors with continuity; gross/net asset measurement break2016.",
+            "Original source IDs: F_CZEA11|F_CZEA14"
+          ],
+          "sources": [
+            "S1af91d0480f1",
+            "Sfcb09b3c3c31"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Unaudited ordinary small/micro companies;2026 threshold changes excluded.2016-25 continuity.",
+            "Original source IDs: CZEA16|F_CZEA"
+          ],
+          "sources": [
+            "S8c5693be8ef2",
+            "Se512e739ffb9"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 80000000; unit: CZK. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2011 and2014 legal anchors with continuity; gross/net asset measurement break2016.",
+            "Original source IDs: F_CZEA11|F_CZEA14"
+          ],
+          "sources": [
+            "S1af91d0480f1",
+            "Sfcb09b3c3c31"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 80000000; unit: CZK. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Unaudited ordinary small/micro companies;2026 threshold changes excluded.2016-25 continuity.",
+            "Original source IDs: CZEA16|F_CZEA"
+          ],
+          "sources": [
+            "S8c5693be8ef2",
+            "Se512e739ffb9"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 40000000; unit: CZK. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2011 and2014 legal anchors with continuity; gross/net asset measurement break2016.",
+            "Original source IDs: F_CZEA11|F_CZEA14"
+          ],
+          "sources": [
+            "S1af91d0480f1",
+            "Sfcb09b3c3c31"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 40000000; unit: CZK. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Unaudited ordinary small/micro companies;2026 threshold changes excluded.2016-25 continuity.",
+            "Original source IDs: CZEA16|F_CZEA"
+          ],
+          "sources": [
+            "S8c5693be8ef2",
+            "Se512e739ffb9"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2011 and2014 legal anchors with continuity; gross/net asset measurement break2016.",
+            "Original source IDs: F_CZEA11|F_CZEA14"
+          ],
+          "sources": [
+            "S1af91d0480f1",
+            "Sfcb09b3c3c31"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Unaudited ordinary small/micro companies;2026 threshold changes excluded.2016-25 continuity.",
+            "Original source IDs: CZEA16|F_CZEA"
+          ],
+          "sources": [
+            "S8c5693be8ef2",
+            "Se512e739ffb9"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010-2015",
+          "paragraphs": [
+            "Recorded value: CZK; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2011 and2014 legal anchors with continuity; gross/net asset measurement break2016.",
+            "Original source IDs: F_CZEA11|F_CZEA14"
+          ],
+          "sources": [
+            "S1af91d0480f1",
+            "Sfcb09b3c3c31"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2016-2025",
+          "paragraphs": [
+            "Recorded value: CZK; unit: ISO_4217_or_statutory_reference_currency. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Unaudited ordinary small/micro companies;2026 threshold changes excluded.2016-25 continuity.",
+            "Original source IDs: CZEA16|F_CZEA"
+          ],
+          "sources": [
+            "S8c5693be8ef2",
+            "Se512e739ffb9"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010-2015",
+          "paragraphs": [
+            "Recorded value: Mandatory audit if >=2 of3 reached/exceeded in current AND preceding year for sro; joint-stock >=1. Assets measured GROSS before2016.; unit: legal_joint_rule. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: 2011 and2014 legal anchors with continuity; gross/net asset measurement break2016.",
+            "Original source IDs: F_CZEA11|F_CZEA14"
+          ],
+          "sources": [
+            "S1af91d0480f1",
+            "Sfcb09b3c3c31"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2016-2025",
+          "paragraphs": [
+            "Recorded value: Mandatory audit for small sro if >=2 of3 reached/exceeded in current AND previous year; small joint-stock >=1 of3; micro normally exempt; exclude PIEs.; unit: legal_joint_rule. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes.",
+            "Coding interpretation: Unaudited ordinary small/micro companies;2026 threshold changes excluded.2016-25 continuity.",
+            "Original source IDs: CZEA16|F_CZEA"
+          ],
+          "sources": [
+            "S8c5693be8ef2",
+            "Se512e739ffb9"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: Size-based abbreviated financial statements or reduced statement set.",
+            "Coding interpretation: Unaudited sro may use abridged statements; separately annual management report only required for audited companies. Joint-stock abridgement excluded in old law.",
+            "Original source IDs: F_CZEA11|F_CZEA14"
+          ],
+          "sources": [
+            "S1af91d0480f1",
+            "Sfcb09b3c3c31"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: Size-based abbreviated financial statements or reduced statement set.",
+            "Coding interpretation: Unaudited small/micro abridged balance sheet; P&L scope differs by legal form.",
+            "Original source IDs: CZEA16|F_CZEA"
+          ],
+          "sources": [
+            "S8c5693be8ef2",
+            "Se512e739ffb9"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: Size-based less frequent tax return filing; not merely instalment/payment relief.",
+            "Coding interpretation: Small registered domestic companies can file VAT quarterly; historical10m threshold,15m from2025. New registrants and groups restricted.",
+            "Original source IDs: F_CZEF10|F_CZEF14|CZE25"
+          ],
+          "sources": [
+            "S6a5314b96912",
+            "S7e66dfeed5e1",
+            "Sfa6bb7f6eb35"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_primary.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: Size-based less frequent tax return filing; not merely instalment/payment relief.",
+            "Coding interpretation: Quarterly VAT filing up toCZK15m prior-year turnover with registration restrictions.",
+            "Original source IDs: CZE25"
+          ],
+          "sources": [
+            "Sfa6bb7f6eb35"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_inference_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; excludes sector-only and individual-only regimes. Parameter definition: General small-corporation cash-based VAT liability or cash-income profit-tax recognition; not necessarily cash statutory accounts. Excludes sector-only schemes and duplicate micro-regime receipt records.",
+            "Coding interpretation: Ordinary corporations must use accrual accounting; comparative VAT guide explicitly reports no cash scheme. Scoped continuity, not annually verified.2016 simple accounts for selected nonprofits are outside ordinary corporate scope.",
+            "Original source IDs: F_CZEA11|F_CZEA14|F_CZECASHCOMP|F_OECDSME"
+          ],
+          "sources": [
+            "S1af91d0480f1",
+            "S34c5086d250b",
+            "S8de8e1baf789",
+            "Sfcb09b3c3c31"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010-2015",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Mandatory audit if >=2 of3 reached/exceeded in current AND preceding year for sro; joint-stock >=1. Assets measured GROSS before2016. 2011 and2014 legal anchors with continuity; gross/net asset measurement break2016. Non-size and filing conditions assumed satisfied; stable profile across statutory look-back periods. Not an actual population eligibility share."
+          ],
+          "sources": [
+            "Sfcb09b3c3c31",
+            "S1af91d0480f1"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2016-2025",
+          "paragraphs": [
+            "Rule: two_of_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: Mandatory audit for small sro if >=2 of3 reached/exceeded in current AND previous year; small joint-stock >=1 of3; micro normally exempt; exclude PIEs. Unaudited ordinary small/micro companies;2026 threshold changes excluded.2016-25 continuity. Non-size and filing conditions assumed satisfied; stable profile across statutory look-back periods. Not an actual population eligibility share."
+          ],
+          "sources": [
+            "S8c5693be8ef2",
+            "Se512e739ffb9"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2020",
+              "max(corporate targeting 0, additional targeting 0.84510053) = 0.8451; additional ceiling EUR 183291.18, rule capped.",
+              "0.8451"
+            ],
+            [
+              "2021-2022",
+              "max(corporate targeting 0, additional targeting 0.96463807) = 0.9646; additional ceiling EUR 36658.235, rule capped.",
+              "0.9646"
+            ],
+            [
+              "2023-2025",
+              "max(corporate targeting 0, additional targeting 0.93169166) = 0.9317; additional ceiling EUR 73316.471, rule capped.",
+              "0.9317"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate availability 0, additional-regime availability 1) = 1.0000",
+              "1.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2022",
+              "max(corporate targeting 0.96463807, additional targeting 0.96463807) = 0.9646; additional ceiling EUR 36658.235, rule capped.",
+              "0.9646"
+            ],
+            [
+              "2023-2025",
+              "max(corporate targeting 0.93169166, additional targeting 0.93169166) = 0.9317; additional ceiling EUR 73316.471, rule capped.",
+              "0.9317"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010-2015, 2018-2020",
+          "paragraphs": [
+            "Regime IDs: CZE_percentage_expenses|CZE_agreed_flat_tax",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 183291.18; selector: additional_forms",
+            "Coding interpretation: Selected: CZE_agreed_flat_tax. Section 7(7) expense percentages replace actual costs. Expense maxima do not end eligibility. No fabricated turnover cap. Section 7a agreed lump-sum tax. Each of preceding three years <=CZK5m. Application and administrative agreement; employment restrictions relaxed in 2017. 2010-15 continuity between 2006 enactment explanation and 2016 guidance, not annual observations.",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S33624b9b841d",
+            "S34c5086d250b",
+            "S3c02800f2c6b",
+            "S5e1f37cea445",
+            "S6b0b99605f8b",
+            "S89d33b5ceb7f",
+            "Sb20f48cd9050",
+            "Scc79fe2defa3"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2016-2017",
+          "paragraphs": [
+            "Regime IDs: CZE_percentage_expenses|CZE_agreed_flat_tax",
+            "Review / evidence: reviewed / official_source_observation",
+            "Selected additional ceiling EUR: 183291.18; selector: additional_forms",
+            "Coding interpretation: Selected: CZE_agreed_flat_tax. Section 7(7) expense percentages replace actual costs. Expense maxima do not end eligibility. No fabricated turnover cap. Section 7a agreed lump-sum tax. Each of preceding three years <=CZK5m. Application and administrative agreement; employment restrictions relaxed in 2017. 2010-15 continuity between 2006 enactment explanation and 2016 guidance, not annual observations.",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S33624b9b841d",
+            "S34c5086d250b",
+            "S3c02800f2c6b",
+            "S5e1f37cea445",
+            "S6b0b99605f8b",
+            "S89d33b5ceb7f",
+            "Sb20f48cd9050",
+            "Scc79fe2defa3"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2021-2022",
+          "paragraphs": [
+            "Regime IDs: CZE_percentage_expenses|CZE_new_flat_tax",
+            "Review / evidence: reviewed / official_source_observation",
+            "Selected additional ceiling EUR: 36658.235; selector: additional_forms",
+            "Coding interpretation: Selected: CZE_new_flat_tax. Section 7(7) expense percentages replace actual costs. Expense maxima do not end eligibility. No fabricated turnover cap. New flat-tax regime introduced January 2021; non-VAT business and personal/partnership restrictions. Own-account contributions are not employer relief.",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S3c02800f2c6b",
+            "S49946a6500fb",
+            "S5e1f37cea445",
+            "S89d33b5ceb7f",
+            "Scc79fe2defa3",
+            "Sea96331a4fa5"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2023, 2025",
+          "paragraphs": [
+            "Regime IDs: CZE_percentage_expenses|CZE_new_flat_tax",
+            "Review / evidence: reviewed / official_source_observation",
+            "Selected additional ceiling EUR: 73316.471; selector: additional_forms",
+            "Coding interpretation: Selected: CZE_new_flat_tax. Section 7(7) expense percentages replace actual costs. Expense maxima do not end eligibility. No fabricated turnover cap. Overall receipts ceiling CZK2m. CZK1m and CZK1.5m payment-band boundaries are not separate eligibility ceilings.",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S3c02800f2c6b",
+            "S49946a6500fb",
+            "S5e1f37cea445",
+            "S89d33b5ceb7f",
+            "Scc79fe2defa3",
+            "Sea96331a4fa5"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2024",
+          "paragraphs": [
+            "Regime IDs: CZE_percentage_expenses|CZE_new_flat_tax",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 73316.471; selector: additional_forms",
+            "Coding interpretation: Selected: CZE_new_flat_tax. Section 7(7) expense percentages replace actual costs. Expense maxima do not end eligibility. No fabricated turnover cap. Overall receipts ceiling CZK2m. CZK1m and CZK1.5m payment-band boundaries are not separate eligibility ceilings.",
+            "Corporate-menu conditions: Not applicable within documented corporate regime scope: availability0; no zero monetary ceiling."
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S3c02800f2c6b",
+            "S49946a6500fb",
+            "S5e1f37cea445",
+            "S89d33b5ceb7f",
+            "Scc79fe2defa3",
+            "Sea96331a4fa5"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010-2015, 2018-2020",
+          "paragraphs": [
+            "Eligible forms: natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 5000000 / CZK / capped",
+            "Status: reviewed / official_anchors_continuity"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2016-2017",
+          "paragraphs": [
+            "Eligible forms: natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 5000000 / CZK / capped",
+            "Status: reviewed / official_source_observation"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2021-2022",
+          "paragraphs": [
+            "Eligible forms: natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 1000000 / CZK / capped",
+            "Status: reviewed / official_source_observation"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2023, 2025",
+          "paragraphs": [
+            "Eligible forms: natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / CZK / capped",
+            "Status: reviewed / official_source_observation"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2024",
+          "paragraphs": [
+            "Eligible forms: natural-person business",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / CZK / capped",
+            "Status: reviewed / official_anchors_continuity"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010-2022",
+          "paragraphs": [
+            "Regime IDs: CZE_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 36658.235; selector: equal_scores",
+            "Coding interpretation: Selected: CZE_domestic_VAT. December 2022 transitional registration relief is not a general 2022 CZK2m exemption; earliest deregistration 1 January 2023. 2025 calendar-year and accelerated-entry rules do not create a new natural-person menu. Frozen corporate comparison: same_general_menu_not_legal_form_effect.",
+            "Corporate-menu conditions: Carryback to 2010 not independently reverified; 2022 transitional exception below.; See source for additional statutory conditions.; domestic rolling 12 months; Inherited dated field; 2022 old-value anchor; sample-start carryback inferred; continuity between legal anchors inferred, not separately verified annually"
+          ],
+          "sources": [
+            "Scb2b6924dba1"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2023-2024",
+          "paragraphs": [
+            "Regime IDs: CZE_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 73316.471; selector: equal_scores",
+            "Coding interpretation: Selected: CZE_domestic_VAT. December 2022 transitional registration relief is not a general 2022 CZK2m exemption; earliest deregistration 1 January 2023. 2025 calendar-year and accelerated-entry rules do not create a new natural-person menu. Frozen corporate comparison: same_general_menu_not_legal_form_effect.",
+            "Corporate-menu conditions: See source for additional statutory conditions.; domestic rolling 12 months; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31; continuity between legal anchors inferred, not separately verified annually"
+          ],
+          "sources": [
+            "Scb2b6924dba1",
+            "Sfa6bb7f6eb35"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: CZE_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 73316.471; selector: equal_scores",
+            "Coding interpretation: Selected: CZE_domestic_VAT. December 2022 transitional registration relief is not a general 2022 CZK2m exemption; earliest deregistration 1 January 2023. 2025 calendar-year and accelerated-entry rules do not create a new natural-person menu. Frozen corporate comparison: same_general_menu_not_legal_form_effect.",
+            "Corporate-menu conditions: See source for additional statutory conditions.; calendar-year turnover; crossing ordinarily registers from next January; Inherited dated field; explicit_effective_date; end clipped to next reviewed change or 2025-12-31"
+          ],
+          "sources": [
+            "Scb2b6924dba1",
+            "Sfa6bb7f6eb35"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010-2022",
+          "paragraphs": [
+            "Eligible forms: domestic natural/legal taxable persons; eligible unincorporated businesses",
+            "Availability / ceiling / currency / ceiling type: 1 / 1000000 / CZK / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2023-2025",
+          "paragraphs": [
+            "Eligible forms: domestic natural/legal taxable persons; eligible unincorporated businesses",
+            "Availability / ceiling / currency / ceiling type: 1 / 2000000 / CZK / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2015",
+          "paragraphs": [
+            "Value: 1; status: inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "Unaudited sro may use abridged statements; separately annual management report only required for audited companies. Joint-stock abridgement excluded in old law."
+          ],
+          "sources": [
+            "Sfcb09b3c3c31",
+            "S1af91d0480f1"
+          ]
+        },
+        {
+          "title": "Unscored other administrative relief | 2016-2025",
+          "paragraphs": [
+            "Value: 1; status: inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "Unaudited small/micro exemption from separate annual management report; distinct from financial statement abridgement."
+          ],
+          "sources": [
+            "S8c5693be8ef2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "CZE_percentage_expenses",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business",
+              "Section 7(7) expense percentages replace actual costs. Expense maxima do not end eligibility. No fabricated turnover cap."
+            ],
+            [
+              "CZE_agreed_flat_tax",
+              "micro",
+              "2010-01-01 to 2020-12-31",
+              "retained",
+              "natural-person business",
+              "Section 7a agreed lump-sum tax. Each of preceding three years <=CZK5m. Application and administrative agreement; employment restrictions relaxed in 2017. 2010-15 continuity between 2006 enactment explanation and 2016 guidance, not annual observations."
+            ],
+            [
+              "CZE_new_flat_tax",
+              "micro",
+              "2021-01-01 to 2022-12-31",
+              "retained",
+              "natural-person business",
+              "New flat-tax regime introduced January 2021; non-VAT business and personal/partnership restrictions. Own-account contributions are not employer relief."
+            ],
+            [
+              "CZE_new_flat_tax",
+              "micro",
+              "2023-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business",
+              "Overall receipts ceiling CZK2m. CZK1m and CZK1.5m payment-band boundaries are not separate eligibility ceilings."
+            ],
+            [
+              "CZE_domestic_VAT",
+              "vat",
+              "2010-01-01 to 2022-12-31",
+              "retained",
+              "domestic natural/legal taxable persons; eligible unincorporated businesses",
+              "December 2022 transitional registration relief is not a general 2022 CZK2m exemption; earliest deregistration 1 January 2023. 2025 calendar-year and accelerated-entry rules do not create a new natural-person menu."
+            ],
+            [
+              "CZE_domestic_VAT",
+              "vat",
+              "2023-01-01 to 2025-12-31",
+              "retained",
+              "domestic natural/legal taxable persons; eligible unincorporated businesses",
+              "December 2022 transitional registration relief is not a general 2022 CZK2m exemption; earliest deregistration 1 January 2023. 2025 calendar-year and accelerated-entry rules do not create a new natural-person menu."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S1af91d0480f1",
+    "S1d9a0f93d621",
+    "S33624b9b841d",
+    "S34c5086d250b",
+    "S3c02800f2c6b",
+    "S4542e00ce5e2",
+    "S49946a6500fb",
+    "S5e1f37cea445",
+    "S6a5314b96912",
+    "S6b0b99605f8b",
+    "S7e66dfeed5e1",
+    "S89d33b5ceb7f",
+    "S8c5693be8ef2",
+    "S8de8e1baf789",
+    "Sb20f48cd9050",
+    "Scb2b6924dba1",
+    "Scc79fe2defa3",
+    "Sd04963b45f3c",
+    "Se512e739ffb9",
+    "Sea96331a4fa5",
+    "Sfa6bb7f6eb35",
+    "Sfcb09b3c3c31"
+  ]
+}

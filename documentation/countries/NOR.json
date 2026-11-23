@@ -1,0 +1,1629 @@
+{
+  "iso3": "NOR",
+  "country": "Norway",
+  "title": "Norway: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Norway (NOR). Corporate-compatible: 16 complete annual scores. Broader scope: 16 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.3158",
+              "0.2184",
+              "0.2184"
+            ],
+            [
+              2011,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.7210",
+              "0.2859",
+              "0.2859"
+            ],
+            [
+              2012,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.7210",
+              "0.2859",
+              "0.2859"
+            ],
+            [
+              2013,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.7210",
+              "0.2859",
+              "0.2859"
+            ],
+            [
+              2014,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.7210",
+              "0.2859",
+              "0.2859"
+            ],
+            [
+              2015,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.7210",
+              "0.2859",
+              "0.2859"
+            ],
+            [
+              2016,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.7210",
+              "0.2859",
+              "0.2859"
+            ],
+            [
+              2017,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.7210",
+              "0.2859",
+              "0.2859"
+            ],
+            [
+              2018,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.6939",
+              "0.2814",
+              "0.2814"
+            ],
+            [
+              2019,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.6939",
+              "0.2814",
+              "0.2814"
+            ],
+            [
+              2020,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.6939",
+              "0.2814",
+              "0.2814"
+            ],
+            [
+              2021,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.6939",
+              "0.2814",
+              "0.2814"
+            ],
+            [
+              2022,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.6939",
+              "0.2814",
+              "0.2814"
+            ],
+            [
+              2023,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.6702",
+              "0.2774",
+              "0.2774"
+            ],
+            [
+              2024,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.6702",
+              "0.2774",
+              "0.2774"
+            ],
+            [
+              2025,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9944",
+              "0.0000",
+              "0.6702",
+              "0.2774",
+              "0.2774"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "clip(0 / 20, 0, 1) = 0.0000",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: verified_primary_indexed_scope.",
+            "Legal scope: Ordinary resident capital-company central profit-tax schedule only; not universal absence of incentives.",
+            "Coding interpretation: Enacted annual tax resolution section 3-3: ordinary companies under Tax Act section 2-36(2) face one 28% income rate, not a low-profit/turnover band. Ordinary resident AS/ASA class only; sectoral taxes, financial-company exceptions and credits are outside this zero. Indexed statutory text inspected; direct access restricted.",
+            "Original source IDs: scope:034:0"
+          ],
+          "sources": [
+            "Sf933471c9eaf"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2011-2018",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: verified_scope_inferred_continuity.",
+            "Legal scope: Ordinary resident capital-company central profit-tax schedule only; not universal absence of incentives.",
+            "Coding interpretation: Continuity of the ordinary-company unbanded structure inferred between enacted 2010 and 2019 section 3-3 anchors. Intermediate annual resolutions not individually checked; headline rates did change. Excludes special sectors and all non-schedule incentives.",
+            "Original source IDs: scope:035:0|scope:035:1"
+          ],
+          "sources": [
+            "S95c94efbc250",
+            "Sf933471c9eaf"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2019",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: verified_primary_indexed_scope.",
+            "Legal scope: Ordinary resident capital-company central profit-tax schedule only; not universal absence of incentives.",
+            "Coding interpretation: Enacted annual tax resolution section 3-3: ordinary companies under Tax Act section 2-36(2) face one 22% income rate, not a low-profit/turnover band. Ordinary resident AS/ASA class only; sectoral taxes, financial-company exceptions and credits are outside this zero. Indexed statutory text inspected; direct access restricted.",
+            "Original source IDs: scope:036:0"
+          ],
+          "sources": [
+            "S95c94efbc250"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2020-2024",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: verified_scope_inferred_continuity.",
+            "Legal scope: Ordinary resident capital-company central profit-tax schedule only; not universal absence of incentives.",
+            "Coding interpretation: Unbanded ordinary resident AS/ASA schedule inferred between 2019 and 2025 resolutions, section 3-3; not an annual-law census or absence of credits/sector relief.",
+            "Original source IDs: scope:037:0|scope:037:1"
+          ],
+          "sources": [
+            "S231197f33260",
+            "S95c94efbc250"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: verified_primary_indexed_scope.",
+            "Legal scope: Ordinary resident capital-company central profit-tax schedule only; not universal absence of incentives.",
+            "Coding interpretation: Enacted annual tax resolution section 3-3: ordinary companies under Tax Act section 2-36(2) face one 22% income rate, not a low-profit/turnover band. Ordinary resident AS/ASA class only; sectoral taxes, financial-company exceptions and credits are outside this zero. Indexed statutory text inspected; direct access restricted.",
+            "Original source IDs: scope:038:0"
+          ],
+          "sources": [
+            "S231197f33260"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_absence_inferred_tax_base_continuity.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Mandatory AS accounting-profit-to-tax-profit reconciliation and earned-income recognition combined with historical OECD system descriptions support scoped no-general-presumptive-replacement inference. Simplified returns do not change tax base. Between historical and current anchors continuity2010-25 inferred; no claim about sector schemes or other support.",
+            "Original source IDs: NOR_TAX_BASE|NOR_TAX_2009|OECD_SME_2015"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S4bf577e79fe5",
+            "Sc0b5ff45470f"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: local_currency. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Mandatory AS accounting-profit-to-tax-profit reconciliation and earned-income recognition combined with historical OECD system descriptions support scoped no-general-presumptive-replacement inference. Simplified returns do not change tax base. Between historical and current anchors continuity2010-25 inferred; no claim about sector schemes or other support.",
+            "Original source IDs: NOR_TAX_BASE|NOR_TAX_2009|OECD_SME_2015"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S4bf577e79fe5",
+            "Sc0b5ff45470f"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO4217. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: National ordinary NON-SECTOR turnover/lump-sum/deemed-income replacement for resident capital-company profit tax. Excludes sector regimes, minimum taxes, deductions/credits, fiscal transparency, tax enforcement estimation, VAT and accounting simplifications.",
+            "Coding interpretation: Mandatory AS accounting-profit-to-tax-profit reconciliation and earned-income recognition combined with historical OECD system descriptions support scoped no-general-presumptive-replacement inference. Simplified returns do not change tax base. Between historical and current anchors continuity2010-25 inferred; no claim about sector schemes or other support.",
+            "Original source IDs: NOR_TAX_BASE|NOR_TAX_2009|OECD_SME_2015"
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S4bf577e79fe5",
+            "Sc0b5ff45470f"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 0",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "50000 NOK / 8.9496 = EUR 5586.8419; 1 / (1 + 5586.8419 / 1000000) = 0.9944",
+              "0.9944",
+              "0.1657"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010-2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: inferred_continuity.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:NOR_OLD_LAW|parent:NOR_VAT_2025"
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: Rolling twelve-month turnover plus taxable withdrawals. Excludes special charitable and sports thresholds. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:NOR_VAT_2025"
+          ],
+          "sources": [
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010-2024",
+          "paragraphs": [
+            "Recorded value: 50000; unit: NOK. Evidence status: inferred_continuity.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:NOR_OLD_LAW|parent:NOR_VAT_2025"
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2025",
+          "paragraphs": [
+            "Recorded value: 50000; unit: NOK. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: Rolling twelve-month turnover plus taxable withdrawals. Excludes special charitable and sports thresholds. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:NOR_VAT_2025"
+          ],
+          "sources": [
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010-2024",
+          "paragraphs": [
+            "Recorded value: NOK; unit: ISO4217. Evidence status: inferred_continuity.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:NOR_OLD_LAW|parent:NOR_VAT_2025"
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2025",
+          "paragraphs": [
+            "Recorded value: NOK; unit: ISO4217. Evidence status: observed_official_rule.",
+            "Legal scope: Domestic ordinary corporate taxable persons; mandatory transaction-specific registration can override.",
+            "Coding interpretation: Rolling twelve-month turnover plus taxable withdrawals. Excludes special charitable and sports thresholds. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Original source IDs: parent:NOR_VAT_2025"
+          ],
+          "sources": [
+            "Sa19fbb6a2011"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Qualifying employer-charge provision available = 0; no amount weighting.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_inference_anchors_continuity.",
+            "Legal scope: Ordinary national private incorporated employers: size-conditioned employer-contribution relief OR exemption from disability/quota/rehabilitation compensation levies. Excludes worker-only, sector-only and region-only relief, public-employer-only quotas, nonmonetary hiring duties and individually adjudicated administrative enforcement fines. The last exclusion is a separately exported harmonization boundary, not unknown law.",
+            "Coding interpretation: Geographic-zone rates, sector calculation codes and employee-pay based supplements are not firm-size relief. Regional de-minimis aid ceilings are not small-firm entry limits. Scoped zero inferred from comprehensive ordinary schedule with historical/current anchors; continuity is not annual verification or a claim that no conceivable employment subsidy exists. BROAD LEVY REVIEW: Retain scoped0 combining existing complete ordinary employer-contribution schedules with government private/public policy inventory. 2019comparative no-quota statement corroborates;2018state hiring goal is not private levy. Historical continuity is inferred, not yearly statutory absence review; no claim covering all sick-pay insurance or labour regulation.",
+            "Original source IDs: NOR_PAYROLL_HISTORY|NOR_PAYROLL_CURRENT|NOR_INCLUSION_WHITEPAPER2024|NORDIC_QUOTA_REVIEW2019"
+          ],
+          "sources": [
+            "S469eb44d3b8b",
+            "S48c27db9370a",
+            "Sd9be88033adf",
+            "Sf234ab62ce3b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010",
+              "No retained audit exemption: audit subscore = 0. (0.60*0 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.3158",
+              "0.3158",
+              "0.0526"
+            ],
+            [
+              "2011-2017",
+              "Audit rule all_three; EUR turnover / EUR assets / employees = 558684.19 / 2234736.7 / 10; normalized by 1000000 / 500000 / 10; audit subscore = 0.6416. (0.60*0.64156678 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.7210",
+              "0.7210",
+              "0.1202"
+            ],
+            [
+              "2018-2022",
+              "Audit rule all_three; EUR turnover / EUR assets / employees = 670421.02 / 2569947.3 / 10; normalized by 1000000 / 500000 / 10; audit subscore = 0.5987. (0.60*0.59865147 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.6939",
+              "0.6939",
+              "0.1156"
+            ],
+            [
+              "2023-2025",
+              "Audit rule all_three; EUR turnover / EUR assets / employees = 782157.86 / 3016894.6 / 10; normalized by 1000000 / 500000 / 10; audit subscore = 0.5611. (0.60*0.56111752 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.6702",
+              "0.6702",
+              "0.1117"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: verified_scope_absence.",
+            "Legal scope: private limited companies (AS), size-based opt-out only",
+            "Coding interpretation: Inferred from creation and commencement of this specific exemption; does NOT imply absence of other admin relief. Availability, not all administrative simplifications.",
+            "Original source IDs: expansion:NOR_AUDIT_2011"
+          ],
+          "sources": [
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2011-2017",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2011|expansion:NOR_AUDIT_2018"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2018-2022",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2018|expansion:NOR_AUDIT_2023"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2023-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2023|expansion:NOR_AUDIT_RULE"
+          ],
+          "sources": [
+            "S06423fe65742",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: local_currency. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: Ordinary AS size-based audit opt-out.",
+            "Coding interpretation: Specific opt-out commenced1May2011; no threshold for unavailable2010 instrument.",
+            "Original source IDs: expansion:NOR_AUDIT_2011"
+          ],
+          "sources": [
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2011-2017",
+          "paragraphs": [
+            "Recorded value: 5000000; unit: NOK. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2011|expansion:NOR_AUDIT_2018"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2018-2022",
+          "paragraphs": [
+            "Recorded value: 6000000; unit: NOK. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2018|expansion:NOR_AUDIT_2023"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2023-2025",
+          "paragraphs": [
+            "Recorded value: 7000000; unit: NOK. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2023|expansion:NOR_AUDIT_RULE"
+          ],
+          "sources": [
+            "S06423fe65742",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: local_currency. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: Ordinary AS size-based audit opt-out.",
+            "Coding interpretation: Specific opt-out commenced1May2011; no threshold for unavailable2010 instrument.",
+            "Original source IDs: expansion:NOR_AUDIT_2011"
+          ],
+          "sources": [
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2011-2017",
+          "paragraphs": [
+            "Recorded value: 20000000; unit: NOK. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2011|expansion:NOR_AUDIT_2018"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2018-2022",
+          "paragraphs": [
+            "Recorded value: 23000000; unit: NOK. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2018|expansion:NOR_AUDIT_2023"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2023-2025",
+          "paragraphs": [
+            "Recorded value: 27000000; unit: NOK. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2023|expansion:NOR_AUDIT_RULE"
+          ],
+          "sources": [
+            "S06423fe65742",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: persons_or_FTE. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: Ordinary AS size-based audit opt-out.",
+            "Coding interpretation: Specific opt-out commenced1May2011; no threshold for unavailable2010 instrument.",
+            "Original source IDs: expansion:NOR_AUDIT_2011"
+          ],
+          "sources": [
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2011-2017",
+          "paragraphs": [
+            "Recorded value: 10; unit: FTE. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2011|expansion:NOR_AUDIT_2018"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2018-2022",
+          "paragraphs": [
+            "Recorded value: 10; unit: FTE. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2018|expansion:NOR_AUDIT_2023"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2023-2025",
+          "paragraphs": [
+            "Recorded value: 10; unit: FTE. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2023|expansion:NOR_AUDIT_RULE"
+          ],
+          "sources": [
+            "S06423fe65742",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO4217. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: Ordinary AS size-based audit opt-out.",
+            "Coding interpretation: Specific opt-out commenced1May2011; no threshold for unavailable2010 instrument.",
+            "Original source IDs: expansion:NOR_AUDIT_2011"
+          ],
+          "sources": [
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2011-2017",
+          "paragraphs": [
+            "Recorded value: NOK; unit: ISO4217. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2011|expansion:NOR_AUDIT_2018"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2018-2022",
+          "paragraphs": [
+            "Recorded value: NOK; unit: ISO4217. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2018|expansion:NOR_AUDIT_2023"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2023-2025",
+          "paragraphs": [
+            "Recorded value: NOK; unit: ISO4217. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2023|expansion:NOR_AUDIT_RULE"
+          ],
+          "sources": [
+            "S06423fe65742",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: legal_rule. Evidence status: not_applicable_regime_unavailable.",
+            "Legal scope: Ordinary AS size-based audit opt-out.",
+            "Coding interpretation: Specific opt-out commenced1May2011; no threshold for unavailable2010 instrument.",
+            "Original source IDs: expansion:NOR_AUDIT_2011"
+          ],
+          "sources": [
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2011-2017",
+          "paragraphs": [
+            "Recorded value: ALL THREE: revenue < ceiling AND assets < ceiling AND mean FTE <=10; formal opt-out; special-law exclusions.; unit: legal_rule. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2011|expansion:NOR_AUDIT_2018"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2018-2022",
+          "paragraphs": [
+            "Recorded value: ALL THREE: revenue < ceiling AND assets < ceiling AND mean FTE <=10; formal opt-out; special-law exclusions.; unit: legal_rule. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2018|expansion:NOR_AUDIT_2023"
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2023-2025",
+          "paragraphs": [
+            "Recorded value: ALL THREE: revenue < ceiling AND assets < ceiling AND mean FTE <=10; formal opt-out; special-law exclusions.; unit: legal_rule. Evidence status: verified_values_inferred_continuity.",
+            "Legal scope: private limited companies (AS), not public ASA",
+            "Coding interpretation: Boundaries verified from change notices. Continuity between dated instruments inferred; historical parent/group and regulated-sector exceptions require entity-specific check. 2025 end is panel censoring. Operating revenue and balance-sheet assets from preceding annual accounts; average annual FTE.",
+            "Original source IDs: expansion:NOR_AUDIT_2023|expansion:NOR_AUDIT_RULE"
+          ],
+          "sources": [
+            "S06423fe65742",
+            "S70735dfec2dc"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; regime-specific legal-form exclusions apply.",
+            "Coding interpretation: Reduced small-company notes and omitted cash-flow statement; accounts remain accrual-based. Category differs from audit opt-out.",
+            "Original source IDs: NOR_ACCOUNTS_2003|NOR_ACCOUNTS_2015|NOR_ACCOUNTS_CURRENT"
+          ],
+          "sources": [
+            "S15cb2c76a4c6",
+            "S5e30d9aaa072",
+            "S926194539de3"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: boolean. Evidence status: verified_anchors_inferred_continuity.",
+            "Legal scope: Ordinary resident nonfinancial incorporated businesses; regime-specific legal-form exclusions apply.",
+            "Coding interpretation: Optional annual rather than ordinary bimonthly VAT returns for turnover<=NOK1m;2017 added prior-registration/compliance conditions. Earlier application documented in2009-12.",
+            "Original source IDs: NOR_FILING_2015|NOR_FILING_CURRENT"
+          ],
+          "sources": [
+            "S4ebf2d1ffcf3",
+            "Sa79093456b63"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: boolean. Evidence status: scoped_absence_inferred_prescribed_accrual.",
+            "Legal scope: Size-eligible ordinary corporate cash-basis profit/accounting or cash-VAT option; general transaction timing and individual dispensations excluded.",
+            "Coding interpretation: Invoice-based VAT plus accrual corporate profit recognition. Special individual administrative cash dispensations and sector timing rules are not a general small-business option. Narrow absence inferred from prescribed timing/base and listed exceptions; historical/current continuity inferred.",
+            "Original source IDs: NOR_VAT_2009|NOR_VAT_2020|NOR_VAT_2025|NOR_TAX_BASE"
+          ],
+          "sources": [
+            "S0068a09afe87",
+            "Sbc7b25971103",
+            "Sc0b5ff45470f",
+            "Sd1d11358af6b"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010",
+          "paragraphs": [
+            "Rule: none. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: No ordinary size-based full-audit exemption; threshold ratios not applicable. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. "
+          ],
+          "sources": [
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2011-2017",
+          "paragraphs": [
+            "Rule: all_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: All three size conditions required; any one mandatory trigger removes exemption. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. ALL THREE: revenue < ceiling AND assets < ceiling AND mean FTE <=10; formal opt-out; special-law exclusions."
+          ],
+          "sources": [
+            "S48a6c812f095",
+            "Se115dd85a59d"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2018-2022",
+          "paragraphs": [
+            "Rule: all_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: All three size conditions required; any one mandatory trigger removes exemption. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. ALL THREE: revenue < ceiling AND assets < ceiling AND mean FTE <=10; formal opt-out; special-law exclusions."
+          ],
+          "sources": [
+            "S70735dfec2dc",
+            "S48a6c812f095"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2023-2025",
+          "paragraphs": [
+            "Rule: all_three. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / [not applicable] / [not applicable]",
+            "Mapping interpretation: All three size conditions required; any one mandatory trigger removes exemption. Static mature eligible-company profile only; ownership, sector, filing election and assurance overrides held eligible. ALL THREE: revenue < ceiling AND assets < ceiling AND mean FTE <=10; formal opt-out; special-law exclusions."
+          ],
+          "sources": [
+            "S06423fe65742",
+            "S70735dfec2dc"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate targeting 0, additional targeting 0) = 0.0000; additional ceiling EUR unresolved / inapplicable, rule absent.",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate availability 0, additional-regime availability 0) = 0.0000",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate targeting 0.9944442, additional targeting 0.9944442) = 0.9944; additional ceiling EUR 5586.8419, rule capped.",
+              "0.9944"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010-2025",
+          "paragraphs": [
+            "Regime IDs: NOR_ORDINARY_MICRO_ABSENCE",
+            "Review / evidence: reviewed / scoped_absence_inferred_from_legal_framework_and_anchors",
+            "Selected additional ceiling EUR: unresolved / inapplicable; selector: no_capped_targeting",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_ORDINARY_MICRO_ABSENCE. Menu includes all retained operative regimes; not one simultaneously claimable package. Scoped ordinary trade/professional actual-profit framework. NOK50000simplified reporting does not replace actual costs. General personal allowance and wage/pension minstefradrag excluded; sector-specific farming/fishing/childminding rules are not general micro alternatives. Absence inferred from legal base/options and historical anchors, not a failed search.",
+            "Corporate-menu conditions: Mandatory AS accounting-profit-to-tax-profit reconciliation and earned-income recognition combined with historical OECD system descriptions support scoped no-general-presumptive-replacement inference. Simplified returns do not change tax base. Between historical and current anchors continuity2010-25 inferred; no claim about sector schemes or other support."
+          ],
+          "sources": [
+            "S34c5086d250b",
+            "S36040b40ad40",
+            "S439494dbffd1",
+            "S4bf577e79fe5",
+            "S71fe0df82751",
+            "Sa52d2b40c909",
+            "Sc0b5ff45470f"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010-2025",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 0 / [blank] / [blank] / absent",
+            "Status: reviewed / scoped_absence_inferred_from_legal_framework_and_anchors"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2010",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2010. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2011",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2011",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2011. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2012",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2012",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2012. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2013",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2013",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2013. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2014",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2014",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2014. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2015",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2015",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2015. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2016",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2016",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2016. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2017",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2017",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2017. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2018",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2018",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2018. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2019",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2019",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2019. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2020",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2020",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2020. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2021",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2021",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2021. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2022",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2022",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2022. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2023",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2023",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2023. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2024",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2024",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2024. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S0d4a498336fe",
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: NOR_VAT_GENERAL_2025",
+            "Review / evidence: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification",
+            "Selected additional ceiling EUR: 5586.8419; selector: equal_scores",
+            "Coding interpretation: Selected minimum ordinary ceiling: NOR_VAT_GENERAL_2025. Menu includes all retained operative regimes; not one simultaneously claimable package. General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Rolling twelve-month turnover plus taxable withdrawals. Excludes special charitable and sports thresholds. Year-end statutory snapshot; no excess tolerance added to entry ceiling.",
+            "Corporate-menu conditions: Rolling twelve-month turnover plus taxable withdrawals. Excludes special charitable and sports thresholds. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+          ],
+          "sources": [
+            "S71fe0df82751",
+            "Sa19fbb6a2011"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2011",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2012",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2013",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2014",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2015",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2016",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2017",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2018",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2019",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2020",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2021",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2022",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2023",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2024",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2025",
+          "paragraphs": [
+            "Eligible forms: Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+            "Availability / ceiling / currency / ceiling type: 1 / 50000 / NOK / capped",
+            "Status: reviewed / legal_anchors_with_inferred_continuity_not_annual_verification"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2025",
+          "paragraphs": [
+            "Value: 1; status: verified_anchors_inferred_continuity",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "Distinct small-company measurement option: no balance-sheet recognition of qualifying leases, Accounting Act5-11; not repeated abridged statements, audit, cash basis or VAT exemption. Between-anchor continuity inferred."
+          ],
+          "sources": [
+            "S15cb2c76a4c6",
+            "S926194539de3",
+            "S5e30d9aaa072"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "NOR_ORDINARY_MICRO_ABSENCE",
+              "micro",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "Scoped ordinary trade/professional actual-profit framework. NOK50000simplified reporting does not replace actual costs. General personal allowance and wage/pension minstefradrag excluded; sector-specific farming/fishing/childminding rules are not general micro alternatives. Absence inferred from legal base/options and historical anchors, not a failed search."
+            ],
+            [
+              "NOR_VAT_GENERAL_2010",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2011",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2012",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2013",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2014",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2015",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2016",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2017",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2018",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2019",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2020",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2021",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2022",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2023",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2024",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Old and recent endpoints agree; full intervening amendment audit not completed. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ],
+            [
+              "NOR_VAT_GENERAL_2025",
+              "vat",
+              " to ",
+              "",
+              "Resident sole proprietors and natural-person businesses/professionals; eligible unincorporated partnerships where law permits.",
+              "General domestic registration/noncollection regime also covers natural-person businesses; not an incremental-only indicator and not a corporate legal-form restriction. Frozen historical VAT anchors retained; between-anchor continuity explicit. Rolling twelve-month turnover plus taxable withdrawals. Excludes special charitable and sports thresholds. Year-end statutory snapshot; no excess tolerance added to entry ceiling."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S0068a09afe87",
+    "S06423fe65742",
+    "S0d4a498336fe",
+    "S15cb2c76a4c6",
+    "S231197f33260",
+    "S34c5086d250b",
+    "S36040b40ad40",
+    "S439494dbffd1",
+    "S469eb44d3b8b",
+    "S48a6c812f095",
+    "S48c27db9370a",
+    "S4bf577e79fe5",
+    "S4ebf2d1ffcf3",
+    "S5e30d9aaa072",
+    "S70735dfec2dc",
+    "S71fe0df82751",
+    "S926194539de3",
+    "S95c94efbc250",
+    "Sa19fbb6a2011",
+    "Sa52d2b40c909",
+    "Sa79093456b63",
+    "Sbc7b25971103",
+    "Sc0b5ff45470f",
+    "Sd1d11358af6b",
+    "Sd9be88033adf",
+    "Se115dd85a59d",
+    "Sf234ab62ce3b",
+    "Sf933471c9eaf"
+  ]
+}

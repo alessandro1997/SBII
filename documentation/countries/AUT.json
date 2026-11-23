@@ -1,0 +1,1364 @@
+{
+  "iso3": "AUT",
+  "country": "Austria",
+  "title": "Austria: sources and construction, 2010-2025",
+  "sections": [
+    {
+      "title": "Coverage and annual scores",
+      "paragraphs": [
+        "Austria (AUT). Corporate-compatible: 16 complete annual scores. Broader scope: 16 complete scores out of 16. Source records describe the retained legal scope, not all conceivable business incentives.",
+        "Scores below are rounded to four decimals for reading; CSVs retain precision. The six component columns describe the corporate-compatible baseline. The broader total is shown separately; its components and calculations follow in the legal-form section."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Year",
+            "CIT",
+            "Micro T",
+            "Micro I",
+            "VAT",
+            "Payroll",
+            "Admin",
+            "Corporate",
+            "Broader"
+          ],
+          "rows": [
+            [
+              2010,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.3749",
+              "0.3910",
+              "0.6942"
+            ],
+            [
+              2011,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.3749",
+              "0.3910",
+              "0.6942"
+            ],
+            [
+              2012,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.3749",
+              "0.3910",
+              "0.6942"
+            ],
+            [
+              2013,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.3749",
+              "0.3910",
+              "0.6942"
+            ],
+            [
+              2014,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.3749",
+              "0.3910",
+              "0.6942"
+            ],
+            [
+              2015,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.3749",
+              "0.3910",
+              "0.6942"
+            ],
+            [
+              2016,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.3732",
+              "0.3907",
+              "0.6940"
+            ],
+            [
+              2017,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.3732",
+              "0.3907",
+              "0.6940"
+            ],
+            [
+              2018,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.3732",
+              "0.3907",
+              "0.6940"
+            ],
+            [
+              2019,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9709",
+              "1.0000",
+              "0.3732",
+              "0.3907",
+              "0.6940"
+            ],
+            [
+              2020,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9662",
+              "1.0000",
+              "0.3732",
+              "0.3899",
+              "0.7176"
+            ],
+            [
+              2021,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9662",
+              "1.0000",
+              "0.3732",
+              "0.3899",
+              "0.7176"
+            ],
+            [
+              2022,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9662",
+              "1.0000",
+              "0.3732",
+              "0.3899",
+              "0.7176"
+            ],
+            [
+              2023,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9662",
+              "1.0000",
+              "0.3732",
+              "0.3899",
+              "0.7168"
+            ],
+            [
+              2024,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9662",
+              "1.0000",
+              "0.3626",
+              "0.3881",
+              "0.7150"
+            ],
+            [
+              2025,
+              "0.0000",
+              "0.0000",
+              "0.0000",
+              "0.9479",
+              "1.0000",
+              "0.3626",
+              "0.3851",
+              "0.7097"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "Corporate rate preference",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "clip(0 / 20, 0, 1) = 0.0000",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2010-2022",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Ordinary resident taxable trading companies only; statutory percentage schedule before credits, minimum tax, owner taxes, sector rules and group top-up taxes. Not an all-reliefs absence claim. All seven in-panel historical versions of section 22(1) inspected. Scoped zero: no SIZE-BASED reduced ordinary CIT schedule; excludes credits, allowances, sector taxes and owner tax. Date basis: calendar_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUTRATE0;NW_AUTRATE1;NW_AUTRATE2;NW_AUTRATE3;NW_AUTRATE4;NW_AUTRATE5"
+          ],
+          "sources": [
+            "S0c640cb031e5",
+            "S24ad0453709c",
+            "S2958817afa79",
+            "S46aec90eb144",
+            "S63fb4a95c088",
+            "S95c10533bea0"
+          ]
+        },
+        {
+          "title": "Corporate tax-rate gap (percentage points) | 2023-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: percentage_points. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: Ordinary resident taxable trading companies only; statutory percentage schedule before credits, minimum tax, owner taxes, sector rules and group top-up taxes. Not an all-reliefs absence claim. All seven in-panel historical versions of section 22(1) inspected. Scoped zero: no SIZE-BASED reduced ordinary CIT schedule; excludes credits, allowances, sector taxes and owner tax. Date basis: calendar_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUTRATE6"
+          ],
+          "sources": [
+            "S8ae0d3f3f6c1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Source-coded absence: score = 0; no ceiling is imputed.",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Micro regime available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: inferred_scoped_absence_source_backed_continuity.",
+            "Legal scope: optional_national_nonsector_turnover_lump_sum_or_deemed_income_replacement_for_corporate_profit_tax;ordinary_resident_incorporated_operating_firms;not_VAT_tonnage_nonprofits_owner_tax_or_accounts_relief",
+            "Coding interpretation: Scoped inference, NOT universal absence of SME support. KStG7(3) accounting-by-legal-form plus EStG17 non-bookkeeping computation scope excludes ordinary capital companies. OECD Austria presumptive entry describes income-tax flat expenses, not a corporate turnover replacement; post2020 small-business flat expenses likewise require noncorporate income-expenditure scope. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified.",
+            "Original source IDs: FP_OECD15;NW_AUTBASE10;NW_AUTBASE25;FP_AUT_BOOKS"
+          ],
+          "sources": [
+            "S0544ee014a23",
+            "S34c5086d250b",
+            "S5d3fc0157f1d",
+            "Sdcfe7c126102"
+          ]
+        },
+        {
+          "title": "Micro-regime ceiling | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: nominal_local_currency. Evidence status: not_applicable_documented_absence.",
+            "Legal scope: optional_national_nonsector_turnover_lump_sum_or_deemed_income_replacement_for_corporate_profit_tax;ordinary_resident_incorporated_operating_firms;not_VAT_tonnage_nonprofits_owner_tax_or_accounts_relief",
+            "Coding interpretation: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. KStG7(3) accounting-by-legal-form plus EStG17 non-bookkeeping computation scope excludes ordinary capital companies. OECD Austria presumptive entry describes income-tax flat expenses, not a corporate turnover replacement; post2020 small-business flat expenses likewise require noncorporate income-expenditure scope. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified.",
+            "Original source IDs: FP_OECD15;NW_AUTBASE10;NW_AUTBASE25;FP_AUT_BOOKS"
+          ],
+          "sources": [
+            "S0544ee014a23",
+            "S34c5086d250b",
+            "S5d3fc0157f1d",
+            "Sdcfe7c126102"
+          ]
+        },
+        {
+          "title": "Micro-regime statutory currency | 2010-2025",
+          "paragraphs": [
+            "Recorded value: [blank]; unit: ISO_4217. Evidence status: not_applicable_documented_absence.",
+            "Legal scope: optional_national_nonsector_turnover_lump_sum_or_deemed_income_replacement_for_corporate_profit_tax;ordinary_resident_incorporated_operating_firms;not_VAT_tonnage_nonprofits_owner_tax_or_accounts_relief",
+            "Coding interpretation: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. KStG7(3) accounting-by-legal-form plus EStG17 non-bookkeeping computation scope excludes ordinary capital companies. OECD Austria presumptive entry describes income-tax flat expenses, not a corporate turnover replacement; post2020 small-business flat expenses likewise require noncorporate income-expenditure scope. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified.",
+            "Original source IDs: FP_OECD15;NW_AUTBASE10;NW_AUTBASE25;FP_AUT_BOOKS"
+          ],
+          "sources": [
+            "S0544ee014a23",
+            "S34c5086d250b",
+            "S5d3fc0157f1d",
+            "Sdcfe7c126102"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Micro-regime availability",
+      "paragraphs": [
+        "The availability source records are shown under Micro-regime targeting; the same flag supplies this separate component."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Availability indicator = 0",
+              "0.0000",
+              "0.0000"
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    },
+    {
+      "title": "VAT targeting",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2019",
+              "30000 EUR / 1 = EUR 30000; 1 / (1 + 30000 / 1000000) = 0.9709",
+              "0.9709",
+              "0.1618"
+            ],
+            [
+              "2020-2024",
+              "35000 EUR / 1 = EUR 35000; 1 / (1 + 35000 / 1000000) = 0.9662",
+              "0.9662",
+              "0.1610"
+            ],
+            [
+              "2025",
+              "55000 EUR / 1 = EUR 55000; 1 / (1 + 55000 / 1000000) = 0.9479",
+              "0.9479",
+              "0.1580"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "VAT exemption available | 2010-2019",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: AUT_OLD;AUT_2020"
+          ],
+          "sources": [
+            "S9e0fcf4076e2",
+            "Saae8a84acb51"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2020-2024",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: AUT_2020;AUT_2025"
+          ],
+          "sources": [
+            "S9e0fcf4076e2",
+            "Sc5f920e4e5ce"
+          ]
+        },
+        {
+          "title": "VAT exemption available | 2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: AUT_2025"
+          ],
+          "sources": [
+            "Sc5f920e4e5ce"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2010-2019",
+          "paragraphs": [
+            "Recorded value: 30000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: AUT_OLD;AUT_2020"
+          ],
+          "sources": [
+            "S9e0fcf4076e2",
+            "Saae8a84acb51"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2020-2024",
+          "paragraphs": [
+            "Recorded value: 35000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: AUT_2020;AUT_2025"
+          ],
+          "sources": [
+            "S9e0fcf4076e2",
+            "Sc5f920e4e5ce"
+          ]
+        },
+        {
+          "title": "VAT exemption ceiling | 2025",
+          "paragraphs": [
+            "Recorded value: 55000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: AUT_2025"
+          ],
+          "sources": [
+            "Sc5f920e4e5ce"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2010-2019",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: AUT_OLD;AUT_2020"
+          ],
+          "sources": [
+            "S9e0fcf4076e2",
+            "Saae8a84acb51"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2020-2024",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: AUT_2020;AUT_2025"
+          ],
+          "sources": [
+            "S9e0fcf4076e2",
+            "Sc5f920e4e5ce"
+          ]
+        },
+        {
+          "title": "VAT statutory currency | 2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: corporate_eligible",
+            "Coding interpretation: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Date basis: calendar_year_rule. Original evidence status: observed_official_rule.",
+            "Original source IDs: AUT_2025"
+          ],
+          "sources": [
+            "Sc5f920e4e5ce"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employer-charge relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "Qualifying employer-charge provision available = 1; no amount weighting.",
+              "1.0000",
+              "0.1667"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Employer-charge provision available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: FLAG41(4): aggregate monthly employer payroll <=EUR1460 qualifies for EUR1095 base reduction. This is a firm-payroll size gate. NeuFoeG formation-only relief excluded and not used to support this value.",
+            "Original source IDs: FP_AUT_DB10;FP_AUT_DB25"
+          ],
+          "sources": [
+            "S1c0d7c2fe9ec",
+            "S867420ad2fb5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative and audit relief",
+      "paragraphs": [],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Calculation",
+            "Score",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "2010-2015",
+              "Audit rule two_of_three_with_single_limb_override; EUR turnover / EUR assets / employees = 9680000 / 4840000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.0936. Additional override limits = unresolved / inapplicable / unresolved / inapplicable / 300. (0.60*0.093632959 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.3749",
+              "0.3749",
+              "0.0625"
+            ],
+            [
+              "2016-2023",
+              "Audit rule two_of_three_with_single_limb_override; EUR turnover / EUR assets / employees = 10000000 / 5000000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.0909. Additional override limits = unresolved / inapplicable / unresolved / inapplicable / 300. (0.60*0.090909091 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.3732",
+              "0.3732",
+              "0.0622"
+            ],
+            [
+              "2024-2025",
+              "Audit rule two_of_three_with_single_limb_override; EUR turnover / EUR assets / employees = 12500000 / 6250000 / 50; normalized by 1000000 / 500000 / 10; audit subscore = 0.0741. Additional override limits = unresolved / inapplicable / unresolved / inapplicable / 300. (0.60*0.074074074 + 0.20*1 + 0.10*1 + 0.05*0) / 0.95 = 0.3626",
+              "0.3626",
+              "0.0604"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Audit exemption available | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inferred_continuity_between_official_anchors.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: inferred_continuity_between_official_anchors.",
+            "Original source IDs: NW_AUT10;NW_AUT16;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2016-2023",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUT16;NW_AUT24;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sdfdeacce50a2",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Audit exemption available | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUT24;NW_AUT10;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 9680000; unit: EUR. Evidence status: inferred_continuity_between_official_anchors.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: inferred_continuity_between_official_anchors.",
+            "Original source IDs: NW_AUT10;NW_AUT16;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2016-2023",
+          "paragraphs": [
+            "Recorded value: 10000000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUT16;NW_AUT24;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sdfdeacce50a2",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Audit turnover limit | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 12500000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUT24;NW_AUT10;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 4840000; unit: EUR. Evidence status: inferred_continuity_between_official_anchors.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: inferred_continuity_between_official_anchors.",
+            "Original source IDs: NW_AUT10;NW_AUT16;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2016-2023",
+          "paragraphs": [
+            "Recorded value: 5000000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUT16;NW_AUT24;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sdfdeacce50a2",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Audit asset limit | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 6250000; unit: EUR. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUT24;NW_AUT10;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons. Evidence status: inferred_continuity_between_official_anchors.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: inferred_continuity_between_official_anchors.",
+            "Original source IDs: NW_AUT10;NW_AUT16;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2016-2023",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUT16;NW_AUT24;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sdfdeacce50a2",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Audit employee limit | 2024-2025",
+          "paragraphs": [
+            "Recorded value: 50; unit: persons. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUT24;NW_AUT10;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2010-2015",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inferred_continuity_between_official_anchors.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: inferred_continuity_between_official_anchors.",
+            "Original source IDs: NW_AUT10;NW_AUT16;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2016-2023",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUT16;NW_AUT24;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sdfdeacce50a2",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Audit statutory currency | 2024-2025",
+          "paragraphs": [
+            "Recorded value: EUR; unit: ISO_4217. Evidence status: inherited_legal_spell_not_annual_verification.",
+            "Legal scope: small_GmbH_without_mandatory_supervisory_board",
+            "Coding interpretation: UGB 268(1) exception is not for all AGs. Thresholds alone do not remove sectoral or supervisory-board audit duties. Date basis: financial_year_beginning. Original evidence status: observed_official_rule.",
+            "Original source IDs: NW_AUT24;NW_AUT10;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2010-2015",
+          "paragraphs": [
+            "Recorded value: at_least_2_of_3_AND_headcount<=300_for_independent_GmbH;two_successive_years;statutory_board_gate; unit: legal_rule. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: UGB268 denies exemption where supervisory board statutorily required. For independent ordinary GmbH, GmbHG29 triggers board above300 employees. Controlled-subsidiary exception can permit500; profile fixes independent ownership. Other ownership/capital/member and public-interest conditions held eligible. 300 is not a replacement for50 base headcount in the two-of-three test.",
+            "Original source IDs: NW_AUT10;NW_AUT16;NW_AUTAUDIT;FP_AUT_BOARD10;FP_AUT_BOARD25"
+          ],
+          "sources": [
+            "S155bc9d670c7",
+            "Sa8d29f418806",
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2016-2023",
+          "paragraphs": [
+            "Recorded value: at_least_2_of_3_AND_headcount<=300_for_independent_GmbH;two_successive_years;statutory_board_gate; unit: legal_rule. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: UGB268 denies exemption where supervisory board statutorily required. For independent ordinary GmbH, GmbHG29 triggers board above300 employees. Controlled-subsidiary exception can permit500; profile fixes independent ownership. Other ownership/capital/member and public-interest conditions held eligible. 300 is not a replacement for50 base headcount in the two-of-three test.",
+            "Original source IDs: NW_AUT16;NW_AUT24;NW_AUTAUDIT;FP_AUT_BOARD10;FP_AUT_BOARD25"
+          ],
+          "sources": [
+            "S155bc9d670c7",
+            "S6c76a3d4ae4d",
+            "Sa8d29f418806",
+            "Sdfdeacce50a2",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Saved audit-logic description | 2024-2025",
+          "paragraphs": [
+            "Recorded value: at_least_2_of_3_AND_headcount<=300_for_independent_GmbH;two_successive_years;statutory_board_gate; unit: legal_rule. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: UGB268 denies exemption where supervisory board statutorily required. For independent ordinary GmbH, GmbHG29 triggers board above300 employees. Controlled-subsidiary exception can permit500; profile fixes independent ownership. Other ownership/capital/member and public-interest conditions held eligible. 300 is not a replacement for50 base headcount in the two-of-three test.",
+            "Original source IDs: NW_AUT24;NW_AUT10;NW_AUTAUDIT;FP_AUT_BOARD10;FP_AUT_BOARD25"
+          ],
+          "sources": [
+            "S155bc9d670c7",
+            "S6c76a3d4ae4d",
+            "Sa8d29f418806",
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2010-2015",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: UGB242/278 small-GmbH reduced notes and balance-sheet disclosure.",
+            "Original source IDs: NW_AUT10;NW_AUTAUDIT"
+          ],
+          "sources": [
+            "Sdfdeacce50a2",
+            "Sec3a83fe8ec7"
+          ]
+        },
+        {
+          "title": "Abridged accounts available | 2016-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: UGB small/micro reduced financial reporting; not a tax election.",
+            "Original source IDs: NW_AUT16;NW_AUT24"
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sefb8cc050da5"
+          ]
+        },
+        {
+          "title": "Reduced filing frequency available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 1; unit: binary. Evidence status: source_backed_continuity_not_annual_verification.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Quarterly VAT filing instead of monthly; documented2010 and post2011 rule; post-anchor continuity.",
+            "Original source IDs: FP_AUT_FILING"
+          ],
+          "sources": [
+            "Sd177d77dccab"
+          ]
+        },
+        {
+          "title": "Size-conditioned cash recognition available | 2010-2025",
+          "paragraphs": [
+            "Recorded value: 0; unit: binary. Evidence status: inferred_scoped_absence_source_backed_continuity.",
+            "Legal scope: ordinary_resident_nonfinancial_incorporated_businesses;qualifying_private_companies_where_specified",
+            "Coding interpretation: Defined flag: ordinary non-sector corporate SMALL-BUSINESS cash accounting, not any cash timing anywhere. UStG17(2) ordinary trade route requires no mandatory books; capital companies require books regardless turnover. Professional-company17(1), utility and other activity-specific routes excluded, even where corporate eligible; not universal denial of corporate cash VAT.",
+            "Original source IDs: FP_AUT_CASH2010;FP_AUT_CASH2025;FP_AUT_BOOKS;NW_AUTBASE10;NW_AUTBASE25"
+          ],
+          "sources": [
+            "S0544ee014a23",
+            "S5d3fc0157f1d",
+            "Sa2ecd191d8f0",
+            "Sa4f67c9896db",
+            "Sdcfe7c126102"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2010-2015",
+          "paragraphs": [
+            "Rule: two_of_three_with_single_limb_override. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / 300 / EUR",
+            "Mapping interpretation: Static eligibility frontier for an ordinary qualifying private company; non-size conditions held eligible. Assume same scaled firm profile throughout statutory lookback, not an observed beneficiary share. UGB221/268 with GmbHG29: independent GmbH; absolute300-employee board/audit trigger. Controlled subsidiary exception500 is outside this ownership profile."
+          ],
+          "sources": [
+            "Sefb8cc050da5",
+            "Sec3a83fe8ec7",
+            "Sdfdeacce50a2",
+            "Sa8d29f418806",
+            "S155bc9d670c7"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2016-2023",
+          "paragraphs": [
+            "Rule: two_of_three_with_single_limb_override. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / 300 / EUR",
+            "Mapping interpretation: Static eligibility frontier for an ordinary qualifying private company; non-size conditions held eligible. Assume same scaled firm profile throughout statutory lookback, not an observed beneficiary share. UGB221/268 with GmbHG29: independent GmbH; absolute300-employee board/audit trigger. Controlled subsidiary exception500 is outside this ownership profile."
+          ],
+          "sources": [
+            "Sefb8cc050da5",
+            "S6c76a3d4ae4d",
+            "Sdfdeacce50a2",
+            "Sa8d29f418806",
+            "S155bc9d670c7"
+          ]
+        },
+        {
+          "title": "Operative audit mapping | 2024-2025",
+          "paragraphs": [
+            "Rule: two_of_three_with_single_limb_override. Override turnover/assets/headcount/currency: [not applicable] / [not applicable] / 300 / EUR",
+            "Mapping interpretation: Static eligibility frontier for an ordinary qualifying private company; non-size conditions held eligible. Assume same scaled firm profile throughout statutory lookback, not an observed beneficiary share. UGB221/268 with GmbHG29: independent GmbH; absolute300-employee board/audit trigger. Controlled subsidiary exception500 is outside this ownership profile."
+          ],
+          "sources": [
+            "S6c76a3d4ae4d",
+            "Sec3a83fe8ec7",
+            "Sdfdeacce50a2",
+            "Sa8d29f418806",
+            "S155bc9d670c7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Broader legal-form additions",
+      "paragraphs": [
+        "Only micro targeting, micro availability and VAT targeting can change. Corporate-rate, employer-charge and administrative components remain identical. Additional regimes are a menu across taxpayer types, not benefits cumulatively available to a firm.",
+        "Eligibility context comes from the saved clarified annual extension. The released broader input is the scoring record. Any unresolved selector remains missing rather than being resolved by an old candidate spell."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Years",
+            "Micro-regime targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2019",
+              "max(corporate targeting 0, additional targeting 0.81967213) = 0.8197; additional ceiling EUR 220000, rule capped.",
+              "0.8197"
+            ],
+            [
+              "2020-2022",
+              "max(corporate targeting 0, additional targeting 0.96618357) = 0.9662; additional ceiling EUR 35000, rule capped.",
+              "0.9662"
+            ],
+            [
+              "2023-2024",
+              "max(corporate targeting 0, additional targeting 0.96153846) = 0.9615; additional ceiling EUR 40000, rule capped.",
+              "0.9615"
+            ],
+            [
+              "2025",
+              "max(corporate targeting 0, additional targeting 0.9478673) = 0.9479; additional ceiling EUR 55000, rule capped.",
+              "0.9479"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "Micro-regime availability calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2025",
+              "max(corporate availability 0, additional-regime availability 1) = 1.0000",
+              "1.0000"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Years",
+            "VAT targeting calculation",
+            "Score"
+          ],
+          "rows": [
+            [
+              "2010-2019",
+              "max(corporate targeting 0.97087379, additional targeting 0.97087379) = 0.9709; additional ceiling EUR 30000, rule capped.",
+              "0.9709"
+            ],
+            [
+              "2020-2024",
+              "max(corporate targeting 0.96618357, additional targeting 0.96618357) = 0.9662; additional ceiling EUR 35000, rule capped.",
+              "0.9662"
+            ],
+            [
+              "2025",
+              "max(corporate targeting 0.9478673, additional targeting 0.9478673) = 0.9479; additional ceiling EUR 55000, rule capped.",
+              "0.9479"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "MICRO additional legal forms | 2010-2019",
+          "paragraphs": [
+            "Regime IDs: AUT_54_trade_schedule|AUT_EStG17_basis",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 220000; selector: additional_forms",
+            "Coding interpretation: Selected: AUT_EStG17_basis. Prior-year turnover. No mandatory or voluntary full books. Broad pooled expense substitute; specified purchases/payroll/social costs remain separately deductible. Startups may qualify without prior-year receipts.",
+            "Corporate-menu conditions: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. KStG7(3) accounting-by-legal-form plus EStG17 non-bookkeeping computation scope excludes ordinary capital companies. OECD Austria presumptive entry describes income-tax flat expenses, not a corporate turnover replacement; post2020 small-business flat expenses likewise require noncorporate income-expenditure scope. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified."
+          ],
+          "sources": [
+            "S0544ee014a23",
+            "S07dac567dd45",
+            "S15ab1bbdc68f",
+            "S34c5086d250b",
+            "S385e0a46138b",
+            "S5277be048a30",
+            "S5d3fc0157f1d",
+            "S937e7a3904a8",
+            "Sb607e556afc8",
+            "Sdcfe7c126102"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2020-2022",
+          "paragraphs": [
+            "Regime IDs: AUT_54_trade_schedule|AUT_EStG17_basis|AUT_EStG17_small",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 35000; selector: additional_forms",
+            "Coding interpretation: Selected: AUT_EStG17_small. Kleinunternehmerpauschalierung. Natural persons and eligible partnerships. 2020 independent receipt test; 2021-22 linked VAT net threshold; 2023-24 partly decoupled; 2025 aligned 55000. Normal ceiling excludes tolerance. Some management/supervisory activities excluded.",
+            "Corporate-menu conditions: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. KStG7(3) accounting-by-legal-form plus EStG17 non-bookkeeping computation scope excludes ordinary capital companies. OECD Austria presumptive entry describes income-tax flat expenses, not a corporate turnover replacement; post2020 small-business flat expenses likewise require noncorporate income-expenditure scope. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified."
+          ],
+          "sources": [
+            "S0544ee014a23",
+            "S07dac567dd45",
+            "S15ab1bbdc68f",
+            "S34c5086d250b",
+            "S385e0a46138b",
+            "S5277be048a30",
+            "S5d3fc0157f1d",
+            "S937e7a3904a8",
+            "Sb607e556afc8",
+            "Sdcfe7c126102",
+            "Sf6567ca41291"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2023-2024",
+          "paragraphs": [
+            "Regime IDs: AUT_54_trade_schedule|AUT_EStG17_basis|AUT_EStG17_small",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 40000; selector: additional_forms",
+            "Coding interpretation: Selected: AUT_EStG17_small. Kleinunternehmerpauschalierung. Natural persons and eligible partnerships. 2020 independent receipt test; 2021-22 linked VAT net threshold; 2023-24 partly decoupled; 2025 aligned 55000. Normal ceiling excludes tolerance. Some management/supervisory activities excluded.",
+            "Corporate-menu conditions: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. KStG7(3) accounting-by-legal-form plus EStG17 non-bookkeeping computation scope excludes ordinary capital companies. OECD Austria presumptive entry describes income-tax flat expenses, not a corporate turnover replacement; post2020 small-business flat expenses likewise require noncorporate income-expenditure scope. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified."
+          ],
+          "sources": [
+            "S0544ee014a23",
+            "S07dac567dd45",
+            "S15ab1bbdc68f",
+            "S34c5086d250b",
+            "S385e0a46138b",
+            "S5277be048a30",
+            "S5d3fc0157f1d",
+            "S937e7a3904a8",
+            "Sb607e556afc8",
+            "Sdcfe7c126102",
+            "Sf6567ca41291"
+          ]
+        },
+        {
+          "title": "MICRO additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: AUT_54_trade_schedule|AUT_EStG17_basis|AUT_EStG17_small",
+            "Review / evidence: reviewed / official_anchors_continuity",
+            "Selected additional ceiling EUR: 55000; selector: additional_forms",
+            "Coding interpretation: Selected: AUT_EStG17_small. Kleinunternehmerpauschalierung. Natural persons and eligible partnerships. 2020 independent receipt test; 2021-22 linked VAT net threshold; 2023-24 partly decoupled; 2025 aligned 55000. Normal ceiling excludes tolerance. Some management/supervisory activities excluded.",
+            "Corporate-menu conditions: No qualifying corporate micro replacement within operational scope; ceiling/currency inapplicable, not an unknown legal amount. Scoped inference, NOT universal absence of SME support. KStG7(3) accounting-by-legal-form plus EStG17 non-bookkeeping computation scope excludes ordinary capital companies. OECD Austria presumptive entry describes income-tax flat expenses, not a corporate turnover replacement; post2020 small-business flat expenses likewise require noncorporate income-expenditure scope. Continuous2010-2025 legal-base classification inferred from historical statute,2015 comparative anchor and later official sources; not annually reverified."
+          ],
+          "sources": [
+            "S0544ee014a23",
+            "S07dac567dd45",
+            "S15ab1bbdc68f",
+            "S34c5086d250b",
+            "S385e0a46138b",
+            "S5277be048a30",
+            "S5d3fc0157f1d",
+            "S937e7a3904a8",
+            "Sb607e556afc8",
+            "Sdcfe7c126102",
+            "Sf6567ca41291"
+          ]
+        },
+        {
+          "title": "MICRO annual eligibility context | 2010-2019",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 220000 / EUR / capped",
+            "Status: reviewed / official_anchors_continuity"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2020-2022",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 35000 / EUR / capped",
+            "Status: reviewed / official_anchors_continuity"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2023-2024",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 40000 / EUR / capped",
+            "Status: reviewed / official_anchors_continuity"
+          ],
+          "sources": []
+        },
+        {
+          "title": "MICRO annual eligibility context | 2025",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 55000 / EUR / capped",
+            "Status: reviewed / official_anchors_continuity"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT additional legal forms | 2010-2019",
+          "paragraphs": [
+            "Regime IDs: AUT_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 30000; selector: equal_scores",
+            "Coding interpretation: Selected: AUT_domestic_VAT. Ordinary domestic exemption. Pre-2025 net threshold; 2025 gross threshold/current and preceding calendar year. No input deduction. Normal entry amount, not exceedance tolerance.",
+            "Corporate-menu conditions: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule."
+          ],
+          "sources": [
+            "S9e0fcf4076e2",
+            "Saae8a84acb51",
+            "Sc5f920e4e5ce"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2020-2024",
+          "paragraphs": [
+            "Regime IDs: AUT_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 35000; selector: equal_scores",
+            "Coding interpretation: Selected: AUT_domestic_VAT. Ordinary domestic exemption. Pre-2025 net threshold; 2025 gross threshold/current and preceding calendar year. No input deduction. Normal entry amount, not exceedance tolerance.",
+            "Corporate-menu conditions: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule."
+          ],
+          "sources": [
+            "S9e0fcf4076e2",
+            "Sc5f920e4e5ce"
+          ]
+        },
+        {
+          "title": "VAT additional legal forms | 2025",
+          "paragraphs": [
+            "Regime IDs: AUT_domestic_VAT",
+            "Review / evidence: reviewed / inherited_official_history_form_scope_rechecked",
+            "Selected additional ceiling EUR: 55000; selector: equal_scores",
+            "Coding interpretation: Selected: AUT_domestic_VAT. Ordinary domestic exemption. Pre-2025 net threshold; 2025 gross threshold/current and preceding calendar year. No input deduction. Normal entry amount, not exceedance tolerance.",
+            "Corporate-menu conditions: No input VAT deduction. 2025 changes turnover basis as well as ceiling; do not treat nominal increase as like-for-like generosity. Minimum ordinary activity category; services ceiling selected in Ireland. Not a filing/cash threshold. Date basis: calendar_year_rule. Original evidence status: observed_official_rule."
+          ],
+          "sources": [
+            "Sc5f920e4e5ce"
+          ]
+        },
+        {
+          "title": "VAT annual eligibility context | 2010-2019",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 30000 / EUR / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2020-2024",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 35000 / EUR / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        },
+        {
+          "title": "VAT annual eligibility context | 2025",
+          "paragraphs": [
+            "Eligible forms: natural-person business; eligible unincorporated partnerships",
+            "Availability / ceiling / currency / ceiling type: 1 / 55000 / EUR / capped",
+            "Status: reviewed / inherited_official_history_form_scope_rechecked"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Unscored inputs and supplementary review history",
+      "paragraphs": [
+        "The dossier retains the unscored residual administrative flag below. Detailed payroll classification, cash-accounting and candidate-regime reviews are available in the companion JSON/CSV inputs. They are historical supporting material and must not override later accepted annual inputs."
+      ],
+      "tables": [],
+      "cards": [
+        {
+          "title": "Unscored other administrative relief | 2010-2025",
+          "paragraphs": [
+            "Value: 1; status: source_backed_continuity_not_annual_verification",
+            "This stored flag is not a seventh baseline component and carries zero additional weight.",
+            "NAMED nonduplicated instrument: size-conditioned exemption from preparing CONSOLIDATED GROUP accounts. Separate task from abridging own-company statements, auditing, tax-return frequency or cash timing. Availability for qualifying nonfinancial parent companies, not all standalone firms; group-size/listing conditions apply. Residual scoring concern is subgroup eligibility, not duplicate accounting provision; see structural_scoring_issues.csv."
+          ],
+          "sources": [
+            "S97caf077be9e",
+            "S8c317c6da960"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Additional-regime candidate inventory",
+      "paragraphs": [
+        "These saved dated spells include retained and excluded candidates. A screening interval can delimit review scope without asserting constant law. Current annual adjudication governs the scores. Full source URLs and notes are in documentation_inputs/broader_regime_spells.json."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Regime",
+            "Margin",
+            "Saved interval",
+            "Decision",
+            "Eligible forms",
+            "Conditions / coding reason"
+          ],
+          "rows": [
+            [
+              "AUT_54_trade_schedule",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Broad 54-trade schedule under BGBl55/1990 retained under common adjudication. Ordinary crafts/construction/services included. No full books; lower ordinary UGB189 bookkeeping boundary represented (multi-year grace and EUR1m accelerated trigger remain conditions). Does not lower selected annual ceiling."
+            ],
+            [
+              "AUT_EStG17_basis",
+              "micro",
+              "2010-01-01 to 2024-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Prior-year turnover. No mandatory or voluntary full books. Broad pooled expense substitute; specified purchases/payroll/social costs remain separately deductible. Startups may qualify without prior-year receipts."
+            ],
+            [
+              "AUT_EStG17_basis",
+              "micro",
+              "2025-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Prior-year turnover. No mandatory or voluntary full books. Broad pooled expense substitute; specified purchases/payroll/social costs remain separately deductible. Startups may qualify without prior-year receipts."
+            ],
+            [
+              "AUT_EStG17_small",
+              "micro",
+              "2020-01-01 to 2022-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Kleinunternehmerpauschalierung. Natural persons and eligible partnerships. 2020 independent receipt test; 2021-22 linked VAT net threshold; 2023-24 partly decoupled; 2025 aligned 55000. Normal ceiling excludes tolerance. Some management/supervisory activities excluded."
+            ],
+            [
+              "AUT_EStG17_small",
+              "micro",
+              "2023-01-01 to 2024-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Kleinunternehmerpauschalierung. Natural persons and eligible partnerships. 2020 independent receipt test; 2021-22 linked VAT net threshold; 2023-24 partly decoupled; 2025 aligned 55000. Normal ceiling excludes tolerance. Some management/supervisory activities excluded."
+            ],
+            [
+              "AUT_EStG17_small",
+              "micro",
+              "2025-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Kleinunternehmerpauschalierung. Natural persons and eligible partnerships. 2020 independent receipt test; 2021-22 linked VAT net threshold; 2023-24 partly decoupled; 2025 aligned 55000. Normal ceiling excludes tolerance. Some management/supervisory activities excluded."
+            ],
+            [
+              "AUT_single_sector_forfaits",
+              "micro",
+              "2010-01-01 to 2025-12-31",
+              "excluded",
+              "natural-person business; eligible unincorporated partnerships",
+              "Agriculture, hospitality, food retail, druggists, sales representatives and artist-specific schemes are single-sector/occupational exclusions. The broad 54-trade schedule is retained separately, not excluded."
+            ],
+            [
+              "AUT_domestic_VAT",
+              "vat",
+              "2010-01-01 to 2019-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Ordinary domestic exemption. Pre-2025 net threshold; 2025 gross threshold/current and preceding calendar year. No input deduction. Normal entry amount, not exceedance tolerance."
+            ],
+            [
+              "AUT_domestic_VAT",
+              "vat",
+              "2020-01-01 to 2024-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Ordinary domestic exemption. Pre-2025 net threshold; 2025 gross threshold/current and preceding calendar year. No input deduction. Normal entry amount, not exceedance tolerance."
+            ],
+            [
+              "AUT_domestic_VAT",
+              "vat",
+              "2025-01-01 to 2025-12-31",
+              "retained",
+              "natural-person business; eligible unincorporated partnerships",
+              "Ordinary domestic exemption. Pre-2025 net threshold; 2025 gross threshold/current and preceding calendar year. No input deduction. Normal entry amount, not exceedance tolerance."
+            ]
+          ]
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "source_keys": [
+    "S0544ee014a23",
+    "S07dac567dd45",
+    "S0c640cb031e5",
+    "S155bc9d670c7",
+    "S15ab1bbdc68f",
+    "S1c0d7c2fe9ec",
+    "S24ad0453709c",
+    "S2958817afa79",
+    "S34c5086d250b",
+    "S385e0a46138b",
+    "S46aec90eb144",
+    "S5277be048a30",
+    "S5d3fc0157f1d",
+    "S63fb4a95c088",
+    "S6c76a3d4ae4d",
+    "S867420ad2fb5",
+    "S8ae0d3f3f6c1",
+    "S8c317c6da960",
+    "S937e7a3904a8",
+    "S95c10533bea0",
+    "S97caf077be9e",
+    "S9e0fcf4076e2",
+    "Sa2ecd191d8f0",
+    "Sa4f67c9896db",
+    "Sa8d29f418806",
+    "Saae8a84acb51",
+    "Sb607e556afc8",
+    "Sc5f920e4e5ce",
+    "Sd177d77dccab",
+    "Sdcfe7c126102",
+    "Sdfdeacce50a2",
+    "Sec3a83fe8ec7",
+    "Sefb8cc050da5",
+    "Sf6567ca41291"
+  ]
+}
