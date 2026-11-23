@@ -1,0 +1,25 @@
+{
+  "reference_year": 2015,
+  "countries": 31,
+  "country_years": 496,
+  "common_sections": [
+    "B",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "L",
+    "M",
+    "N",
+    "S95"
+  ],
+  "convention": "fixed_common_year_common_sector_country_benchmark",
+  "benchmark_is_preperiod": false,
+  "policy_values_imputed": false,
+  "benchmark_source_sha256": "aa88bd308b54794ea3c0f3d1d1ff6b2f0cf081d2a36027f45b586f01f2486bca",
+  "fx_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ert_bil_eur_a?statinfo=AVG&unit=NAC&freq=A&currency=CZK&currency=DKK&currency=HUF&currency=PLN&currency=RON&currency=SEK&currency=CHF&currency=ISK&currency=NOK&currency=GBP&currency=BGN&currency=HRK&currency=LVL&currency=LTL&currency=EEK&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024&time=2025",
+  "fx_sha256": "0a5de8b1ce2254a6461816288bf60ecc35a0eafd87ff99def1583f33b72c6229",
+  "euro_parity_source": "https://ec.europa.eu/eurostat/cache/metadata/en/ert_h_esms.htm",
+  "note": "Fixed currency conversion isolates nominal statutory changes; this is not inflation adjustment. 2015 reference is not a pre-treatment benchmark."
+}
