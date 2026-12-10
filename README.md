@@ -82,6 +82,6 @@ Chiari, Alessandro (2026). *Small Business Incentive Index (SBII)*. Version 0.1.
 
 Report corrections in an issue, identifying the country, year, component, legal source and effective date. Corrections should be made to the underlying records before rebuilding the index. The [change log](CHANGELOG.md) records revisions, including employer-charge corrections for Denmark (2010-2025) and the Netherlands (2011-2013). These are coding corrections, not reform dates. File hashes are in [manifest.json](manifest.json).
 
-This is a private release candidate, with no reuse licence yet granted. It contains policy data only: no CompNet or Orbis microdata, regression outputs or manuscript. Source publishers' terms apply separately.
+The data, construction code and source documentation are publicly available for inspection and download. No reuse licence has been granted. This repository contains policy data only: no CompNet or Orbis microdata, regression outputs or manuscript. Source publishers' terms apply separately.
 
 The views expressed are those of the author and do not necessarily reflect those of the Czech National Bank.
