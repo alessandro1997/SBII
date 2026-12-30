@@ -1,0 +1,18 @@
+id	url	use
+EC	https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/swd/2024/0172/COM_SWD%282024%290172_EN.pdf#page=165	Table A2.3 and notes pp.164-165; use December after in-year changes, not table's rounded July observations. DE and IE temporary cuts 2020 included.
+OECD	https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/consumption-tax-trends-2026_a90a62ae/1597a636-en.pdf#page=91	Annex 2.A.1 and chapter 2 for endpoint changes. January snapshots not December averages.
+EU	https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm	Standard national rates cross-check, not evidence for a historic threshold.
+EP	https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782613/EPRS_BRI%282026%29782613_EN.pdf#page=14	Romanian increase August 2025 and EU rate table.
+FR	https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006309471/2008-05-01	Art 278, exact French rate 19.6 before 2014.
+NL	https://www.cbs.nl/nl-nl/achtergrond/2003/52/de-btw-verhoging-van-januari-2001	17.5 to 19 in 2001.
+CH	https://www.estv.admin.ch/de/entwicklung-mehrwertsteuersaetze-schweiz	Federal historic rates.
+UK	https://www.gov.uk/guidance/vat-guide-notice-700	Standard rates by date, including December 2008 cut.
+IS	https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/consumption-tax-trends/consumption-tax-trends-iceland.pdf	OECD historical rate chart, page 1.
+NO	https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/consumption-tax-trends/consumption-tax-trends-norway.pdf	OECD 2005 increase.
+NO2	https://www.regjeringen.no/no/dokumenter/nou-2001-17/id117809/?ch=9	2001 increase.
+SME	https://sme-vat-rules.ec.europa.eu/index_en	Exemption and loss of input credits; stylised comparison with voluntary ordinary registration, not a census of opt-in restrictions.
+AT	https://www.usp.gv.at/en/themen/steuern-finanzen/umsatzsteuer-ueberblick/weitere-informationen-zur-umsatzsteuer/weitere-steuertatbestaende-und-befreiungen/kleinunternehmen.html	Before 2025 compare imputed net Austrian turnover; gross receipts since 2025. Also test unadjusted thresholds.
+FI	https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-relief-scheme/	Separate relief for VAT-registered firms excluded; ordinary counterfactual before scheme-specific refunds.
+CZ00	https://www.zakonyprolidi.cz/cs/2000-230	Section 5 registration over CZK750000 in three months. Only for stylised constant sales; not an annual statutory limit.
+CZ01	https://e-sbirka.gov.cz/sb/1992/588/2001-08-01?odkazId=31059835&predmetneDatum=2001-12-31&zalozka=text	Continuing three-month rule.
+CZ02	https://e-sbirka.gov.cz/sb/1992/588/2002-01-01	Section 5; continuity from first half is inferred, not a year-end observation.
