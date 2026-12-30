@@ -1,6 +1,40 @@
 # Data dictionary
 
-Both distributed datasets are UTF-8 CSVs with a unique `(iso3, year)` key. Blank numeric cells denote missing values. No row represents an individual firm.
+All result files are UTF-8 CSVs. The annual key is `(iso3, year)`; country means use `iso3` alone. Blank numeric cells denote missing values. No row represents an observed firm.
+
+## Joint panel and country rankings
+
+[data_sbii.csv](data_sbii.csv) contains annual observations. [country_rankings.csv](country_rankings.csv) contains unweighted time averages for 2010–2025, including the two SBII-G subtotals. Both include country codes and names.
+
+| Variable | Definition |
+|---|---|
+| `sbii_t` | Corporate-compatible targeting score (`sbii` in data_corporate.csv), 0 to 1 |
+| `sbii_g` | Statutory savings as a percentage of turnover; 1 denotes 1%, not 100% |
+| `sbii_t_rank`, `sbii_g_rank` | Rank within a year, or rank of the full-period mean in the country file |
+| `rank_gain_g` | T rank minus G rank. Positive means closer to first place on generosity, not an improvement over time. |
+
+Rank 1 is the highest value. Scores are rounded to ten decimal places for tie detection only; ties receive the mean rank. Period ranks use the mean score, never the mean of annual ranks. Each year counts equally.
+
+## SBII-G
+
+[data_generosity.csv](data_generosity.csv) contains annual contributions in percentage points of portfolio turnover. See the [calculation guide](generosity/README.md) for formulas and inputs.
+
+| Variable | Definition |
+|---|---|
+| `CIT` | Size-specific corporate profit tax preference |
+| `special` | Incremental positive saving from a qualifying alternative regime |
+| `payroll` | Recurring employer-charge savings |
+| `VAT` | Modelled net benefit of exemption |
+| `fiscal` | Sum of the four preceding components |
+| `audit` | Audit fees avoided, net of any modelled review cost |
+| `reporting` | Estimated annual saving on abridged reporting |
+| `incremental_filing` | Value of fewer returns above the exemption benefit, floored at zero per profile |
+| `administrative` | Sum of audit, reporting and incremental filing |
+| `sbii_g` | Fiscal plus administrative savings |
+
+## SBII-T and its broader legal-form companion
+
+The definitions below apply to [data_corporate.csv](data_corporate.csv) and [data_broader.csv](data_broader.csv), unchanged from v0.1.0.
 
 | Variable | Definition |
 |---|---|

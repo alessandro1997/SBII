@@ -1,14 +1,15 @@
 {
-  "version": "0.1.0",
-  "date": "2026-11-23",
-  "status": "Private release candidate; not a public release",
+  "version": "0.2.0",
+  "date": "2026-12-30",
+  "status": "Policy data release package",
   "corporate": {
     "countries": 31,
     "years": [
       2010,
       2025
     ],
-    "complete_rows": 496
+    "complete_rows": 496,
+    "series": "SBII-T"
   },
   "broader": {
     "countries_in_grid": 31,
@@ -16,10 +17,22 @@
     "unresolved_rows": 25,
     "balanced_countries": 26
   },
-  "correction": "Employer-charge availability: Denmark 2010-2025; Netherlands 2011-2013. Other component rules and weights unchanged.",
+  "correction": "Inherited from v0.1.0: employer-charge availability for Denmark 2010-2025 and the Netherlands 2011-2013. No revision to either targeting series in v0.2.0.",
   "scope": "Policy-only; no CompNet, Orbis, individual-firm data, regressions, manuscript or private correspondence.",
   "license": "No licence selected by the author.",
   "source_sha256": "9b3fc3d6acdad6d9fe090b20054f2edf0eb8080426ea39629f367d84e36fe889",
+  "generosity": {
+    "series": "SBII-G",
+    "countries": 31,
+    "years": [
+      2010,
+      2025
+    ],
+    "complete_rows": 496,
+    "unit": "percent of portfolio turnover",
+    "profiles": 960,
+    "positive_weight": 952
+  },
   "files": {
     "data_corporate.csv": "9b3fc3d6acdad6d9fe090b20054f2edf0eb8080426ea39629f367d84e36fe889",
     "inputs_policy.csv": "e62faf644d9079af19233e2ac682073e580fe6ddee14594ed422e6bbda3657fb",
@@ -30,6 +43,33 @@
     "corporate_heatmap.png": "afc2338706a278efd20bab68633adcb94250a5974cbbed002c4bb5a18035447c",
     "broader_heatmap.png": "d6c3e60412e2a675fd1d32d5d4dfd3e2094ae9b896d9123eacf28d444e1e27a7",
     "data_broader.csv": "197cd45aa34ea4a8de68854205c1158b13804dbcc8254a7778ab8557e2348191",
-    "inputs_broader.csv": "9f637531d73e5b39ec6b32f2db6f6752f2d4f5a9e1cbe6ec1be51f69c32b7025"
+    "inputs_broader.csv": "9f637531d73e5b39ec6b32f2db6f6752f2d4f5a9e1cbe6ec1be51f69c32b7025",
+    "charts/country_paths.pdf": "3165bd08a46fd30f995ef0d6e0dd924492cca42caaf50dd33544a7ddaa33bb7f",
+    "charts/country_paths.png": "a7946c4e4d6a981fe0f32459700aef21d70969e15e2725061738c0183a09f29e",
+    "charts/rankings.pdf": "6d2b7a109a28693bda8710cfbb320e29d39a8176834924a2e18040ed1e83fc2f",
+    "charts/rankings.png": "7cb0b63c3205ffb901a8abef57ab947a2cab862d6f100102267f4cbe33057014",
+    "comparison.py": "b6cac340bb1f00352abffcfcfb6677b2ec7185cd065b38f13d434edffa9aa2c1",
+    "country_rankings.csv": "947eac8bf93de456c327bade4d366eefc3af460e7b936b248480f2300bf73261",
+    "data_generosity.csv": "33cfa25598f4722bcac4ed686d79e882bf21bd15397921cb28c4bdfd1126fa17",
+    "data_sbii.csv": "e13e58ff31ab2bf49ee32b4d1f53e7541cc3dd927e86120fc40c790a8fa345e1",
+    "generosity/README.md": "c1253f78d12ec484431c86942f35d817fbf63fc980963ee42a5418fb1508b57b",
+    "generosity/filing.py": "d0fe511f1995727e6f1300c33ee86df28fe8be6048d7e3eadcc434c7b27345ba",
+    "generosity/inputs/administration.csv": "e5f18236c904eddac32135958489153ac3cebe0bbf958cc1109ec14ea285d1c2",
+    "generosity/inputs/distribution_targets.csv": "031f0f73657ccd3a96d920a30b6e80a0a36ea20085c416ddc7a66081ed1e5a42",
+    "generosity/inputs/employer_sources.csv": "47e0fee8d51a023bc491d1c9848cafe64431ac951c93e029be64bec222827f88",
+    "generosity/inputs/eu_cells.csv": "ce6d6089b987cd3ee4e6d328bb89984d6cd8d67055273a7655e2ff84a41b4984",
+    "generosity/inputs/fees.csv": "0c4d1a1474c38e6ce239560deb55d9214900ebd78733ca8cb7ff7f45c50b25c0",
+    "generosity/inputs/filing_sources.csv": "92d8f96b8d8d6bedb90992a2db3afb74641e476ee68b1023dddc0e3b7e15af9c",
+    "generosity/inputs/filing_sources.tsv": "326ec9b6520c2b6e8cf16bb05e7da0d0c100b4ff54d011cea2302a73d0a2ded9",
+    "generosity/inputs/payroll.csv": "7f7f880a092e6481b0fb6d6b1b6b70ca12f773b4bcb10a68a6b298ddbff84536",
+    "generosity/inputs/profiles.csv": "945470962877ba25f404f9fdff282768bdaafb7a36895772c4e014a659bebf75",
+    "generosity/inputs/profit_tax.csv": "b7022f18b7e7122adb01d13c4094ebadfdd319c6379b7c5b0813fab5aa6ed43e",
+    "generosity/inputs/vat.csv": "25a4df360766bbc19450732e370ad3f6ce3becba9c6e204e9491cc95e7ab3d83",
+    "generosity/inputs/vat_sources.tsv": "6290a11669e0c4684509d9a9fd65d65842a2bead8931dd2791e1bee786a7ea15",
+    "generosity/model.py": "e1c9a8f114ee21aaf520946b02c28360ff685713f0c92ba2e1a31108232df66d",
+    "generosity/rules.py": "82332213a7c2ddf7faf51d0028bf153d7e571cbffe5a220988111c16daa77763",
+    "plot_comparison.py": "101725c37c433f9302cb9da6790a381d8077b696bef1b0689d1c7de06682b22d",
+    "rebuild.py": "6d4f217e5a880ca4dc7aff94b7c1f348c6975f9b402a22d7ce1f4c104406ecef",
+    "test_generosity.py": "f69c07df204e6b5b6866c706107b546239849903c36f5a9a1b45c8fbf59fcb22"
   }
 }

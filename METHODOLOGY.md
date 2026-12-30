@@ -1,5 +1,7 @@
 # Construction and interpretation
 
+This page describes **SBII-T** and the broader legal-form sensitivity. For **SBII-G** see the [statutory savings model](generosity/README.md). [Country rankings](CODEBOOK.md) compare separate measures on the same country-years; they do not combine them.
+
 The baseline concerns national rules for ordinary incorporated operating businesses within each retained regime's stated scope. Non-tax labour regulation, sector-only or regional measures, general investment subsidies and unrelated owner-level concessions are outside this measure. Calendar-year rows record provisions operative at year end, not annual expenditure.
 
 ## Six scores

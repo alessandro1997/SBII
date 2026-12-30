@@ -7,6 +7,7 @@ import pandas as pd
 import build_corporate
 import scoring
 import audit_profiles
+import comparison
 
 ROOT=Path(__file__).resolve().parent
 SCORES=build_corporate.SCORES
@@ -47,7 +48,9 @@ def main():
     assert np.all(scores[np.isfinite(scores)]>=corporate.sbii.to_numpy()[np.isfinite(scores)]-1e-12)
     assert np.isnan(scoring.fixed_weight_average([0,0,0,0,0,np.nan]))
     result={'status':'passed','corporate_rows':496,'broader_complete_rows':471,'broader_missing_rows':25,
-            'restricted_data_used':False,'scope':'Corporate reconstruction from annual parameters; broader aggregation from reviewed component inputs.'}
+            'generosity_rows':496,'ranked_countries':31,'restricted_data_used':False,
+            'scope':'Targeting from annual parameters; broader aggregation from reviewed inputs; generosity from statutory schedules and a fixed portfolio.'}
+    comparison.rebuild()
     broader.assign(sbii=scores).to_csv(ROOT/'build/broader_rebuilt.csv',index=False)
     (ROOT/'build/verification.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result,indent=2))

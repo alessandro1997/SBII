@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0 - 2026-12-30
+
+- Named the corporate-compatible v0.1.0 score SBII-T. Neither that series nor the broader legal-form companion has been revised.
+- Added SBII-G, statutory fiscal and administrative savings for a common business portfolio, with seven contributions, input schedules and calculation code.
+- Added the matched 2010–2025 panel, annual ranks, rankings of country means, comparative charts and reproducibility tests.
+
 ## Documentation companion - 2026-11-23
 
 - Added two worked examples, overlapping evidence-status flags for both scopes, and annual/country-component evidence tables. Metadata gaps remain separate from unresolved policy values.
